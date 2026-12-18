@@ -45,10 +45,10 @@ const tabs = [
     "Nazariya",
     "Amaliy loyiha",
     "Bilim sinovi",
-    "Animatsiya", "Biznes",
+    "Animatsiya", "Biznes", "Taqqoslash",
   ],
-  signs = ["lab", "book", "code", "quiz", "play", "box"];
-const order = [4, 0, 1, 2, 5, 3];
+  signs = ["lab", "book", "code", "quiz", "play", "box", "layers"];
+const order = [4, 0, 1, 6, 2, 5, 3];
 let page = 0,
   tab = 0,
   serial = 0,
@@ -85,11 +85,11 @@ function goto(delta) {
     location.hash = link(Math.floor(n / order.length), order[n % order.length]);
 }
 function route() {
-  const m = location.hash.match(/^#A([1-8])(?:-([1-6]))?$/);
+  const m = location.hash.match(/^#A([1-8])(?:-([1-7]))?$/);
   page = m ? +m[1] - 1 : 0;
   tab = m && m[2] ? +m[2] - 1 : 4;
   const pos = order.indexOf(tab);
-  document.body.classList.toggle("focused", tab === 4 || tab === 2);
+  document.body.classList.toggle("focused", tab === 4 || tab === 2 || tab === 6);
   dispose();
   dispose = () => {};
   serial++;
@@ -111,7 +111,7 @@ function route() {
       : tabs[order[pos + 1]]) + icon("next");
   $("counter").textContent = pos + 1 + " / " + order.length;
   $("stage").replaceChildren();
-  [demo, theory, practice, quiz, movie, business][tab](l);
+  [demo, theory, practice, quiz, movie, business, compareLesson][tab](l);
   const active = document.querySelector("#tabs .on");
   $("tabs").scrollLeft = active.offsetLeft - $("tabs").offsetLeft - 16;
   window.scrollTo(0, 0);
@@ -134,7 +134,7 @@ function demo(l) {
 }
 function theory(l) {
   $("stage").innerHTML =
-    `<article class="pad"><h2>${l.goal}</h2><div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p></article>`;
+    `<article class="pad"><h2>${l.goal}</h2><div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page,6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
   illustrate();
 }
 async function practice(l) {
@@ -244,13 +244,13 @@ function printLesson(content) {
 function plan(i) {
   const l = lessons[i];
   return `<div class="plan"><p>Dars rejimida ← va → dars qismlarini, 1–8 tugmalari mavzuni almashtiradi. Shkala yoki pikselda turgan bo‘lsangiz, avval bo‘sh joyni bosing.</p><h3>A${i + 1} · ${l.title}</h3><p>${l.goal}</p><b>1. Taxmin · 2 daqiqa</b><p>${l.ask}</p><details><summary>Javobni ochish</summary><p>${l.answer}</p></details>
- <b>2. Tajriba · 6 daqiqa</b><p>${l.task}</p><b>3. Izoh · 4 daqiqa</b><p>${l.example}</p><b>4. Loyiha · 5 daqiqa</b><p>${l.use}</p><b>5. Tekshiruv · 3 daqiqa</b><p>Uch savolga javob oling. O‘quvchi qaysi parametrni o‘zgartirgani va natija nega o‘zgarganini bir jumlada aytsin.</p><p class="warn">${l.trap}</p></div>`;
+ <b>2. Tajriba · 6 daqiqa</b><p>${l.task}</p><b>3. Izoh · 4 daqiqa</b><p>${l.example}</p><p>Taqqoslashda sinab ko‘ring. ${comparisons[i].question} ${comparisons[i].tryIt}</p><b>4. Loyiha · 5 daqiqa</b><p>${l.use}</p><b>5. Tekshiruv · 3 daqiqa</b><p>Uch savolga javob oling. O‘quvchi qaysi parametrni o‘zgartirgani va natija nega o‘zgarganini bir jumlada aytsin.</p><p class="warn">${l.trap}</p></div>`;
 }
 $("guide").onclick = () => {
   dialog(
     "20 daqiqalik dars rejasi",
     plan(page) +
-      '<div id="sheetActions" class="row"><button id="printPlan">Rejani chop etish</button><button id="work" class="primary">O‘quvchi ish varag‘i</button></div>',
+      '<div id="planActions" class="row"><button id="printPlan">Rejani chop etish</button><button id="work" class="primary">O‘quvchi ish varag‘i</button></div>',
   );
   $("work").onclick = () => printLesson(worksheet(page));
   $("printPlan").onclick = () =>
@@ -265,87 +265,6 @@ $("guide").onclick = () => {
           .join(""),
     );
 };
-function cheat() {
-  const glossary = [
-    [
-      "AI → ML → Deep learning",
-      "Sun’iy intellekt keng soha. Mashinaviy o‘rganish ma’lumotdan qoida topadi. Chuqur o‘rganish ko‘p qatlamli tarmoqlardan foydalanadi.",
-    ],
-    [
-      "Train · validation · test",
-      "Vaznlarni o‘rganish → sozlamani tanlash → xolis yakuniy sinov.",
-    ],
-    [
-      "Batch · epoxa",
-      "Batch — bir qadamda ishlatilgan misollar guruhi. Epoxa — o‘quv to‘plamidan bir marta o‘tish.",
-    ],
-    [
-      "Loss · accuracy · MAE",
-      "Loss optimallashtiriladi. Accuracy to‘g‘ri javoblar ulushi. MAE mutlaq xatolar o‘rtachasi.",
-    ],
-    [
-      "Gradient · learning rate",
-      "Gradient — vaznlar bo‘yicha hosilalar. O‘rganish tezligi yangilanish qadamini boshqaradi.",
-    ],
-    [
-      "Dropout · overfitting",
-      "O‘qitishda tasodifiy faolliklarni o‘chirish ortiqcha moslashishni kamaytirishi mumkin.",
-    ],
-    [
-      "Softmax · logit",
-      "Logit — xom ball. Softmax har bir ball eksponentini barcha eksponentlar yig‘indisiga bo‘ladi.",
-    ],
-    [
-      "Inference",
-      "O‘rgatilgan vaznlarni o‘zgartirmasdan yangi kirishdan natija olish.",
-    ],
-  ];
-  const compare = [
-    ["ANN", "Vektor", "Zich qatlam", "Kiyim toifasi"],
-    ["CNN", "Piksel panjarasi", "Mahalliy filtr", "Kiyim toifasi"],
-    ["RNN", "Ketma-ketlik", "Yashirin holat", "7 kun sotuv"],
-    ["LSTM", "Ketma-ketlik", "Alohida xotira", "7 kun sotuv"],
-    ["GRU", "Ketma-ketlik", "2 darvoza", "7 kun sotuv"],
-    ["NLP modeli", "Tokenlar", "O‘rtacha vektor", "Fikr kayfiyati"],
-    ["Transformer", "Tokenlar", "Diqqat va o‘rin", "So‘z yoki sinf"],
-    ["GAN", "Shovqin va toifa", "G va D raqobati", "Yangi eskiz"],
-  ];
-  const table =
-    '<div class="scroll"><table><thead><tr><th>Model</th><th>Kirish</th><th>Asosiy g‘oya</th><th>Natija</th></tr></thead><tbody>' +
-    compare
-      .map(
-        (r) => "<tr>" + r.map((t) => "<td>" + t + "</td>").join("") + "</tr>",
-      )
-      .join("") +
-    "</tbody></table></div>";
-  const content =
-    lessons
-      .map(
-        (l, i) =>
-          `<div class="entry"><a href="${link(i, 1)}">A${i + 1} · ${l.title} · ${l.tag}</a><code>${l.formula}</code><p>${l.example}</p></div>`,
-      )
-      .join("") +
-    glossary
-      .map(
-        ([t, x]) => '<div class="entry"><b>' + t + "</b><p>" + x + "</p></div>",
-      )
-      .join("");
-  dialog(
-    "AI va neyron tarmoqlar",
-    `<div class="row"><input id="search" placeholder="Atama yoki mavzu qidiring" aria-label="Qidiruv"><button id="paper">Chop etish</button></div>${table}<div id="entries">${content}</div><p id="nothing" hidden>Atama topilmadi.</p>`,
-  );
-  $("search").oninput = () => {
-    const clean = (t) => t.toLowerCase().replace(/[‘’ʻʼ']/g, "");
-    all(".entry").forEach(
-      (e) =>
-        (e.hidden = !clean(e.textContent).includes(clean($("search").value))),
-    );
-    $("nothing").hidden = !!all(".entry:not([hidden])").length;
-  };
-  $("paper").onclick = () =>
-    printLesson("<h1>DL-LAB · Qisqa qo‘llanma</h1>" + table + content);
-}
-$("sheet").onclick = cheat;
 $("close").onclick = () => $("modal").close();
 $("prev").onclick = () => goto(-1);
 $("next").onclick = () => (page === 7 && tab === 3 ? results() : goto(1));
@@ -402,6 +321,6 @@ function worksheet(i) {
  <h3>2. Kuzatish</h3><p>${lesson.task}</p>
  <table><tr><th>Urinish</th><th>${fields[i]}</th><th>Taxminim</th><th>Kuzatuvim</th></tr>
  ${[1, 2, 3].map((k) => "<tr><td>" + k + "</td><td></td><td></td><td></td></tr>").join("")}</table>
- <h3>3. Xulosa</h3><p>Qaysi natija siz kutgandan farq qildi? ${lesson.formula} ifodasi bilan bog‘lab tushuntiring.</p><div class="blank"></div>
+ <h3>3. Xulosa</h3><p>${comparisons[i].question} Qaysi natija siz kutgandan farq qildi? ${lesson.formula} ifodasi bilan bog‘lab tushuntiring.</p><div class="blank"></div>
  <h3>4. Mustaqil tekshiruv</h3>${lesson.quiz.map(([q, opts], j) => "<p><b>" + (j + 1) + ". " + q + "</b><br>" + opts.map((s, k) => "□ " + "ABC"[k] + ". " + s).join(" &nbsp; ") + "</p>").join("")}</div>`;
 }

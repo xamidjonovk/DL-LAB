@@ -1,9 +1,10 @@
+import sys
 import tempfile
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
-base = "http://127.0.0.1:5178/lab"
+base = sys.argv[1] if len(sys.argv)>1 else "http://127.0.0.1:5178/lab"
 ready = [
     "#neuron svg",
     "#pick",
@@ -23,7 +24,7 @@ with sync_playwright() as pl:
         "response",
         lambda r: errors.append(f"{r.status} {r.url}") if r.status >= 400 else None,
     )
-    p.set_default_timeout(3500)
+    p.set_default_timeout(15000)
 
     def snap(name):
         p.screenshot(
@@ -66,12 +67,9 @@ with sync_playwright() as pl:
         assert "1." in p.inner_text("#explain")
         p.click("#change")
         assert p.locator("#x0").is_visible()
-        p.click("#sheet")
-        p.fill("#search", "MAE")
-        assert p.locator(".entry:visible").count() > 0
-        p.click("#close")
+        assert p.locator("header .tools button").count() == 1
         p.click("#guide")
-        p.click("summary")
+        p.click("#modal summary")
         p.evaluate("window.print=()=>{}")
         p.click("#work")
         p.emulate_media(media="print")

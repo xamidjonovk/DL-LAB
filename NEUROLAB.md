@@ -8,7 +8,7 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 2. **Dars rejasi** tugmasida 20 daqiqalik namoyish rejasi va sinfga savol bor. Avval taxminlarni eshiting. Keyin javobni oching. O‘qituvchi nusxasida javob kaliti bor. O‘quvchi ish varag‘i javoblarsiz chop etiladi.
 3. **Dars rejimi** katta ekranga mo‘ljallangan. To‘liq ekranga ruxsat bo‘lmaganda ham kattalashtirilgan ko‘rinish ishlaydi. 1–8 bilan mavzuni, ← va → bilan bo‘limni tanlang. Shkalada yoki rasmda turgan bo‘lsangiz, avval bo‘sh joyni bosing. Esc bilan qayting.
 4. **Tajriba**da bir parametrni o‘zgartiring. **Nazariya**da bloklarni bosib izohni oching. **Amaliy loyiha**da Python kodini hamda saqlangan epoxa grafigini tahlil qiling. **Bilim sinovi**da 3 savol bor. Har tanlovdan keyin izoh chiqadi.
-5. **Shpargalka**da modellar jadvali, dars formulalari va atamalar bor. Matnni qidiring yoki to‘liq nusxani chop eting. Brauzer chop etish oynasidan PDF saqlash ham mumkin.
+5. **Taqqoslash**da bitta kirishni bir necha usulda hisoblang. Birinchi natijani ko‘rib, ikkinchi misolda qaysi natija o‘zgarishini oldindan ayting. Usul tanlovini asoslang va haqiqiy loyiha manbasini oching. **Biznes** bo‘limida qaror chegarasini sinang.
 
 ## Tajriba marshruti
 

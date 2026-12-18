@@ -63,7 +63,7 @@ def frontend():
         for i in range(1, 9):
             save("head" + str(i), client.get("/api/lab/head/" + str(i)).json)
         save("metrics", client.get("/api/metrics").json)
-    for name in ("app", "lab", "demos", "walkthrough"):
+    for name in ("app", "lab", "demos", "walkthrough", "compare"):
         js = dest / "static" / f"{name}.js"
         code = (
             js.read_text(encoding="utf8")

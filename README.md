@@ -1,8 +1,8 @@
 # DL-LAB
 
-O‘zbek tilida sun’iy neyron tarmoqlar bo‘yicha virtual laboratoriya. Har darsda ovozli animatsiya, boshqariladigan tajriba, nazariya, amaliy hisoblar, biznes mashqi va bilim sinovi bor.
+O‘zbek tilida sun’iy neyron tarmoqlar bo‘yicha virtual laboratoriya. Har darsda ovozli animatsiya, boshqariladigan tajriba, nazariya, [modellarning farqi va real loyihalar](https://xamidjonovk.github.io/DL-LAB/#A4-7), amaliy hisoblar, biznes mashqi va bilim sinovi bor.
 
-[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4 va to‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0)
+[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.1/DL-LAB.zip)
 
 A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal ishonchni 85% dan 50% ga tushirib, avtomatik qabul qilingan xatolarni sanang.
 

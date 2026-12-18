@@ -1,0 +1,290 @@
+/* Keep all lesson sections reachable on projector and phone widths. */
+#tabs {
+  gap: clamp(12px, 1.4vw, 25px);
+}
+#tabs a {
+  gap: 6px;
+}
+#guide {
+  flex-shrink: 0;
+}
+@media (max-width: 1330px) {
+  #tabs a {
+    font-size: 14px;
+  }
+  #tabs .icon {
+    display: none;
+  }
+}
+@media (max-width: 780px) {
+  .line.tabs {
+    align-items: flex-start;
+    gap: 6px;
+  }
+  #tabs {
+    flex: 1;
+    flex-wrap: wrap;
+    gap: 0 13px;
+  }
+  #tabs a {
+    padding: 7px 0;
+    font-size: 13px;
+  }
+  #guide {
+    padding: 8px 0;
+  }
+}
+.comparison,
+.applications,
+.decision {
+  --space: clamp(17px, 2vw, 30px);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.comparison p,
+.applications p,
+.decision p {
+  color: #c2cfe5;
+  max-width: 87ch;
+}
+.compare-intro {
+  padding: var(--space) var(--space) 0;
+}
+.compare-intro h2,
+.applications h2,
+.decision h2 {
+  font-size: clamp(20px, 1.6vw, 26px);
+  line-height: 1.3;
+}
+.compare-intro p,
+.decision p,
+.compare-lesson p {
+  margin-top: 8px;
+}
+.inputs,
+#commonInput,
+.variants,
+.compare-vis {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.inputs {
+  padding: 18px var(--space);
+  justify-content: space-between;
+}
+#commonInput {
+  font-weight: 700;
+  color: #dbe6ff;
+}
+#commonInput img,
+.compare-vis img {
+  image-rendering: pixelated;
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  border: 1px solid #385674;
+}
+.variants {
+  gap: 7px;
+}
+.variants button {
+  text-align: left;
+  line-height: 1.45;
+  white-space: normal;
+}
+.variants button[aria-pressed="true"] {
+  background: #153d53;
+  color: #91ebff;
+  border-color: #479db5;
+}
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-block: 1px solid var(--line);
+  background: var(--line);
+  gap: 1px;
+}
+.compare-grid.count-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.compare-grid section {
+  --tint: #68ddff;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(165deg, #11263b, #0b1426 64%);
+  padding: var(--space);
+  min-width: 0;
+}
+.compare-grid section:nth-child(2) {
+  --tint: #c4adff;
+  background: linear-gradient(165deg, #201d3b, #0b1426 64%);
+}
+.compare-grid section:nth-child(3) {
+  --tint: #69e9bf;
+  background: linear-gradient(165deg, #102f32, #0b1426 64%);
+}
+.compare-grid h3 {
+  font-size: 1.15rem;
+  color: var(--tint);
+}
+.compare-grid b {
+  margin-top: 4px;
+  color: #c9d8ea;
+  font-size: 0.95rem;
+}
+.sample {
+  margin: 17px 0;
+  display: grid;
+  gap: 5px;
+  min-height: 70px;
+  align-content: center;
+}
+.sample strong {
+  font-size: clamp(20px, 1.9vw, 30px);
+  color: var(--tint);
+  line-height: 1.24;
+}
+.sample > span {
+  font-size: 0.93rem;
+  color: #dae4f8;
+}
+.compare-vis {
+  color: var(--tint);
+  min-height: 78px;
+  margin-bottom: 6px;
+}
+.compare-vis svg {
+  width: 100%;
+  height: 110px;
+}
+.scorebar {
+  height: 8px;
+  background: #283652;
+  border-radius: 6px;
+  margin: 8px 0 3px;
+  overflow: hidden;
+}
+.scorebar i {
+  display: block;
+  height: 100%;
+  background: var(--tint);
+  border-radius: 6px;
+}
+.compare-lesson,
+.applications,
+.decision {
+  padding: var(--space);
+}
+.compare-lesson strong,
+.applications a,
+.comparison-link {
+  color: var(--blue);
+}
+#compareStatus:not(:empty) {
+  padding: 14px var(--space) 0;
+  color: #f8cd89;
+}
+.applications,
+.decision {
+  margin-top: 20px;
+}
+.applications section {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  gap: 24px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 18px;
+}
+.applications a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 5px;
+  font-size: 0.93rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.applications a .icon {
+  flex-shrink: 0;
+  width: 16px;
+}
+.decision .variants {
+  margin-top: 16px;
+}
+.decision #whyChoice {
+  color: #ffbf89;
+}
+.decision #whyChoice.positive {
+  color: #83edc7;
+}
+.decision .btn,
+.comparison-link {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  white-space: normal;
+}
+.decision .btn {
+  margin-top: 14px;
+}
+.compare-vis .token,
+.switchboard span {
+  border-radius: 7px;
+  background: #183749;
+  font:
+    600 0.92rem/1.5 Manrope,
+    sans-serif;
+  color: #9aebff;
+  padding: 6px 11px;
+}
+.compare-vis .dim-token {
+  background: #27314b;
+  color: #a5afcc;
+  text-decoration: line-through;
+}
+.switchboard {
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.switchboard span {
+  text-align: center;
+  color: #b3c0d8;
+  background: #1c283e;
+}
+.switchboard .lit {
+  color: #78efc8;
+  background: #16403e;
+}
+.switchboard .picked {
+  outline: 2px solid var(--tint);
+}
+@media (max-width: 1100px) {
+  .compare-grid.count-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .compare-grid,
+  .applications section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .applications section {
+    gap: 10px;
+  }
+  .inputs {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .variants button {
+    padding: 8px 11px;
+    font-size: 0.875rem;
+  }
+  .comparison-link .icon {
+    flex-shrink: 0;
+  }
+}
