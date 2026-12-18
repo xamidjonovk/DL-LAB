@@ -2,14 +2,15 @@
 
 O‘zbek tilida sun’iy neyron tarmoqlar bo‘yicha virtual laboratoriya. Har darsda ovozli animatsiya, boshqariladigan tajriba, nazariya, amaliy hisoblar, biznes mashqi va bilim sinovi bor.
 
-[DL-LAB saytini ochish](https://dl-lab.komildjonxyz.chatgpt.site/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4 va to‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0)
+[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4 va to‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0)
 
 A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal ishonchni 85% dan 50% ga tushirib, avtomatik qabul qilingan xatolarni sanang.
 
 ## Ikki ish muhiti
 
 - Mahalliy Flask nusxasi Python, NumPy va PyTorch bilan hisoblaydi. Windows’da DL-LAB.bat ni oching. GitHub klonida MP4 fayllar relizdan olinadi. To‘liq ZIPda videolar ham bor.
-- Internet nusxasi uchun `python build_site.py` model vaznlarini, namuna va sahifalarni `sites/neurolab/dist` ichiga chiqaradi. Shu papkani HTTP server bilan oching. `browser_inference.js` o‘qitilgan qatlamlarni brauzerda hisoblaydi. Fotosurat va CSV foydalanuvchi qurilmasida qayta ishlanadi. Rasmni kichraytirishda brauzer va Pillow orasida kichik farq bo‘lishi mumkin. Dars izlari va biznes misollari oldindan hisoblangan.
+- GitHub Pages uchun `python build_site.py --github-pages` buyrug‘i sahifalar va modellarni `.render/pages/DL-LAB` ichiga chiqaradi. Shu papka tarkibi `gh-pages` tarmog‘ining ildiziga joylanadi. Mahalliy tekshiruv uchun `python -m http.server 5186 --bind 127.0.0.1 -d .render/pages` ni ishga tushiring va `http://127.0.0.1:5186/DL-LAB/` manzilini oching.
+- Domen ildizidagi nusxa uchun `python build_site.py` model vaznlarini, namuna va sahifalarni `sites/neurolab/dist` ichiga chiqaradi. Shu papkani HTTP server bilan oching. `browser_inference.js` o‘qitilgan qatlamlarni brauzerda hisoblaydi. Fotosurat va CSV foydalanuvchi qurilmasida qayta ishlanadi. Rasmni kichraytirishda brauzer va Pillow orasida kichik farq bo‘lishi mumkin. Dars izlari va biznes misollari oldindan hisoblangan.
 - Testlar uchun `python -m unittest -q` ni bajaring. Playwright va Chrome o‘rnatilganida `python check_public.py http://127.0.0.1:5183/` brauzer hisoblarini PyTorch bilan solishtiradi. Avval `python -m http.server 5183 --bind 127.0.0.1 -d sites/neurolab/dist` ni ishga tushiring.
 
 ## Savdo loyihasi

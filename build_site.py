@@ -11,7 +11,8 @@ import torch
 import app as src
 from features import SENTIMENT
 
-dest = Path("sites/neurolab/dist")
+pages = "--github-pages" in sys.argv
+dest = Path(".render/pages/DL-LAB") if pages else Path("sites/neurolab/dist")
 data = dest / "learn"
 data.mkdir(parents=True, exist_ok=True)
 (dest / "andoza").mkdir(exist_ok=True)
@@ -81,6 +82,19 @@ def frontend():
         js.write_text(code, encoding="utf8")
 
 
+def github_pages():
+    """Mount the site at /DL-LAB/ without changing local API identifiers."""
+    prefix = "/DL-LAB"
+    (dest / ".nojekyll").touch()
+    files = [dest / sub / "index.html" for sub in (".", "lab", "andoza")]
+    for path in [*files, *(dest / "static").glob("*.js")]:
+        text = path.read_text(encoding="utf8")
+        for url in ("/static/", "/learn/", "/sample.csv", "/andoza/"):
+            text = text.replace('"' + url, '"' + prefix + url)
+        text = text.replace('frame.src = "/"', f'frame.src = "{prefix}/"')
+        path.write_text(text, encoding="utf8")
+
+
 def weights():
     sizes = {
         name: model(name, net)
@@ -120,5 +134,7 @@ def weights():
 
 if __name__ == "__main__":
     frontend()
+    if pages:
+        github_pages()
     if "--quick" not in sys.argv:
         weights()
