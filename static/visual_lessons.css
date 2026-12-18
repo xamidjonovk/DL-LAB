@@ -1,0 +1,79 @@
+/* Step-by-step diagrams for lessons A4–A8 */
+.visual-explainer { margin: 22px 0 28px; padding: clamp(16px, 2.2vw, 30px); border-radius: 16px; border: 1px solid var(--line); background: var(--soft); }
+.vx-head { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; }
+.vx-head > div > span { color:var(--jade); font-size:.85rem; font-weight:800; }
+.vx-head h3 { font-size:clamp(20px,1.6vw,27px); line-height:1.3; margin-top:6px; max-width:34ch; }
+.vx-counter { padding:5px 10px; border-radius:8px; background:var(--surface); color:var(--dim); font-weight:800; white-space:nowrap; }
+.vx-tabs { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px; margin:20px 0; }
+.vx-tabs button { white-space:normal; min-height:48px; text-align:left; font-size:.86rem; }
+.vx-tabs button[aria-pressed="true"] { background:#165ac3; border-color:#165ac3; color:#fff; }
+.vx-canvas { min-height:215px; display:grid; place-items:center; padding:24px; border-radius:12px; background:var(--surface); border:1px solid var(--line); overflow:auto; }
+.vx-flow { display:flex; justify-content:center; align-items:center; gap:14px; width:100%; flex-wrap:wrap; }
+.vx-block { min-width:130px; max-width:260px; text-align:center; display:flex; flex-direction:column; align-items:center; gap:8px; }
+.vx-block > span { font-size:.85rem; font-weight:800; color:var(--blue); }
+.vx-block small { color:var(--dim); line-height:1.4; }
+.vx-body { min-height:84px; min-width:130px; padding:14px; display:flex; align-items:center; justify-content:center; border-radius:12px; background:var(--sky); color:var(--ink); }
+.vx-body strong { font-size:1.16rem; line-height:1.35; }
+.vx-body code { color:var(--ink); line-height:1.65; white-space:pre; font-size:1rem; font-weight:700; }
+.vx-arrow { font-size:26px; font-weight:800; color:var(--jade); }
+.vx-grid { display:grid; grid-template-columns:repeat(5,17px); gap:3px; }
+.vx-grid:has(i:nth-child(9):last-child) {grid-template-columns:repeat(3,24px);}
+.vx-grid i { display:block; height:17px; border-radius:2px; background:var(--line); }
+.vx-grid:has(i:nth-child(9):last-child) i {height:24px}
+.vx-grid i.on {background:var(--inkBlue)}
+.vx-chips {display:flex; gap:6px; flex-wrap:wrap; justify-content:center}
+.vx-chips b {background:var(--surface); color:var(--ink); padding:7px 10px; border-radius:7px; font-size:.94rem}
+.vx-bars {min-width:185px; display:grid; gap:8px; text-align:left}
+.vx-bars div {display:grid; grid-template-columns:75px 1fr 36px; align-items:center; gap:6px; color:var(--ink); font-size:.8rem}
+.vx-bars i {height:9px; border-radius:8px; background:var(--line); overflow:hidden}
+.vx-bars em {display:block;height:100%;background:var(--inkBlue);border-radius:8px}
+.vx-types {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%}
+.vx-types div {display:grid;gap:10px;padding:18px;border-radius:12px;background:var(--sky);color:var(--ink)}
+.vx-types div:nth-child(2) {background:var(--mint)}
+.vx-types div:nth-child(3) {background:var(--warm)}
+.vx-types b {color:var(--blue);font-size:1.1rem}
+.vx-types span,.vx-types code {font-size:.9rem; overflow-wrap:anywhere}
+.vx-detail {padding:18px 2px 4px}
+.vx-detail b {color:var(--blue)}
+.vx-detail p {margin:5px 0 0; color:var(--ink);line-height:1.6;max-width:75ch}
+.vx-actions {display:flex;gap:10px; margin-top:16px;flex-wrap:wrap}
+.vx-actions button {min-height:44px}
+.vx-note {margin:16px 0 0 !important;color:var(--dim);font-size:.9rem}
+@media(max-width:650px) {
+ .vx-tabs {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .vx-canvas {padding:18px 10px;min-height:190px}
+ .vx-types {grid-template-columns:1fr}
+ .vx-types div {grid-template-columns:1fr 2fr;align-items:center;padding:12px}
+ .vx-flow {gap:8px}
+ .vx-block {min-width:100px}
+ .vx-body {min-width:100px}
+ .vx-arrow {font-size:20px}
+}
+
+.vx-live {margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.vx-live h4 {font-size:1.1rem;margin:0;color:var(--ink)}
+.vx-live>p {margin:6px 0 13px;color:var(--dim);line-height:1.5}
+.vx-live-choices {display:flex;flex-wrap:wrap;gap:8px}
+.vx-live-choices button {white-space:normal;min-height:42px;text-align:left}
+.vx-live-choices button[aria-pressed="true"] {background:#165ac3;color:#fff;border-color:#165ac3}
+.vx-live-status {color:var(--dim)}
+.vx-live-input {display:flex;gap:10px;align-items:center;font-weight:700;color:var(--ink);margin:16px 0}
+.vx-live-input img,.vx-live-grid img {width:64px;height:64px;image-rendering:pixelated;border-radius:8px;background:#111}
+.vx-live-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}
+.vx-live-grid>div {display:flex;flex-direction:column;gap:5px;padding:15px;border-radius:10px;background:var(--surface);border:1px solid var(--line);min-width:0}
+.vx-live-grid b {color:var(--blue)}
+.vx-live-grid strong {color:var(--ink);font-size:1.1rem}
+.vx-live-grid small {color:var(--dim);line-height:1.5}
+.vx-live-grid .compare-vis {min-height:0;margin:0;color:var(--blue)}
+.vx-live-grid .compare-vis svg {max-height:80px}
+[data-theme="day"] .vx-live-grid .compare-vis svg polyline[stroke-dasharray] {stroke:#273a57}
+
+
+.brand-logo {display:flex;align-items:center;background:#fff;border-radius:9px;padding:9px 12px;width:max-content;min-height:55px;margin-bottom:12px}
+.brand-logo img {display:block;max-width:130px;max-height:36px;object-fit:contain}
+.brand-logo img[alt^="TensorFlow"] {width:36px;height:36px}
+.network-art {margin:22px 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#071324}
+.network-art img {width:100%;display:block;max-height:340px;object-fit:cover}
+.network-art figcaption {font-size:.87rem;color:#d5e4f5;padding:10px 16px}
+
+.brand-logo img[alt^="PyTorch"] {width:130px;height:auto}
