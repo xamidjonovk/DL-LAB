@@ -34,12 +34,6 @@ const comparisons = [
         "https://developers.google.com/edge/litert/libraries/modify/text_classification",
       ],
     ],
-    test: [
-      "Sizga 0 va 1 oralig‘ida xarid ehtimoli kerak. Chiqishga qaysi birini qo‘yasiz?",
-      ["Sigmoid", "ReLU"],
-      0,
-      "Sigmoid qiymatni shu oraliqqa keltiradi. ReLU chiqishi 1 dan ham katta bo‘lishi mumkin. Ehtimol qanchalik ishonchli ekanini alohida tekshiramiz.",
-    ],
   },
   {
     question: "Nega bir xil safar vaqti o‘zgarib qoldi?",
@@ -68,12 +62,6 @@ const comparisons = [
         "Masalan, bir filial safarni soniyada, boshqasi daqiqada yozishi mumkin. ML.VALIDATE_DATA_SKEW o‘quv va amaldagi belgilar taqsimotini solishtiradi. Katta farq chiqsa, avval o‘lchov birligi va ma’lumot manbasini tekshiring.",
         "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-validate-data-skew",
       ],
-    ],
-    test: [
-      "Ertangi talabni baholash uchun qaysi kunlarni testga ajratasiz?",
-      ["Tasodifiy aralash kunlarni", "Tarix oxiridagi kunlarni"],
-      1,
-      "Kelajakni baholaganda model faqat undan oldingi tarixdan o‘rganishi kerak. Masshtab va bo‘sh qiymatni to‘ldirish qoidasi ham shu tarixdan olinadi.",
     ],
   },
   {
@@ -104,15 +92,6 @@ const comparisons = [
         "https://github.com/facebookresearch/dlrm",
       ],
     ],
-    test: [
-      "Nega faqat chiziqli qatlamlarni ketma-ket qo‘shish XORni hal qilmaydi?",
-      [
-        "Ularni bitta chiziqli hisobga keltirish mumkin",
-        "Neyronlar soni doim juft bo‘lishi kerak",
-      ],
-      0,
-      "Chiziqli amallar va siljishlar ketma-ketligi yana bitta vaznli yig‘indi va siljishga teng. ReLU esa bu cheklovni o‘zgartiradi.",
-    ],
   },
   {
     question: "Bir xil rasmni ANN va CNN qanday o‘qiydi?",
@@ -140,12 +119,6 @@ const comparisons = [
         "SSD MobileNetV2 kameradagi tasvirdan belgilar oladi. Detektor bir nechta obyektning nomi va joylashuvini chiqarishi mumkin. DL-LAB tasniflagichi butun rasm uchun bitta sinf tanlaydi. Mobil ilovada aniqlik bilan birga bir kadrni hisoblash vaqtini ham o‘lchang.",
         "https://developers.google.com/edge/mediapipe/solutions/vision/object_detector",
       ],
-    ],
-    test: [
-      "Bir xil kichik belgini rasmning turli burchaklarida izlash uchun qaysi mexanizm mos?",
-      ["Har joyga alohida vazn", "Bitta filtrni siljitish"],
-      1,
-      "CNN bitta naqsh uchun o‘rgangan vaznlarini turli joylarda qayta ishlatadi. Joylashuv ham kerak bo‘lsa, detektor chiqishi zarur.",
     ],
   },
   {
@@ -193,15 +166,6 @@ const comparisons = [
         "https://github.com/xiph/rnnoise/blob/main/training/rnn_train.py",
       ],
     ],
-    test: [
-      "Bitta haftada GRU yutdi. Keyingi oy uchun nima qilasiz?",
-      [
-        "Bir nechta ketma-ket davrda sinayman",
-        "Har qanday mahsulotga GRU tanlayman",
-      ],
-      0,
-      "Modelni turli davrlardagi o‘rtacha xato va ishlash xarajati bo‘yicha tanlang. Sinov ma’lumotini o‘qitishga qo‘shmang.",
-    ],
   },
   {
     question: "So‘zlar o‘rni almashsa, ma’no saqlanadimi?",
@@ -236,12 +200,6 @@ const comparisons = [
         "Suhbat davomida mijozning kayfiyati o‘zgarishini kuzatish mumkin. Amaliy savol — nechta salbiy xabar e’tiborsiz qoldi? Servisning ichki modeli DL-LAB’dagidan farq qilishi mumkin.",
         "https://docs.cloud.google.com/gemini-enterprise-cx/insights/sentiment-analysis?hl=en",
       ],
-    ],
-    test: [
-      "“Toshkent Buxoro” va “Buxoro Toshkent” yo‘nalishlarida nega o‘rtacha vektor bir xil?",
-      ["Ikkala yo‘nalish ham bir xil", "Vektorlar to‘plami bir xil"],
-      1,
-      "Birinchi shahar jo‘nash joyi bo‘lsa, manzil o‘zgaradi. Ikkala vektorning o‘rtachasi esa qaysi shahar birinchi yozilganini saqlamaydi.",
     ],
   },
   {
@@ -282,12 +240,6 @@ const comparisons = [
         "https://huggingface.co/docs/transformers/tasks/language_modeling",
       ],
     ],
-    test: [
-      "“Mahsulot _ qancha turadi” gapida “qancha turadi”dan foydalanish zarur. Qaysi usul mos?",
-      ["Ikki tomonlama MLM", "Faqat chap tomonga qaraydigan dekoder"],
-      0,
-      "Yashirilgan joydan keyingi so‘zlar ham dalil bo‘la oladi. MLM ularni shu qadamda ko‘radi.",
-    ],
   },
   {
     question: "Rasmni yaratish va tanish qanday farqlanadi?",
@@ -327,12 +279,6 @@ const comparisons = [
         "Dizayner osmon, daraxt va suv joylarini bo‘yab beradi. Generator shu xaritaga mos manzara hosil qiladi. Natijani topshiriqqa moslik va variantlar xilma-xilligi bilan baholang.",
         "https://blogs.nvidia.com/blog/what-is-gaugan-ai-art-demo/",
       ],
-    ],
-    test: [
-      "Eskizda etik chizilganini tekshirish uchun qaysi chiqishga qaraysiz?",
-      ["Diskriminatorning haqiqiylik balliga", "CNN ning etik sinfi ulushiga"],
-      1,
-      "Tasvir haqiqiyga o‘xshab turib ham boshqa kiyimni aks ettirishi mumkin. Toifani tasniflagich tekshiradi.",
     ],
   },
 ];
@@ -459,7 +405,7 @@ async function comparisonData(unit, i) {
         const lines = `<svg viewBox="0 0 260 120" role="img" aria-label="7 kun. Asl sotuv ${actual.join(", ")}. Bashorat ${model.pred.map(Math.round).join(", ")}."><path d="M10 107H250 M10 62H250 M10 17H250" stroke="#293952"/><polyline stroke="#e2ebf8" stroke-dasharray="5 4" points="${points(actual)}" fill="none" stroke-width="2.5"/><polyline stroke="currentColor" points="${points(model.pred)}" fill="none" stroke-width="3"/></svg>`;
         return result(
           fmt(model.mae) + " dona",
-          "Kunlik MAE · oq chiziq asl sotuv, ranglisi taxmin",
+          "Kunlik MAE · uzuq chiziq asl sotuv, ranglisi taxmin",
           null,
           lines,
         );
@@ -533,7 +479,6 @@ function compareLesson() {
   const k = page,
     c = comparisons[k],
     stamp = serial;
-  const [ask, answers, correctIndex, reason] = c.test;
   $("stage").innerHTML = `<article class="comparison">
  <div class="compare-intro"><h2>${esc(c.question)}</h2><p>${esc(c.idea)}</p></div>
  <div class="inputs"><div id="commonInput"></div><div class="variants" role="group" aria-label="Kirishni tanlang">${c.options.map((s, i) => `<button data-variant="${i}" aria-pressed="${i === 0}">${esc(s)}</button>`).join("")}</div></div>
@@ -544,8 +489,7 @@ function compareLesson() {
  <article class="applications"><h2>Real loyihalarda qanday ishlaydi?</h2>
  ${c.projects.map(([field, project, description, url]) => `<section><div><h3>${esc(field)}</h3><a target="_blank" rel="noopener" href="${url}">${esc(project)} ${icon("external")}</a></div><p>${esc(description)}</p></section>`).join("")}
  </article>
- <article class="decision"><h2>Qaysi usulni tanlaysiz?</h2><p>${esc(ask)}</p><div class="variants">${answers.map((v, i) => `<button data-pick="${i}" aria-pressed="false">${esc(v)}</button>`).join("")}</div><p id="whyChoice" role="status"></p>
- <a href="${link(k, 5)}" class="btn">${icon("box")} Biznes mashqi</a></article>`;
+ <div class="bizLink"><a href="${link(k, 5)}" class="btn">${icon("box")} Biznes mashqi</a></div>`;
   let request = 0;
   async function change(i) {
     const ticket = ++request,
@@ -578,18 +522,6 @@ function compareLesson() {
   }
   all("[data-variant]").forEach(
     (b) => (b.onclick = () => change(+b.dataset.variant)),
-  );
-  all("[data-pick]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        const right = +b.dataset.pick === correctIndex;
-        all("[data-pick]").forEach((btn) =>
-          btn.setAttribute("aria-pressed", String(btn === b)),
-        );
-        $("whyChoice").textContent =
-          (right ? "To‘g‘ri. " : "Qayta o‘ylab ko‘ring. ") + reason;
-        $("whyChoice").className = right ? "positive" : "warn";
-      }),
   );
   change(0);
 }

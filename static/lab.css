@@ -6,12 +6,13 @@
 }
 :root {
   color-scheme: dark;
+  --ink: #f0f4ff;
   --bg: #080d19;
   --surface: #10192b;
   --line: #253149;
   --dim: #a8b6ce;
   --blue: #66ddff;
-  --lilac: #baa3ff;
+  --lilac: #87dec9;
   --rail: 254px;
 }
 * {
@@ -23,7 +24,7 @@ body {
     550 15px/1.55 Manrope,
     Segoe UI,
     sans-serif;
-  color: #f0f4ff;
+  color: var(--ink);
   background: var(--bg);
   font-variant-numeric: tabular-nums;
 }
@@ -137,13 +138,13 @@ button:disabled {
   cursor: default;
 }
 .primary {
-  background: linear-gradient(115deg, #416bf2, #7157e9);
-  border-color: #8178f8;
+  background: #215cd0;
+  border-color: #215cd0;
   color: white;
   box-shadow: inset 0 1px #ffffff24;
 }
 .primary:hover {
-  background: #5d75ff;
+  background: #134cba;
 }
 .icon {
   height: 1.32em;
@@ -173,7 +174,7 @@ aside {
   font-weight: 800;
   letter-spacing: -1.3px;
   gap: 0;
-  height: 78px;
+  height: 68px;
   flex-shrink: 0;
   padding: 0 10px;
 }
@@ -196,7 +197,7 @@ aside {
 }
 #lessons a {
   font-size: 14px;
-  padding: 14px 12px;
+  padding: 13px 12px;
   color: #c0cde3;
   border-radius: 11px;
   gap: 11px;
@@ -222,7 +223,7 @@ aside {
 #lessons .on {
   color: #fff;
   border-color: #374d88;
-  background: linear-gradient(105deg, #173658, #22224e);
+  background: #163152;
 }
 #lessons .on .icon,
 #lessons .on small {
@@ -231,31 +232,6 @@ aside {
 .spacer {
   flex: 1;
   min-height: 20px;
-}
-.status {
-  padding: 14px 10px 24px;
-  font-size: 14px;
-  color: #bbc9e1;
-}
-.status b {
-  color: var(--blue);
-}
-progress {
-  display: block;
-  margin: 11px 0;
-  width: 100%;
-  height: 6px;
-  appearance: none;
-  border: none;
-  border-radius: 6px;
-  overflow: hidden;
-  background: #243149;
-}
-progress::-webkit-progress-bar {
-  background: #243149;
-}
-progress::-webkit-progress-value {
-  background: #65daff;
 }
 .return {
   border-top: 1px solid var(--line);
@@ -275,7 +251,7 @@ main {
   margin-left: var(--rail);
 }
 header {
-  height: 78px;
+  height: 68px;
   border-bottom: 1px solid var(--line);
   padding: 0 clamp(20px, 3.3vw, 62px);
   background: #0b1221;
@@ -297,87 +273,6 @@ header .row:first-child > .icon {
   padding: 0 clamp(20px, 3.3vw, 62px) 42px;
   margin: auto;
 }
-#hero {
-  position: relative;
-  display: flex;
-  align-items: center;
-  min-height: clamp(195px, 16vw, 265px);
-  isolation: isolate;
-  padding: 24px 0;
-}
-#hero:after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: 0 -2% 0 auto;
-  width: 49%;
-  background: url(brain.png) center right 22% / auto 118% no-repeat;
-  mix-blend-mode: screen;
-  mask-image:
-    linear-gradient(90deg, transparent, black 29%, black 86%, transparent),
-    linear-gradient(0deg, transparent, #000 12%, #000 87%, transparent);
-  mask-composite: intersect;
-}
-#hero:before {
-  position: absolute;
-  content: "";
-  inset: 0;
-  z-index: -2;
-  background: radial-gradient(
-    ellipse 48% 86% at 78% 49%,
-    #112c5785,
-    transparent
-  );
-}
-#hero > div {
-  width: 64%;
-  max-width: 740px;
-}
-#label {
-  display: flex;
-  gap: 12px;
-  align-items: center;
-  color: #92cafa;
-  font-size: 0.93em;
-  font-weight: 650;
-  margin-bottom: 12px;
-}
-#label b {
-  line-height: 1;
-  padding: 6px 9px;
-  color: #80e6ff;
-  border-radius: 7px;
-  background: #12314b;
-  border: 1px solid #235580;
-}
-#intro {
-  max-width: 590px;
-  margin-top: 12px;
-  font-size: 1.04em;
-}
-.tabs {
-  border-bottom: 1px solid var(--line);
-  margin-bottom: 22px;
-  gap: 20px;
-}
-#tabs {
-  gap: clamp(16px, 2.2vw, 40px);
-}
-#tabs a {
-  gap: 8px;
-  white-space: nowrap;
-  color: #a3b3cd;
-  padding: 15px 1px;
-  font-weight: 700;
-  border-bottom: 3px solid transparent;
-  margin-bottom: -1px;
-}
-#tabs .on,
-#tabs a:hover {
-  border-color: var(--blue);
-  color: var(--blue);
-}
-#guide,
 .link {
   background: none;
   border: none;
@@ -386,7 +281,7 @@ header .row:first-child > .icon {
 }
 article {
   border: 1px solid #293753;
-  border-radius: 19px;
+  border-radius: 16px;
   background: var(--surface);
   overflow: hidden;
   box-shadow: 0 15px 50px #02051038;
@@ -525,14 +420,14 @@ input[type="range"] {
   gap: 14px;
   border-radius: 14px;
   background: #121c33;
-  border-left: 3px solid #9372ff;
+  border-left: 3px solid var(--jade);
 }
 .task .icon {
   color: var(--lilac);
   margin-top: 3px;
 }
 .task strong {
-  color: #cfbcff;
+  color: var(--jade);
 }
 .task p {
   margin-top: 4px;
@@ -641,37 +536,12 @@ pre {
   padding: 16px;
   color: #a3dfff;
   font-size: 14px;
-  max-height: 450px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
 }
 code,
 pre {
   font-family: Consolas, monospace;
-}
-.question,
-.result {
-  border-top: 1px solid var(--line);
-  padding: 21px 0;
-}
-.question:first-of-type {
-  margin-top: 17px;
-}
-.choices {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-  margin-top: 14px;
-}
-.choices button {
-  white-space: normal;
-  text-align: left;
-}
-.yes {
-  background: #123e36;
-  border-color: #5beec2;
-}
-.no {
-  background: #442539;
-  border-color: #ff997d;
 }
 dialog {
   background: #10192b;
@@ -908,19 +778,11 @@ td {
   font-size: clamp(17px, 1.3vw, 23px);
 }
 .present aside,
-.present #hero:after,
-.present #hero:before,
+.present #drawing,
 .present #intro,
 .present #label,
 .present #menu {
   display: none;
-}
-.present #hero {
-  min-height: 0;
-  padding: 14px 0 0;
-}
-.present #hero > div {
-  width: 100%;
 }
 .present h1 {
   font-size: 1.65em;
@@ -948,24 +810,11 @@ td {
     padding-left: 23px;
     padding-right: 23px;
   }
-  #tabs {
-    gap: 16px;
-  }
-  #guide span {
-    display: none;
-  }
   .machine {
     grid-template-columns: minmax(0, 1fr) 260px;
   }
   .controls {
     padding: 16px;
-  }
-  #hero:after {
-    background-size: auto 104%;
-    background-position: right 10% center;
-  }
-  .tabs {
-    gap: 10px;
   }
 }
 @media (max-width: 990px) {
@@ -1015,25 +864,11 @@ td {
     border-left: 0;
     border-top: 1px solid var(--line);
   }
-  #hero > div {
-    width: 70%;
-  }
-  #hero:after {
-    background-size: 100% auto;
-    background-position: right center;
-    width: 42%;
-  }
   .controls label:last-child {
     margin: 0;
   }
   .steps {
     grid-template-columns: 1fr;
-  }
-  #tabs {
-    overflow: auto;
-  }
-  #tabs a {
-    font-size: 14px;
   }
   .boardTitle,
   .flow {
@@ -1041,9 +876,6 @@ td {
   }
   .line {
     flex-wrap: wrap;
-  }
-  .line.tabs {
-    flex-wrap: nowrap;
   }
   .rasters .icon {
     display: none;
@@ -1084,46 +916,9 @@ td {
   .present header {
     justify-content: flex-end;
   }
-  #hero {
-    min-height: 176px;
-    padding: 18px 0;
-  }
-  #hero > div {
-    width: 100%;
-  }
-  #hero:after {
-    top: -25%;
-    width: 40%;
-    right: -3%;
-    opacity: 0.76;
-  }
   h1 {
     font-size: 27px;
     max-width: 72%;
-  }
-  #label {
-    font-size: 11px;
-    max-width: 65%;
-    gap: 6px;
-  }
-  #intro {
-    font-size: 13px;
-    margin-top: 15px;
-  }
-  #tabs {
-    gap: 14px;
-  }
-  #tabs a {
-    font-size: 13px;
-  }
-  #tabs .icon {
-    display: none;
-  }
-  .tabs {
-    margin-bottom: 14px;
-  }
-  #guide {
-    padding-left: 6px;
   }
   #actions {
     flex-wrap: wrap;
@@ -1246,21 +1041,6 @@ td {
 #lessons small {
   white-space: nowrap;
 }
-#hero:after {
-  width: min(46%, 41vw);
-  background-position: right center;
-  background-size: 100% 112%;
-  mask-image:
-    linear-gradient(90deg, transparent, black 35%, black 88%, transparent),
-    linear-gradient(0deg, transparent, black 14%, black 84%, transparent);
-}
-#hero:before {
-  background: radial-gradient(
-    ellipse 40% 66% at 78% 49%,
-    #112c5785,
-    transparent
-  );
-}
 #walk {
   margin-top: 18px;
   background: #0a1324;
@@ -1321,35 +1101,16 @@ td {
 .split h3 {
   overflow-wrap: anywhere;
 }
-#hero #intro {
-  max-width: 94%;
-}
 .plan ol {
   padding-left: 22px;
-}
-.present #guide span {
-  display: inline;
 }
 @media (min-width: 991px) and (max-height: 820px) {
   .brand,
   header {
     height: 64px;
   }
-  #hero {
-    min-height: 170px;
-    padding: 16px 0;
-  }
-  #hero:after {
-    width: min(42%, 360px);
-  }
-  #intro {
-    font-size: 0.98em;
-  }
   #lessons a {
     padding-block: 11px;
-  }
-  .tabs {
-    margin-bottom: 16px;
   }
   .boardTitle,
   .flow {
@@ -1363,14 +1124,6 @@ td {
     padding-block: 14px;
   }
 }
-@media (min-width: 781px) and (max-width: 1120px) {
-  .present #guide span {
-    display: none;
-  }
-  #hero > div {
-    width: 61%;
-  }
-}
 @media (max-width: 780px) {
   .blocks {
     grid-template-columns: repeat(2, 1fr);
@@ -1382,35 +1135,8 @@ td {
   #walk {
     padding: 12px;
   }
-  .present #guide span {
-    display: none;
-  }
-  #hero:after {
-    background-size: 100% auto;
-    width: 40%;
-  }
-  #hero #intro {
-    max-width: 100%;
-  }
 }
 @media (max-width: 600px) {
-  #hero:after {
-    width: 37%;
-    top: -28%;
-  }
-  #hero {
-    min-height: 184px;
-  }
-  #hero h1 {
-    font-size: 24px;
-    max-width: 66%;
-  }
-  #hero #label {
-    max-width: 66%;
-  }
-  .present #hero h1 {
-    max-width: 100%;
-  }
   .blocks button {
     font-size: 0.9em;
   }
@@ -1467,12 +1193,6 @@ td {
     font-size: 10.5pt;
   }
 }
-@media (min-width: 781px) {
-  #hero:after {
-    width: min(42%, clamp(349px, 29vw, 476px));
-    background-size: 100% auto;
-  }
-}
 @media (max-width: 780px) {
   .present .controls {
     gap: 12px;
@@ -1493,12 +1213,6 @@ td {
   }
   .controls .row {
     flex-wrap: wrap;
-  }
-  #tabs {
-    gap: 11px;
-  }
-  #tabs a {
-    font-size: 12px;
   }
   .return {
     padding-top: 12px;
