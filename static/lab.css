@@ -75,8 +75,7 @@ input,
 button,
 select,
 .btn,
-input[type="text"],
-#search {
+input[type="text"] {
   border: 1px solid #30405c;
   background: #162137;
   padding: 9px 14px;
@@ -546,8 +545,7 @@ input[type="range"] {
   padding: clamp(16px, 2.2vw, 36px);
 }
 .pad p,
-.plan p,
-.entry p {
+.plan p {
   margin: 10px 0 16px;
   line-height: 1.75;
 }
@@ -650,7 +648,6 @@ pre {
   font-family: Consolas, monospace;
 }
 .question,
-.entry,
 .result {
   border-top: 1px solid var(--line);
   padding: 21px 0;
@@ -695,23 +692,12 @@ dialog::backdrop {
   margin-top: 15px;
 }
 .plan b,
-.entry b,
-.entry a,
 summary {
   color: var(--blue);
 }
 .plan details {
   margin-bottom: 18px;
 }
-.entry code {
-  display: block;
-  margin-top: 10px;
-  color: #c6b0ff;
-}
-.entry:last-child {
-  padding-bottom: 0;
-}
-#search,
 #text {
   flex: 1;
 }
@@ -1242,10 +1228,6 @@ td {
   #print * {
     color: #111;
   }
-  #print .entry {
-    padding: 9px 0;
-    break-inside: avoid;
-  }
   #print .scroll {
     overflow: visible;
   }
@@ -1453,7 +1435,7 @@ td {
   border-radius: 10px;
   margin-bottom: 20px;
 }
-#sheetActions {
+#planActions {
   flex-wrap: wrap;
 }
 @media print {
