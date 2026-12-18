@@ -129,7 +129,7 @@ function demo(l) {
 }
 function theory(l) {
   $("stage-1").innerHTML =
-    `<article class="pad concepts">${conceptIntro(page)}${page === 2 ? '<figure class="network-art"><img src="/DL-LAB/static/neural-network-illustration.webp" alt="Kirish, yashirin va chiqish qatlamlari tasvirlangan neyron tarmoqning badiiy maketi"><figcaption>Qatlamlar maketi. Haqiqiy tarmoqdagi neyronlar va bog‘lanishlar soni masalaga bog‘liq.</figcaption></figure>' : ""}<div id="visual-explainer" class="visual-explainer"></div><div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page, 6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
+    `<article class="pad concepts">${conceptIntro(page)}<div id="visual-explainer" class="visual-explainer"></div><div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page, 6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
   illustrate();
   renderVisualLesson(page);
 }
