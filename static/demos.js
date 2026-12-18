@@ -30,6 +30,7 @@ function requestLab() {
   return async (endpoint, data, render) => {
     const ticket = ++latest;
     $("error").hidden = true;
+    labBook.pending();
     try {
       const res = await localInference("/api/lab/" + endpoint, {
         method: "POST",
@@ -38,9 +39,22 @@ function requestLab() {
       if (!res.ok)
         throw Error((await res.json()).error || "Ma’lumotni tekshiring.");
       const out = await res.json();
+      // A classroom server left running during an update may only return
+      // the mixed vector. Obtain its endpoints from the same seed.
+      if (endpoint === "latent" && !out.endpoints && serial === stamp && ticket === latest) {
+        out.endpoints = await Promise.all([0, 100].map(async mix => {
+          if (+data.mix === mix) return out.code;
+          const response = await localInference("/api/lab/latent", {
+            method: "POST", body: new URLSearchParams({...data, mix}),
+          });
+          if (!response.ok) throw Error("Vektorlar yuklanmadi. Qayta urinib ko‘ring.");
+          return (await response.json()).code;
+        }));
+      }
       if (serial === stamp && ticket === latest) render(out);
     } catch (err) {
       if (serial === stamp && ticket === latest) {
+        labBook.pending(true);
         $("error").hidden = false;
         $("error").textContent = err.message;
       }
@@ -185,6 +199,7 @@ function neuron() {
       icon("next");
     $("animate").innerHTML =
       icon(paused ? "play" : "pause") + (paused ? "Davom etish" : "Pauza");
+    labBook.update({x, w, b, z, y, name});
   }
   $("change").onclick = () => {
     $("weights").hidden = !$("weights").hidden;
@@ -369,12 +384,19 @@ function pixels(cnn) {
         val +
         "</span><span>Test 10 000</span></div><p>Faqat o‘quv misoli. DL-LAB loyihasining saqlangan vaznlari o‘zgarmaydi.</p>";
     }
+    labBook.update({
+      data, x, y, idx, k, patch: patch(x, y), z: conv(x, y),
+      pooled: pool[y >> 1][x >> 1],
+      selectPoint(u,v) { point.x=u; point.y=v; draw(); }
+    });
   }
-  const refresh = () =>
+  const refresh = () => {
+    data = null;
     load("pixels", { item: $("product").value, sample: idx }, (d) => {
       data = d;
       draw();
     });
+  };
   $("product").onchange = refresh;
   $("sample").onclick = () => {
     idx = (idx + 1) % 1000;
@@ -384,7 +406,7 @@ function pixels(cnn) {
   refresh();
 }
 function xor() {
-  let A, B, epoch, loss, timer;
+  let A, B, epoch, loss, timer, predictions;
   const rows = [
     [-1, -1, 0],
     [-1, 1, 1],
@@ -407,6 +429,13 @@ function xor() {
       : [x, y];
     return [h, sigmoid(sum(h.map((v, i) => v * B[i])) + B.at(-1))];
   }
+  function measure() {
+    const probs = rows.map(([x, y]) => forward(x, y)[1]);
+    predictions.push(probs);
+    loss.push(-sum(probs.map((p, i) =>
+      Math.log(Math.max(1e-9, rows[i][2] ? p : 1 - p))
+    )) / rows.length);
+  }
   function update() {
     const da = A.map(() => [0, 0, 0]),
       db = B.map(() => 0);
@@ -426,13 +455,7 @@ function xor() {
     A.forEach((r, i) => r.forEach((_, j) => (A[i][j] -= rate * da[i][j])));
     B = B.map((v, i) => v - rate * db[i]);
     epoch++;
-    loss.push(
-      -sum(
-        rows.map(([x, y, t]) =>
-          Math.log(Math.max(1e-9, t ? forward(x, y)[1] : 1 - forward(x, y)[1])),
-        ),
-      ) / 4,
-    );
+    measure();
   }
   function draw() {
     const ctx = $("xor").getContext("2d");
@@ -491,6 +514,7 @@ function xor() {
       (epoch ? plot([sampled], colors, false, epoch) : "");
     $("train").textContent = timer ? "Pauza" : "O‘qitish";
     value("eta", 2);
+    labBook.update({A, B, rows, epoch, loss, sampled, correct, predictions});
   }
   function stop() {
     clearInterval(timer);
@@ -515,13 +539,9 @@ function xor() {
       : [];
     $("structure").innerHTML = networkPicture(A.length ? [2, 4, 1] : [2, 1]);
     B = A.length ? [0.7, -0.52, 0.31, 0.2, -0.2] : [0.4, 0.7, -0.1];
-    loss = [
-      -sum(
-        rows.map(([x, y, t]) =>
-          Math.log(t ? forward(x, y)[1] : 1 - forward(x, y)[1]),
-        ),
-      ) / 4,
-    ];
+    predictions = [];
+    loss = [];
+    measure();
     draw();
   }
   $("train").onclick = () => {
@@ -541,7 +561,7 @@ function xor() {
     stop();
     run(500);
   };
-  $("eta").oninput = () => value("eta", 2);
+  $("eta").oninput = draw;
   $("arch").onchange = init;
   dispose = stop;
   init();
@@ -574,6 +594,7 @@ function heat(vectors) {
 }
 function series() {
   const ask = requestLab();
+  let original;
   action(
     choose() +
       options(
@@ -590,7 +611,10 @@ function series() {
   function refresh(reset) {
     const body = { item: $("product").value, offset: $("week").value };
     if (!reset) body.last = value("last");
+    if (reset) $("last").disabled = true;
     ask("series", body, (d) => {
+      if (reset) original = d.models;
+      $("last").disabled = false;
       $("last").value = d.row[27];
       value("last");
       const models = ["RNN", "LSTM", "GRU"].map((n) => [n, d.models[n]]);
@@ -642,7 +666,8 @@ function series() {
               "</tr>",
           )
           .join("") +
-        "</table>";
+          "</table>";
+      labBook.update({...d, originalModels:original});
     });
   }
   $("original").onclick =
@@ -794,6 +819,7 @@ function words(attention) {
           .join("") +
         "</div>";
     }
+    labBook.update({out, focus});
   }
   function run() {
     out = null;
@@ -862,6 +888,7 @@ function latent() {
               "</div>",
           )
           .join("");
+        labBook.update({d, seed});
       },
     );
   }

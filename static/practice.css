@@ -1,0 +1,579 @@
+/* The practical view shares the lesson theme and keeps the tools in reach. */
+body[data-group="practice"] {
+  --violet: #bb9aff;
+  --anchor: 72px;
+}
+[data-theme="day"] body[data-group="practice"] {
+  --violet: #7641bb;
+}
+[data-group="practice"] #hero {
+  padding-block: 20px 16px;
+}
+[data-group="practice"] #hero h1 {
+  font-size: clamp(25px, 2.25vw, 38px);
+}
+[data-group="practice"] #hero #intro {
+  margin-top: 7px;
+  max-width: 83ch;
+}
+[data-group="practice"] #drawing {
+  max-width: 218px;
+}
+[data-group="practice"] .lessonNav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--bg);
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 16px;
+  padding: 5px 0;
+}
+[data-group="practice"] #tabs {
+  margin: 0;
+}
+[data-group="practice"] #section-0 > .section-heading {
+  display: none;
+}
+[data-group="practice"]
+  :is(
+    .lesson-section,
+    #trace article,
+    #analysisLab,
+    #trainingLab,
+    #stage-0,
+    #logLab
+  ) {
+  scroll-margin-top: var(--anchor);
+}
+#labNav {
+  position: relative;
+  display: flex;
+  gap: 6px;
+  align-items: stretch;
+  overflow: auto;
+  scrollbar-width: thin;
+  background: var(--bg);
+  margin: 0;
+}
+#labNav button {
+  font-size: 0.93em;
+  font-weight: 700;
+  background: none;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  color: var(--dim);
+  padding: 12px clamp(9px, 1.1vw, 18px);
+  gap: 7px;
+  transform: none;
+}
+#labNav button:is(:hover, [aria-current]) {
+  border-color: var(--jade);
+  color: var(--jade);
+}
+#labNav button:focus-visible {
+  outline-offset: -4px;
+}
+#labPending {
+  padding: 14px;
+  color: var(--dim);
+}
+#labResults[inert] {
+  opacity: 0.63;
+}
+.log-strip,
+#readings,
+.lc-heading,
+.lc-foot,
+.lc-key,
+.lc-key span,
+.lc-reading,
+.lc-heading h3 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.log-strip,
+.lc-heading,
+.lc-foot {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.log-strip {
+  padding: 15px 0 12px;
+  border-bottom: 1px solid var(--line);
+}
+#readings {
+  flex: 1 1 430px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+#readings > div {
+  padding-inline: clamp(12px, 2vw, 32px);
+  border-left: 1px solid var(--line);
+}
+#readings > div:first-child {
+  padding-left: 0;
+  border: none;
+}
+#readings span {
+  display: block;
+  font-size: 0.86em;
+  color: var(--dim);
+}
+#readings strong {
+  font-size: 1.38em;
+  letter-spacing: -0.035em;
+}
+#readings small {
+  margin-left: 10px;
+  color: var(--amber);
+  white-space: nowrap;
+}
+#recordLab {
+  background: var(--mint);
+  color: var(--jade);
+  border-color: var(--jade);
+}
+.lc-foot {
+  font-size: 0.87em;
+  color: var(--dim);
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+.lc-foot small {
+  font-size: inherit;
+}
+#labNotice {
+  color: var(--jade);
+}
+#logLab {
+  margin-bottom: 18px;
+}
+#logLab summary,
+.training-source summary {
+  font-weight: 750;
+  cursor: pointer;
+  padding: 9px 0;
+  color: var(--inkBlue);
+}
+#logCount {
+  color: var(--jade);
+  background: var(--mint);
+  border-radius: 6px;
+  padding: 1px 7px;
+  margin-left: 5px;
+}
+#logRows {
+  margin: 10px 0 20px;
+}
+#logRows .chosen {
+  background: var(--mint);
+}
+#logRows label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+#logRows input {
+  accent-color: var(--jade);
+}
+#logRows input[type="text"] {
+  width: 155px;
+}
+#logRows td:nth-child(2) {
+  min-width: 174px;
+  overflow-wrap: anywhere;
+}
+#logRows button {
+  padding: 4px 10px;
+}
+#analysisLab,
+.lc-dual {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#analysisLab > section {
+  min-width: 0;
+  padding: clamp(15px, 1.6vw, 25px);
+}
+#analysisLab #pythonLab {
+  border-left: 1px solid var(--line);
+  background: color-mix(in srgb, var(--soft) 48%, var(--surface));
+}
+.lc-heading {
+  gap: 8px;
+  min-height: 36px;
+}
+.lc-heading h3 {
+  gap: 8px;
+  font-size: 1.07em;
+  line-height: 1.35;
+}
+.lc-heading h3 svg {
+  color: var(--jade);
+}
+.lc-heading .row {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.lc-heading button,
+#chartAction {
+  padding: 7px 10px;
+  font-size: 0.85em;
+  border-radius: 8px;
+  gap: 5px;
+}
+.lc-heading .lc-file {
+  color: var(--inkBlue);
+  border-color: var(--line);
+  background: none;
+}
+#labHint,
+#labExplanation {
+  font-size: 0.95em;
+  line-height: 1.65;
+  margin: 10px 0;
+}
+#labExplanation {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  color: var(--ink);
+}
+#snapshot {
+  display: block;
+  margin-top: 13px;
+  overflow-wrap: anywhere;
+}
+.lc-key,
+.lc-reading {
+  color: var(--dim);
+  flex-wrap: wrap;
+  font-size: 0.88em;
+  gap: 5px 16px;
+  margin: 10px 0;
+}
+.lc-key span {
+  gap: 6px;
+}
+.lc-key i {
+  border-width: 3px 0 0;
+  width: 18px;
+}
+.lc-plot {
+  display: block;
+  width: 100%;
+  font:
+    12px Manrope,
+    sans-serif;
+  fill: var(--dim);
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+.lc-reading {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.lc-reading b {
+  color: var(--ink);
+}
+#labOutput {
+  margin: 15px 0;
+}
+#labInput {
+  margin: 12px 0;
+  font-size: 0.89em;
+  overflow-wrap: anywhere;
+}
+#labInput pre {
+  max-height: 180px;
+  line-height: 1.45;
+}
+.lc-editor {
+  display: grid;
+  grid-template-columns: 3em minmax(0, 1fr);
+  position: relative;
+  background: #070d1b;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+#pythonLab .lc-editor :is(pre, textarea, #lineNumbers) {
+  font:
+    14px/1.68 Consolas,
+    monospace;
+  tab-size: 4;
+  text-align: left;
+  letter-spacing: normal;
+  white-space: pre;
+  margin: 0;
+  padding: 14px;
+  overflow: auto;
+  border: none;
+  width: 100%;
+  border-radius: 0;
+  background: none;
+  height: 292px;
+  display: block;
+  font-variant-ligatures: none;
+  overflow-wrap: normal;
+}
+#pythonLab .lc-editor textarea {
+  grid-column: 2;
+  position: absolute;
+  inset: 0;
+  resize: none;
+  color: transparent;
+  caret-color: var(--ink);
+  outline: none;
+}
+.lc-editor textarea::selection {
+  background: #5a91e04f;
+  color: transparent;
+}
+#pythonLab .lc-editor pre {
+  pointer-events: none;
+}
+.lc-editor:focus-within {
+  outline: 2px solid var(--inkBlue);
+  outline-offset: 2px;
+}
+[data-theme="day"] .lc-editor {
+  background: white;
+}
+#labConsole {
+  background: var(--mint);
+  color: var(--jade);
+  border: 0;
+  border-left: 3px solid;
+  border-radius: 5px;
+  line-height: 1.6;
+  margin: 12px 0;
+  padding: 11px;
+  max-height: 220px;
+}
+#labConsole.warn {
+  background: var(--warm);
+  color: var(--amber);
+}
+#labState {
+  color: var(--jade);
+}
+.lc-dual {
+  gap: clamp(14px, 2vw, 32px);
+  margin: 15px 0;
+}
+.lc-dual section {
+  min-width: 0;
+}
+#history .lc-slider {
+  display: none;
+}
+#trainingLab > .line {
+  flex-wrap: wrap;
+}
+#trainingLab #values {
+  margin: 10px 0;
+}
+.training-source {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+}
+#history .lc-heading button {
+  white-space: normal;
+}
+@media (max-width: 1260px) {
+  #labNav .icon {
+    display: none;
+  }
+  #labNav button {
+    padding-inline: 9px;
+  }
+}
+@media (max-width: 1150px) {
+  #pythonLab .lc-editor :is(pre, textarea, #lineNumbers) {
+    font-size: 13px;
+  }
+  .lc-heading .row {
+    gap: 5px;
+  }
+  #readings small {
+    display: block;
+    margin: 0;
+  }
+}
+@media (max-width: 930px), (min-width: 991px) and (max-width: 1100px) {
+  #analysisLab,
+  .lc-dual {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #analysisLab #pythonLab {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 850px) {
+  [data-group="practice"] .lessonNav {
+    display: block;
+  }
+  [data-group="practice"] #tabs {
+    width: 100%;
+  }
+  [data-group="practice"] #tabs a {
+    flex: 1;
+  }
+  body[data-group="practice"] {
+    --anchor: 122px;
+  }
+  #labNav {
+    justify-content: safe space-between;
+  }
+  #labNav {
+    gap: 0;
+    scrollbar-width: none;
+  }
+  #labNav button {
+    font-size: 0.9em;
+    padding-inline: 9px;
+  }
+  #labNav .icon {
+    display: none;
+  }
+  #readings > div {
+    padding-inline: 9px;
+  }
+  #readings > div:last-child {
+    padding-right: 0;
+  }
+  #readings strong {
+    font-size: 1.16em;
+  }
+  #readings span {
+    font-size: 0.81em;
+  }
+  .log-strip {
+    gap: 9px;
+  }
+  #recordLab {
+    width: 100%;
+  }
+  [data-group="practice"] #drawing {
+    display: none;
+  }
+  [data-group="practice"] #hero #intro {
+    font-size: 14px;
+  }
+  #pythonLab .lc-editor :is(pre, textarea, #lineNumbers) {
+    padding: 10px;
+    font-size: 13px;
+  }
+  #pythonLab .lc-heading .row {
+    width: 100%;
+  }
+  .lc-heading button {
+    padding: 7px 8px;
+  }
+  #analysisLab > section {
+    padding: 14px;
+  }
+}
+@media (forced-colors: active) {
+  #pythonLab .lc-editor textarea {
+    color: CanvasText;
+    background: Canvas;
+  }
+}
+#labTasks {
+  display: flex;
+  align-items: center;
+  gap: 6px 20px;
+  flex-wrap: wrap;
+  padding: 11px 23px;
+  background: var(--soft);
+  border-bottom: 1px solid var(--line);
+  color: var(--dim);
+  font-size: 0.88em;
+}
+#labTasks strong {
+  color: var(--ink);
+}
+#labTasks span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+#labTasks i {
+  width: 11px;
+  height: 11px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+}
+#labTasks .checked {
+  color: var(--jade);
+  font-weight: 750;
+}
+#labTasks .icon {
+  width: 14px;
+  stroke-width: 3;
+}
+#labNav button {
+  white-space: nowrap;
+}
+#labNav button[aria-current] {
+  border-bottom: 3px solid var(--jade);
+}
+#labNav button:hover:not([aria-current]) {
+  border-color: transparent;
+}
+#labNav button:disabled {
+  cursor: wait;
+}
+@media (max-width: 600px) {
+  #labTasks {
+    padding: 10px 14px;
+    gap: 5px 12px;
+  }
+  #labTasks strong {
+    width: 100%;
+  }
+  #labNav button {
+    padding: 10px 6px;
+  }
+  #readings > div {
+    overflow-wrap: anywhere;
+  }
+}
+.case-curve {
+  border-top: 1px solid var(--line);
+  padding: 20px 0 0;
+}
+.case-curve section + section {
+  padding-top: 6px;
+}
+#switchNote {
+  color: var(--ink);
+}
+
+#pythonLab .lc-editor #lineNumbers {
+  color: var(--dim);
+  padding-inline: 5px 9px;
+  text-align: right;
+  overflow: hidden;
+  user-select: none;
+  border-right: 1px solid var(--line);
+}
+#pythonLab .lc-editor pre {
+  grid-column: 2;
+}
+@media (max-width: 600px) {
+  .lc-editor {
+    grid-template-columns: 0 minmax(0, 1fr);
+  }
+  #pythonLab .lc-editor #lineNumbers {
+    visibility: hidden;
+  }
+}

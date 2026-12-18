@@ -551,7 +551,7 @@ const localInference = (() => {
         confidence: p[id],
       };
     });
-    return { images, code };
+    return { images, code, endpoints: [a, b] };
   }
   return async (url, options = {}) => {
     try {

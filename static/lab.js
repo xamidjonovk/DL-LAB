@@ -63,7 +63,7 @@ function nav() {
   $("lessons").innerHTML = lessons
     .map(
       (l, i) =>
-        `<a href="${link(i)}" ${activeLink(page === i)}>${icon(l.icon)}<span>${l.short}</span><small>A${i + 1}</small></a>`,
+        `<a href="${link(i, group ? 0 : 1)}" ${activeLink(page === i)}>${icon(l.icon)}<span>${l.short}</span><small>A${i + 1}</small></a>`,
     )
     .join("");
   $("tabs").innerHTML = ["Nazariya", "Amaliy"]
@@ -90,7 +90,7 @@ function route() {
   page = nextPage; tab = group ? 0 : 4;
   if (same) {
     const target = [0,1,2,1,4,5,6].includes(nextTab) ? nextTab : 4;
-    document.getElementById("section-" + target)?.scrollIntoView({behavior:"smooth"});
+    document.getElementById("section-" + target)?.scrollIntoView({behavior:group ? "instant" : "smooth"});
     return;
   }
   dispose(); dispose = () => {}; serial++; setMenu(false);
@@ -106,12 +106,32 @@ function route() {
   $("counter").textContent = (group + 1) + " / 2";
   const sections = group ? [[0,"Tajriba"],[2,"Amaliy loyiha"],[5,"Biznes"]] : [[4,"Animatsiya"],[1,"Tushuncha"],[6,"Taqqoslash"]];
   $("stage").innerHTML = sections.map(([id,name]) => `<section class="lesson-section" id="section-${id}"><h2 class="section-heading">${name}</h2><div id="stage-${id}"></div></section>`).join("");
-  if (group) { demo(l); practice(l); business(l); }
+  if (group) {
+    const current = serial, hash = location.hash;
+    window.scrollTo(0,0);
+    Promise.all([demo(l), practice(l), business(l)]).then(async () => {
+      if (!nextTab) return;
+      await document.fonts.ready;
+      if (serial === current && location.hash === hash)
+        $("section-" + nextTab).scrollIntoView();
+    }).catch(err => {
+      if (serial !== current) return;
+      console.error(err);
+      $("stage-0").innerHTML = '<p role="alert">Tajriba yuklanmadi. Sahifani yangilang.</p>';
+    });
+    return;
+  }
   else { movie(l); theory(l); compareLesson(l); }
   if (m && m[2] && nextTab !== (group ? 0 : 4)) document.getElementById("section-" + nextTab)?.scrollIntoView();
   else window.scrollTo(0,0);
 }
-function demo(l) {
+let labBook;
+async function demo(l) {
+  const stamp = serial;
+  $("intro").textContent = l.task;
+  $("stage-0").innerHTML = '<p role="status">Tajriba tayyorlanmoqda…</p>';
+  const { openBook } = await import("/DL-LAB/static/practice.js");
+  if (stamp !== serial) return;
   const names = [
     "Neyron simulyatori",
     "Piksel va to‘plam",
@@ -123,9 +143,17 @@ function demo(l) {
     "Yashirin fazo",
   ];
   $("stage-0").innerHTML =
-    `<article><div class="line boardTitle"><h2><span class="live"></span>${names[page]}</h2><div class="row" id="actions"><button id="reset" title="Boshlang‘ich holat" aria-label="Qayta boshlash">${icon("reset")}</button></div></div><div id="bench"></div><p id="error" role="alert" hidden></p></article><div class="task">${icon("light")}<div><strong>Sinab ko‘ring</strong><p>${l.task}</p></div></div>`;
-  $("reset").onclick = () => { delete document.body.dataset.group; route(); };
+    `<article><div class="line boardTitle"><h2><span class="live"></span>${names[page]}</h2><div class="row" id="actions"><button id="reset" title="Boshlang‘ich holat" aria-label="Qayta boshlash">${icon("reset")}</button></div></div><div id="bench"></div><p id="error" role="alert" hidden></p></article>`;
+  $("reset").onclick = () => {
+    delete document.body.dataset.group;
+    window.history.replaceState(null, "", link(page, 0));
+    route();
+  };
+  labBook = openBook(page);
   experiments[page]();
+  const closeExperiment = dispose;
+  dispose = () => { closeExperiment(); labBook.close(); };
+  return labBook.ready;
 }
 function theory(l) {
   $("stage-1").innerHTML =
@@ -136,54 +164,21 @@ function theory(l) {
 async function practice(l) {
   const stamp = serial;
   $("stage-2").innerHTML =
-    `<article class="pad"><div class="line"><h2>Savdo loyihasida</h2><a class="btn primary" target="_top" href="/DL-LAB/andoza/#${l.link}">Loyihada sinash ${icon("external")}</a></div><p>${l.use}</p>${page === 0 ? '<details class="install"><summary>Python 3.12 muhitini tayyorlash</summary><p>Loyiha papkasida yangi o‘quv muhiti uchun PowerShell buyruqlari. Avval uv o‘rnatilgan bo‘lishi kerak. Paketlar yuklanishi uchun internet kerak.</p><pre>uv venv --python 3.12 .venv-dars\nuv pip install --python .venv-dars/Scripts/python.exe -r requirements-lock.txt\n.venv-dars/Scripts/python.exe -c "import torch, tensorflow as tf; print(torch.__version__, tf.__version__)"</pre><p>Birinchi modelni o‘qitish uchun arxivning alohida nusxasida .venv-dars/Scripts/python.exe train_ann.py buyrug‘ini bajaring. Model fayllari yangilanadi.</p></details>' : ""}<div class="split"><div><div class="line"><h3>O‘qitish natijasi</h3><select aria-label="Model" id="model">${l.models.map((m) => "<option>" + m + "</option>").join("")}</select></div><div id="history">Hisoblanmoqda…</div></div><div><h3>${sources[page][0]}</h3>${pythonBlock(sources[page][1])}<p>${l.code}</p></div></div></article>`;
+    `<article class="pad" id="trainingLab"><div class="line"><h2>Savdo loyihasida</h2><a class="btn primary" target="_top" href="/DL-LAB/andoza/#${l.link}">Loyihada sinash ${icon("external")}</a></div><p>${l.use}</p>${page === 0 ? '<details class="install"><summary>Python 3.12 muhitini tayyorlash</summary><p>Loyiha papkasida yangi o‘quv muhiti uchun PowerShell buyruqlari. Avval uv o‘rnatilgan bo‘lishi kerak. Paketlar yuklanishi uchun internet kerak.</p><pre>uv venv --python 3.12 .venv-dars\nuv pip install --python .venv-dars/Scripts/python.exe -r requirements-lock.txt\n.venv-dars/Scripts/python.exe -c "import torch, tensorflow as tf; print(torch.__version__, tf.__version__)"</pre><p>Birinchi modelni o‘qitish uchun arxivning alohida nusxasida .venv-dars/Scripts/python.exe train_ann.py buyrug‘ini bajaring. Model fayllari yangilanadi.</p></details>' : ""}<div class="line"><h2>O‘qitish tarixi</h2><select aria-label="Model" id="model">${l.models.map((m) => "<option>" + m + "</option>").join("")}</select></div><div id="history">Hisoblanmoqda…</div><details class="training-source"><summary>Loyihadan Python kodi · ${sources[page][0]}</summary><h3>${sources[page][0]}</h3>${pythonBlock(sources[page][1])}<p>${l.code}</p></details></article>`;
   $("stage-2").insertAdjacentHTML("afterbegin", '<div id="trace"></div>');
   if (page === 0) frameworkLab();
-  showTrace(page + 1, stamp);
+  const trace = showTrace(page + 1, stamp);
   try {
     metrics ??= await localInference("/api/metrics").then((r) => r.json());
+    const { trainingHistory } = await import("/DL-LAB/static/practice.js");
     if (stamp !== serial) return;
-    const update = () => {
-      const name = $("model").value,
-        s = metrics[name],
-        h = s.history,
-        g = name === "GAN",
-        r = ["RNN", "LSTM", "GRU"].includes(name);
-      const graph = plot(
-        [h.map((x) => x[0]), h.map((x) => x[1])],
-        ["#4ddafa", "#b590ff"],
-      );
-      const data = g
-        ? "500 ta eskiz · standart og‘ish " + fmt(s.diversity, 3)
-        : "O‘qitish / validatsiya / test<br>" + s.counts.join(" / ");
-      $("history").innerHTML =
-        `<div class="number">${g ? pct(s.match) : r ? fmt(s.test, 3) : pct(s.test)}</div>${g ? "CNN toifasiga moslik" : r ? "Test MAE · masshtablangan" : "Test aniqligi"}<p>${data}</p>${graph}<div class="key"><span>${g ? "Generator" : "O‘qitish"}</span><span>${g ? "Diskriminator" : "Validatsiya"}</span></div>
- <p>${h.length} epoxa · ${g ? "ikkilik kross-entropiya" : r ? "Smooth L1" : "kross-entropiya"} xatosi</p>
- <label>Epoxa <output id="epoch"></output><input id="cursor" type="range" min="1" max="${h.length}" value="${h.length}"></label><p id="values"></p>
- <p>${g ? "Yuqori moslik estetik sifatni o‘lchamaydi." : r ? "Sun’iy savdo · o‘tgan haftani takrorlash MAE " + fmt(metrics.seasonal.test, 3) : ["CNN", "ANN"].includes(name) ? "Fashion-MNIST · 10 toifa" : "Sun’iy matnlar · " + (name === "MLM" ? "yangi mahsulot va ibora juftliklari" : "ibora bo‘yicha ajratilgan izohlar")}</p>`;
-      $("cursor").oninput = () => {
-        const i = +$("cursor").value - 1;
-        $("epoch").value = i + 1;
-        $("values").textContent =
-          "Xatolar " +
-          fmt(h[i][0], 3) +
-          " va " +
-          fmt(h[i][1], 3) +
-          " · " +
-          (g ? "Moslik " : r ? "Validatsiya MAE " : "Validatsiya aniqligi ") +
-          (r ? fmt(h[i][2], 3) : pct(h[i][2]));
-        $("history")
-          .querySelector(".marker")
-          .setAttribute("x", 40 + (i * 454) / (h.length - 1));
-      };
-      $("cursor").oninput();
-    };
-    $("model").onchange = update;
-    update();
+    $("model").onchange = () => trainingHistory(metrics, $("model").value);
+    $("model").onchange();
   } catch {
     if (stamp === serial)
       $("history").textContent = "Natijalar yuklanmadi. Sahifani yangilang.";
   }
+  return trace;
 }
 function dialog(title, body) {
   $("dialogTitle").textContent = title;
@@ -253,7 +248,7 @@ document.addEventListener("keydown", (e) => {
   if (!presenter) return;
   if (e.key === "ArrowRight") goto(1);
   if (e.key === "ArrowLeft") goto(-1);
-  if (/^[1-8]$/.test(e.key)) location.hash = link(+e.key - 1);
+  if (/^[1-8]$/.test(e.key)) location.hash = link(+e.key - 1, tab === 0 ? 0 : 1);
 });
 window.onhashchange = route;
 route();
