@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><title>DL-LAB · A%%UNIT%%</title>
+<style>
+@font-face{font-family:Manrope;src:url(data:font/woff2;base64,%%FONT%%);font-weight:200 800}
+*{box-sizing:border-box}
+html,body,main{width:1440px;height:810px;overflow:hidden;margin:0;background:#080f21;color:#f2f7ff;font-family:Manrope,sans-serif}
+main{position:relative;background:radial-gradient(ellipse at 42% 46%,#1b3158 0%,#0d1932 47%,#070e1f 83%)}
+canvas{position:absolute;inset:0;pointer-events:none}
+.scene-content{position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:8px;width:100%;height:100%;padding:29px 44px 19px}
+header{display:flex;align-items:center;gap:25px}
+#step{font-size:25px;letter-spacing:2px;font-weight:800;color:#54dfff;border:2px solid #34658e;border-radius:35px;padding:9px 19px}
+h1{margin:0;font-size:43px;line-height:1.17;letter-spacing:-1px}
+#num{margin-left:auto;font-size:26px;color:#c9bdff;font-weight:700}
+footer{display:flex;align-items:center;gap:26px;background:#0c182df5;border:1px solid #283f60;border-radius:22px;padding:12px 25px;height:125px}
+#speech{font-size:32px;line-height:1.32;font-weight:650;flex:1}
+#eq{display:flex;align-items:center;gap:5px;height:58px}
+#eq i{width:5px;height:28px;border-radius:6px;background:#63f1b9}
+</style>
+<script src="gsap.min.js"></script><script src="stage.js"></script>
+</head>
+<body><main data-composition-id="a%%UNIT%%" data-start="0" data-width="1440" data-height="810" data-duration="%%TIME%%">
+<audio id="teacher" data-track-index="1" data-start="0" data-duration="%%TIME%%" data-volume="1" src="teacher.mp3" preload="auto"></audio>
+<canvas id="world" width="1440" height="810" data-layout-ignore aria-hidden="true"></canvas>
+<div class="scene-content"><header><span id="step">A%%UNIT%%</span><h1 id="heading"></h1><span id="num"></span></header>
+<footer><div id="eq"><i></i><i></i><i></i><i></i><i></i></div><div id="speech"></div></footer></div>
+</main>
+<script>
+(()=>{
+const lesson=%%DATA%%;
+const paint=neuralStudio(lesson);
+const duration=%%TIME%%;
+const playhead={set elapsed(t){paint(t)},get elapsed(){return 0}};
+const tl=gsap.timeline({paused:true});
+tl.to(playhead,{elapsed:duration,duration,ease:'none'},0);
+for (let j=0;j<16;j++){
+  const start=lesson.marks[j];
+  tl.fromTo('#speech',{opacity:.25,y:8},{opacity:1,y:0,duration:.28,immediateRender:false,ease:'power2.out'},start);
+  if(j%4===0)tl.fromTo('#heading',{opacity:.1,x:26},{opacity:1,x:0,duration:.55,immediateRender:false,ease:'power2.out'},start);
+}
+window.__timelines=window.__timelines||{};
+window.__timelines['a%%UNIT%%']=tl;
+paint(0);
+document.fonts.ready.then(()=>paint(tl.time(),true));
+})();
+</script>
+</body></html>

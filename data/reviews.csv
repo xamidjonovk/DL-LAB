@@ -1,0 +1,2313 @@
+﻿split,text,sentiment
+train,yomon,Salbiy
+train,Futbolka yomon,Salbiy
+train,Shim yomon,Salbiy
+train,Sviter yomon,Salbiy
+train,Ko‘ylak yomon,Salbiy
+train,Palto yomon,Salbiy
+train,Sandal yomon,Salbiy
+train,Erkaklar ko‘ylagi yomon,Salbiy
+train,Krossovka yomon,Salbiy
+train,Sumka yomon,Salbiy
+train,Etik yomon,Salbiy
+train,mahsulot yomon,Salbiy
+train,bu yomon,Salbiy
+train,kiyim yomon,Salbiy
+train,buyum yomon,Salbiy
+train,bu model yomon,Salbiy
+train,olgan kiyimim yomon,Salbiy
+train,juda yomon,Salbiy
+train,Futbolka juda yomon,Salbiy
+train,Shim juda yomon,Salbiy
+train,Sviter juda yomon,Salbiy
+train,Ko‘ylak juda yomon,Salbiy
+train,Palto juda yomon,Salbiy
+train,Sandal juda yomon,Salbiy
+train,Erkaklar ko‘ylagi juda yomon,Salbiy
+train,Krossovka juda yomon,Salbiy
+train,Sumka juda yomon,Salbiy
+train,Etik juda yomon,Salbiy
+train,mahsulot juda yomon,Salbiy
+train,bu juda yomon,Salbiy
+train,kiyim juda yomon,Salbiy
+train,buyum juda yomon,Salbiy
+train,bu model juda yomon,Salbiy
+train,olgan kiyimim juda yomon,Salbiy
+train,menga yoqmadi,Salbiy
+train,Futbolka menga yoqmadi,Salbiy
+train,Shim menga yoqmadi,Salbiy
+train,Sviter menga yoqmadi,Salbiy
+train,Ko‘ylak menga yoqmadi,Salbiy
+train,Palto menga yoqmadi,Salbiy
+train,Sandal menga yoqmadi,Salbiy
+train,Erkaklar ko‘ylagi menga yoqmadi,Salbiy
+train,Krossovka menga yoqmadi,Salbiy
+train,Sumka menga yoqmadi,Salbiy
+train,Etik menga yoqmadi,Salbiy
+train,mahsulot menga yoqmadi,Salbiy
+train,bu menga yoqmadi,Salbiy
+train,kiyim menga yoqmadi,Salbiy
+train,buyum menga yoqmadi,Salbiy
+train,bu model menga yoqmadi,Salbiy
+train,olgan kiyimim menga yoqmadi,Salbiy
+train,umuman yoqmadi,Salbiy
+train,Futbolka umuman yoqmadi,Salbiy
+train,Shim umuman yoqmadi,Salbiy
+train,Sviter umuman yoqmadi,Salbiy
+train,Ko‘ylak umuman yoqmadi,Salbiy
+train,Palto umuman yoqmadi,Salbiy
+train,Sandal umuman yoqmadi,Salbiy
+train,Erkaklar ko‘ylagi umuman yoqmadi,Salbiy
+train,Krossovka umuman yoqmadi,Salbiy
+train,Sumka umuman yoqmadi,Salbiy
+train,Etik umuman yoqmadi,Salbiy
+train,mahsulot umuman yoqmadi,Salbiy
+train,bu umuman yoqmadi,Salbiy
+train,kiyim umuman yoqmadi,Salbiy
+train,buyum umuman yoqmadi,Salbiy
+train,bu model umuman yoqmadi,Salbiy
+train,olgan kiyimim umuman yoqmadi,Salbiy
+train,sifati past,Salbiy
+train,Futbolka sifati past,Salbiy
+train,Shim sifati past,Salbiy
+train,Sviter sifati past,Salbiy
+train,Ko‘ylak sifati past,Salbiy
+train,Palto sifati past,Salbiy
+train,Sandal sifati past,Salbiy
+train,Erkaklar ko‘ylagi sifati past,Salbiy
+train,Krossovka sifati past,Salbiy
+train,Sumka sifati past,Salbiy
+train,Etik sifati past,Salbiy
+train,mahsulot sifati past,Salbiy
+train,bu sifati past,Salbiy
+train,kiyim sifati past,Salbiy
+train,buyum sifati past,Salbiy
+train,bu model sifati past,Salbiy
+train,olgan kiyimim sifati past,Salbiy
+train,sifatsiz,Salbiy
+train,Futbolka sifatsiz,Salbiy
+train,Shim sifatsiz,Salbiy
+train,Sviter sifatsiz,Salbiy
+train,Ko‘ylak sifatsiz,Salbiy
+train,Palto sifatsiz,Salbiy
+train,Sandal sifatsiz,Salbiy
+train,Erkaklar ko‘ylagi sifatsiz,Salbiy
+train,Krossovka sifatsiz,Salbiy
+train,Sumka sifatsiz,Salbiy
+train,Etik sifatsiz,Salbiy
+train,mahsulot sifatsiz,Salbiy
+train,bu sifatsiz,Salbiy
+train,kiyim sifatsiz,Salbiy
+train,buyum sifatsiz,Salbiy
+train,bu model sifatsiz,Salbiy
+train,olgan kiyimim sifatsiz,Salbiy
+train,kichik keldi,Salbiy
+train,Futbolka kichik keldi,Salbiy
+train,Shim kichik keldi,Salbiy
+train,Sviter kichik keldi,Salbiy
+train,Ko‘ylak kichik keldi,Salbiy
+train,Palto kichik keldi,Salbiy
+train,Sandal kichik keldi,Salbiy
+train,Erkaklar ko‘ylagi kichik keldi,Salbiy
+train,Krossovka kichik keldi,Salbiy
+train,Sumka kichik keldi,Salbiy
+train,Etik kichik keldi,Salbiy
+train,mahsulot kichik keldi,Salbiy
+train,bu kichik keldi,Salbiy
+train,kiyim kichik keldi,Salbiy
+train,buyum kichik keldi,Salbiy
+train,bu model kichik keldi,Salbiy
+train,olgan kiyimim kichik keldi,Salbiy
+train,katta keldi,Salbiy
+train,Futbolka katta keldi,Salbiy
+train,Shim katta keldi,Salbiy
+train,Sviter katta keldi,Salbiy
+train,Ko‘ylak katta keldi,Salbiy
+train,Palto katta keldi,Salbiy
+train,Sandal katta keldi,Salbiy
+train,Erkaklar ko‘ylagi katta keldi,Salbiy
+train,Krossovka katta keldi,Salbiy
+train,Sumka katta keldi,Salbiy
+train,Etik katta keldi,Salbiy
+train,mahsulot katta keldi,Salbiy
+train,bu katta keldi,Salbiy
+train,kiyim katta keldi,Salbiy
+train,buyum katta keldi,Salbiy
+train,bu model katta keldi,Salbiy
+train,olgan kiyimim katta keldi,Salbiy
+train,juda qimmat,Salbiy
+train,Futbolka juda qimmat,Salbiy
+train,Shim juda qimmat,Salbiy
+train,Sviter juda qimmat,Salbiy
+train,Ko‘ylak juda qimmat,Salbiy
+train,Palto juda qimmat,Salbiy
+train,Sandal juda qimmat,Salbiy
+train,Erkaklar ko‘ylagi juda qimmat,Salbiy
+train,Krossovka juda qimmat,Salbiy
+train,Sumka juda qimmat,Salbiy
+train,Etik juda qimmat,Salbiy
+train,mahsulot juda qimmat,Salbiy
+train,bu juda qimmat,Salbiy
+train,kiyim juda qimmat,Salbiy
+train,buyum juda qimmat,Salbiy
+train,bu model juda qimmat,Salbiy
+train,olgan kiyimim juda qimmat,Salbiy
+train,yirtilgan,Salbiy
+train,Futbolka yirtilgan,Salbiy
+train,Shim yirtilgan,Salbiy
+train,Sviter yirtilgan,Salbiy
+train,Ko‘ylak yirtilgan,Salbiy
+train,Palto yirtilgan,Salbiy
+train,Sandal yirtilgan,Salbiy
+train,Erkaklar ko‘ylagi yirtilgan,Salbiy
+train,Krossovka yirtilgan,Salbiy
+train,Sumka yirtilgan,Salbiy
+train,Etik yirtilgan,Salbiy
+train,mahsulot yirtilgan,Salbiy
+train,bu yirtilgan,Salbiy
+train,kiyim yirtilgan,Salbiy
+train,buyum yirtilgan,Salbiy
+train,bu model yirtilgan,Salbiy
+train,olgan kiyimim yirtilgan,Salbiy
+train,noqulay,Salbiy
+train,Futbolka noqulay,Salbiy
+train,Shim noqulay,Salbiy
+train,Sviter noqulay,Salbiy
+train,Ko‘ylak noqulay,Salbiy
+train,Palto noqulay,Salbiy
+train,Sandal noqulay,Salbiy
+train,Erkaklar ko‘ylagi noqulay,Salbiy
+train,Krossovka noqulay,Salbiy
+train,Sumka noqulay,Salbiy
+train,Etik noqulay,Salbiy
+train,mahsulot noqulay,Salbiy
+train,bu noqulay,Salbiy
+train,kiyim noqulay,Salbiy
+train,buyum noqulay,Salbiy
+train,bu model noqulay,Salbiy
+train,olgan kiyimim noqulay,Salbiy
+train,nuqsonli ekan,Salbiy
+train,Futbolka nuqsonli ekan,Salbiy
+train,Shim nuqsonli ekan,Salbiy
+train,Sviter nuqsonli ekan,Salbiy
+train,Ko‘ylak nuqsonli ekan,Salbiy
+train,Palto nuqsonli ekan,Salbiy
+train,Sandal nuqsonli ekan,Salbiy
+train,Erkaklar ko‘ylagi nuqsonli ekan,Salbiy
+train,Krossovka nuqsonli ekan,Salbiy
+train,Sumka nuqsonli ekan,Salbiy
+train,Etik nuqsonli ekan,Salbiy
+train,mahsulot nuqsonli ekan,Salbiy
+train,bu nuqsonli ekan,Salbiy
+train,kiyim nuqsonli ekan,Salbiy
+train,buyum nuqsonli ekan,Salbiy
+train,bu model nuqsonli ekan,Salbiy
+train,olgan kiyimim nuqsonli ekan,Salbiy
+train,tez buzildi,Salbiy
+train,Futbolka tez buzildi,Salbiy
+train,Shim tez buzildi,Salbiy
+train,Sviter tez buzildi,Salbiy
+train,Ko‘ylak tez buzildi,Salbiy
+train,Palto tez buzildi,Salbiy
+train,Sandal tez buzildi,Salbiy
+train,Erkaklar ko‘ylagi tez buzildi,Salbiy
+train,Krossovka tez buzildi,Salbiy
+train,Sumka tez buzildi,Salbiy
+train,Etik tez buzildi,Salbiy
+train,mahsulot tez buzildi,Salbiy
+train,bu tez buzildi,Salbiy
+train,kiyim tez buzildi,Salbiy
+train,buyum tez buzildi,Salbiy
+train,bu model tez buzildi,Salbiy
+train,olgan kiyimim tez buzildi,Salbiy
+train,rangi o'chdi,Salbiy
+train,Futbolka rangi o'chdi,Salbiy
+train,Shim rangi o'chdi,Salbiy
+train,Sviter rangi o'chdi,Salbiy
+train,Ko‘ylak rangi o'chdi,Salbiy
+train,Palto rangi o'chdi,Salbiy
+train,Sandal rangi o'chdi,Salbiy
+train,Erkaklar ko‘ylagi rangi o'chdi,Salbiy
+train,Krossovka rangi o'chdi,Salbiy
+train,Sumka rangi o'chdi,Salbiy
+train,Etik rangi o'chdi,Salbiy
+train,mahsulot rangi o'chdi,Salbiy
+train,bu rangi o'chdi,Salbiy
+train,kiyim rangi o'chdi,Salbiy
+train,buyum rangi o'chdi,Salbiy
+train,bu model rangi o'chdi,Salbiy
+train,olgan kiyimim rangi o'chdi,Salbiy
+train,xafa bo'ldim,Salbiy
+train,Futbolka xafa bo'ldim,Salbiy
+train,Shim xafa bo'ldim,Salbiy
+train,Sviter xafa bo'ldim,Salbiy
+train,Ko‘ylak xafa bo'ldim,Salbiy
+train,Palto xafa bo'ldim,Salbiy
+train,Sandal xafa bo'ldim,Salbiy
+train,Erkaklar ko‘ylagi xafa bo'ldim,Salbiy
+train,Krossovka xafa bo'ldim,Salbiy
+train,Sumka xafa bo'ldim,Salbiy
+train,Etik xafa bo'ldim,Salbiy
+train,mahsulot xafa bo'ldim,Salbiy
+train,bu xafa bo'ldim,Salbiy
+train,kiyim xafa bo'ldim,Salbiy
+train,buyum xafa bo'ldim,Salbiy
+train,bu model xafa bo'ldim,Salbiy
+train,olgan kiyimim xafa bo'ldim,Salbiy
+train,tavsiya qilmayman,Salbiy
+train,Futbolka tavsiya qilmayman,Salbiy
+train,Shim tavsiya qilmayman,Salbiy
+train,Sviter tavsiya qilmayman,Salbiy
+train,Ko‘ylak tavsiya qilmayman,Salbiy
+train,Palto tavsiya qilmayman,Salbiy
+train,Sandal tavsiya qilmayman,Salbiy
+train,Erkaklar ko‘ylagi tavsiya qilmayman,Salbiy
+train,Krossovka tavsiya qilmayman,Salbiy
+train,Sumka tavsiya qilmayman,Salbiy
+train,Etik tavsiya qilmayman,Salbiy
+train,mahsulot tavsiya qilmayman,Salbiy
+train,bu tavsiya qilmayman,Salbiy
+train,kiyim tavsiya qilmayman,Salbiy
+train,buyum tavsiya qilmayman,Salbiy
+train,bu model tavsiya qilmayman,Salbiy
+train,olgan kiyimim tavsiya qilmayman,Salbiy
+train,kech keldi,Salbiy
+train,Futbolka kech keldi,Salbiy
+train,Shim kech keldi,Salbiy
+train,Sviter kech keldi,Salbiy
+train,Ko‘ylak kech keldi,Salbiy
+train,Palto kech keldi,Salbiy
+train,Sandal kech keldi,Salbiy
+train,Erkaklar ko‘ylagi kech keldi,Salbiy
+train,Krossovka kech keldi,Salbiy
+train,Sumka kech keldi,Salbiy
+train,Etik kech keldi,Salbiy
+train,mahsulot kech keldi,Salbiy
+train,bu kech keldi,Salbiy
+train,kiyim kech keldi,Salbiy
+train,buyum kech keldi,Salbiy
+train,bu model kech keldi,Salbiy
+train,olgan kiyimim kech keldi,Salbiy
+train,kutganimdek emas,Salbiy
+train,Futbolka kutganimdek emas,Salbiy
+train,Shim kutganimdek emas,Salbiy
+train,Sviter kutganimdek emas,Salbiy
+train,Ko‘ylak kutganimdek emas,Salbiy
+train,Palto kutganimdek emas,Salbiy
+train,Sandal kutganimdek emas,Salbiy
+train,Erkaklar ko‘ylagi kutganimdek emas,Salbiy
+train,Krossovka kutganimdek emas,Salbiy
+train,Sumka kutganimdek emas,Salbiy
+train,Etik kutganimdek emas,Salbiy
+train,mahsulot kutganimdek emas,Salbiy
+train,bu kutganimdek emas,Salbiy
+train,kiyim kutganimdek emas,Salbiy
+train,buyum kutganimdek emas,Salbiy
+train,bu model kutganimdek emas,Salbiy
+train,olgan kiyimim kutganimdek emas,Salbiy
+train,mos kelmadi,Salbiy
+train,Futbolka mos kelmadi,Salbiy
+train,Shim mos kelmadi,Salbiy
+train,Sviter mos kelmadi,Salbiy
+train,Ko‘ylak mos kelmadi,Salbiy
+train,Palto mos kelmadi,Salbiy
+train,Sandal mos kelmadi,Salbiy
+train,Erkaklar ko‘ylagi mos kelmadi,Salbiy
+train,Krossovka mos kelmadi,Salbiy
+train,Sumka mos kelmadi,Salbiy
+train,Etik mos kelmadi,Salbiy
+train,mahsulot mos kelmadi,Salbiy
+train,bu mos kelmadi,Salbiy
+train,kiyim mos kelmadi,Salbiy
+train,buyum mos kelmadi,Salbiy
+train,bu model mos kelmadi,Salbiy
+train,olgan kiyimim mos kelmadi,Salbiy
+train,qaytarmoqchiman,Salbiy
+train,Futbolka qaytarmoqchiman,Salbiy
+train,Shim qaytarmoqchiman,Salbiy
+train,Sviter qaytarmoqchiman,Salbiy
+train,Ko‘ylak qaytarmoqchiman,Salbiy
+train,Palto qaytarmoqchiman,Salbiy
+train,Sandal qaytarmoqchiman,Salbiy
+train,Erkaklar ko‘ylagi qaytarmoqchiman,Salbiy
+train,Krossovka qaytarmoqchiman,Salbiy
+train,Sumka qaytarmoqchiman,Salbiy
+train,Etik qaytarmoqchiman,Salbiy
+train,mahsulot qaytarmoqchiman,Salbiy
+train,bu qaytarmoqchiman,Salbiy
+train,kiyim qaytarmoqchiman,Salbiy
+train,buyum qaytarmoqchiman,Salbiy
+train,bu model qaytarmoqchiman,Salbiy
+train,olgan kiyimim qaytarmoqchiman,Salbiy
+train,yaxshi emas,Salbiy
+train,Futbolka yaxshi emas,Salbiy
+train,Shim yaxshi emas,Salbiy
+train,Sviter yaxshi emas,Salbiy
+train,Ko‘ylak yaxshi emas,Salbiy
+train,Palto yaxshi emas,Salbiy
+train,Sandal yaxshi emas,Salbiy
+train,Erkaklar ko‘ylagi yaxshi emas,Salbiy
+train,Krossovka yaxshi emas,Salbiy
+train,Sumka yaxshi emas,Salbiy
+train,Etik yaxshi emas,Salbiy
+train,mahsulot yaxshi emas,Salbiy
+train,bu yaxshi emas,Salbiy
+train,kiyim yaxshi emas,Salbiy
+train,buyum yaxshi emas,Salbiy
+train,bu model yaxshi emas,Salbiy
+train,olgan kiyimim yaxshi emas,Salbiy
+train,yoqimli emas,Salbiy
+train,Futbolka yoqimli emas,Salbiy
+train,Shim yoqimli emas,Salbiy
+train,Sviter yoqimli emas,Salbiy
+train,Ko‘ylak yoqimli emas,Salbiy
+train,Palto yoqimli emas,Salbiy
+train,Sandal yoqimli emas,Salbiy
+train,Erkaklar ko‘ylagi yoqimli emas,Salbiy
+train,Krossovka yoqimli emas,Salbiy
+train,Sumka yoqimli emas,Salbiy
+train,Etik yoqimli emas,Salbiy
+train,mahsulot yoqimli emas,Salbiy
+train,bu yoqimli emas,Salbiy
+train,kiyim yoqimli emas,Salbiy
+train,buyum yoqimli emas,Salbiy
+train,bu model yoqimli emas,Salbiy
+train,olgan kiyimim yoqimli emas,Salbiy
+train,zo'r emas,Salbiy
+train,Futbolka zo'r emas,Salbiy
+train,Shim zo'r emas,Salbiy
+train,Sviter zo'r emas,Salbiy
+train,Ko‘ylak zo'r emas,Salbiy
+train,Palto zo'r emas,Salbiy
+train,Sandal zo'r emas,Salbiy
+train,Erkaklar ko‘ylagi zo'r emas,Salbiy
+train,Krossovka zo'r emas,Salbiy
+train,Sumka zo'r emas,Salbiy
+train,Etik zo'r emas,Salbiy
+train,mahsulot zo'r emas,Salbiy
+train,bu zo'r emas,Salbiy
+train,kiyim zo'r emas,Salbiy
+train,buyum zo'r emas,Salbiy
+train,bu model zo'r emas,Salbiy
+train,olgan kiyimim zo'r emas,Salbiy
+train,qulay emas,Salbiy
+train,Futbolka qulay emas,Salbiy
+train,Shim qulay emas,Salbiy
+train,Sviter qulay emas,Salbiy
+train,Ko‘ylak qulay emas,Salbiy
+train,Palto qulay emas,Salbiy
+train,Sandal qulay emas,Salbiy
+train,Erkaklar ko‘ylagi qulay emas,Salbiy
+train,Krossovka qulay emas,Salbiy
+train,Sumka qulay emas,Salbiy
+train,Etik qulay emas,Salbiy
+train,mahsulot qulay emas,Salbiy
+train,bu qulay emas,Salbiy
+train,kiyim qulay emas,Salbiy
+train,buyum qulay emas,Salbiy
+train,bu model qulay emas,Salbiy
+train,olgan kiyimim qulay emas,Salbiy
+train,arzimaydi,Salbiy
+train,Futbolka arzimaydi,Salbiy
+train,Shim arzimaydi,Salbiy
+train,Sviter arzimaydi,Salbiy
+train,Ko‘ylak arzimaydi,Salbiy
+train,Palto arzimaydi,Salbiy
+train,Sandal arzimaydi,Salbiy
+train,Erkaklar ko‘ylagi arzimaydi,Salbiy
+train,Krossovka arzimaydi,Salbiy
+train,Sumka arzimaydi,Salbiy
+train,Etik arzimaydi,Salbiy
+train,mahsulot arzimaydi,Salbiy
+train,bu arzimaydi,Salbiy
+train,kiyim arzimaydi,Salbiy
+train,buyum arzimaydi,Salbiy
+train,bu model arzimaydi,Salbiy
+train,olgan kiyimim arzimaydi,Salbiy
+train,o'lchami kichik,Salbiy
+train,Futbolka o'lchami kichik,Salbiy
+train,Shim o'lchami kichik,Salbiy
+train,Sviter o'lchami kichik,Salbiy
+train,Ko‘ylak o'lchami kichik,Salbiy
+train,Palto o'lchami kichik,Salbiy
+train,Sandal o'lchami kichik,Salbiy
+train,Erkaklar ko‘ylagi o'lchami kichik,Salbiy
+train,Krossovka o'lchami kichik,Salbiy
+train,Sumka o'lchami kichik,Salbiy
+train,Etik o'lchami kichik,Salbiy
+train,mahsulot o'lchami kichik,Salbiy
+train,bu o'lchami kichik,Salbiy
+train,kiyim o'lchami kichik,Salbiy
+train,buyum o'lchami kichik,Salbiy
+train,bu model o'lchami kichik,Salbiy
+train,olgan kiyimim o'lchami kichik,Salbiy
+train,sifati yomon,Salbiy
+train,Futbolka sifati yomon,Salbiy
+train,Shim sifati yomon,Salbiy
+train,Sviter sifati yomon,Salbiy
+train,Ko‘ylak sifati yomon,Salbiy
+train,Palto sifati yomon,Salbiy
+train,Sandal sifati yomon,Salbiy
+train,Erkaklar ko‘ylagi sifati yomon,Salbiy
+train,Krossovka sifati yomon,Salbiy
+train,Sumka sifati yomon,Salbiy
+train,Etik sifati yomon,Salbiy
+train,mahsulot sifati yomon,Salbiy
+train,bu sifati yomon,Salbiy
+train,kiyim sifati yomon,Salbiy
+train,buyum sifati yomon,Salbiy
+train,bu model sifati yomon,Salbiy
+train,olgan kiyimim sifati yomon,Salbiy
+train,afsuslandim,Salbiy
+train,Futbolka afsuslandim,Salbiy
+train,Shim afsuslandim,Salbiy
+train,Sviter afsuslandim,Salbiy
+train,Ko‘ylak afsuslandim,Salbiy
+train,Palto afsuslandim,Salbiy
+train,Sandal afsuslandim,Salbiy
+train,Erkaklar ko‘ylagi afsuslandim,Salbiy
+train,Krossovka afsuslandim,Salbiy
+train,Sumka afsuslandim,Salbiy
+train,Etik afsuslandim,Salbiy
+train,mahsulot afsuslandim,Salbiy
+train,bu afsuslandim,Salbiy
+train,kiyim afsuslandim,Salbiy
+train,buyum afsuslandim,Salbiy
+train,bu model afsuslandim,Salbiy
+train,olgan kiyimim afsuslandim,Salbiy
+train,tor ekan,Salbiy
+train,Futbolka tor ekan,Salbiy
+train,Shim tor ekan,Salbiy
+train,Sviter tor ekan,Salbiy
+train,Ko‘ylak tor ekan,Salbiy
+train,Palto tor ekan,Salbiy
+train,Sandal tor ekan,Salbiy
+train,Erkaklar ko‘ylagi tor ekan,Salbiy
+train,Krossovka tor ekan,Salbiy
+train,Sumka tor ekan,Salbiy
+train,Etik tor ekan,Salbiy
+train,mahsulot tor ekan,Salbiy
+train,bu tor ekan,Salbiy
+train,kiyim tor ekan,Salbiy
+train,buyum tor ekan,Salbiy
+train,bu model tor ekan,Salbiy
+train,olgan kiyimim tor ekan,Salbiy
+train,tikilishi yomon,Salbiy
+train,Futbolka tikilishi yomon,Salbiy
+train,Shim tikilishi yomon,Salbiy
+train,Sviter tikilishi yomon,Salbiy
+train,Ko‘ylak tikilishi yomon,Salbiy
+train,Palto tikilishi yomon,Salbiy
+train,Sandal tikilishi yomon,Salbiy
+train,Erkaklar ko‘ylagi tikilishi yomon,Salbiy
+train,Krossovka tikilishi yomon,Salbiy
+train,Sumka tikilishi yomon,Salbiy
+train,Etik tikilishi yomon,Salbiy
+train,mahsulot tikilishi yomon,Salbiy
+train,bu tikilishi yomon,Salbiy
+train,kiyim tikilishi yomon,Salbiy
+train,buyum tikilishi yomon,Salbiy
+train,bu model tikilishi yomon,Salbiy
+train,olgan kiyimim tikilishi yomon,Salbiy
+train,juda yupqa,Salbiy
+train,Futbolka juda yupqa,Salbiy
+train,Shim juda yupqa,Salbiy
+train,Sviter juda yupqa,Salbiy
+train,Ko‘ylak juda yupqa,Salbiy
+train,Palto juda yupqa,Salbiy
+train,Sandal juda yupqa,Salbiy
+train,Erkaklar ko‘ylagi juda yupqa,Salbiy
+train,Krossovka juda yupqa,Salbiy
+train,Sumka juda yupqa,Salbiy
+train,Etik juda yupqa,Salbiy
+train,mahsulot juda yupqa,Salbiy
+train,bu juda yupqa,Salbiy
+train,kiyim juda yupqa,Salbiy
+train,buyum juda yupqa,Salbiy
+train,bu model juda yupqa,Salbiy
+train,olgan kiyimim juda yupqa,Salbiy
+train,sifatli emas,Salbiy
+train,Futbolka sifatli emas,Salbiy
+train,Shim sifatli emas,Salbiy
+train,Sviter sifatli emas,Salbiy
+train,Ko‘ylak sifatli emas,Salbiy
+train,Palto sifatli emas,Salbiy
+train,Sandal sifatli emas,Salbiy
+train,Erkaklar ko‘ylagi sifatli emas,Salbiy
+train,Krossovka sifatli emas,Salbiy
+train,Sumka sifatli emas,Salbiy
+train,Etik sifatli emas,Salbiy
+train,mahsulot sifatli emas,Salbiy
+train,bu sifatli emas,Salbiy
+train,kiyim sifatli emas,Salbiy
+train,buyum sifatli emas,Salbiy
+train,bu model sifatli emas,Salbiy
+train,olgan kiyimim sifatli emas,Salbiy
+train,yoqmadi afsus,Salbiy
+train,Futbolka yoqmadi afsus,Salbiy
+train,Shim yoqmadi afsus,Salbiy
+train,Sviter yoqmadi afsus,Salbiy
+train,Ko‘ylak yoqmadi afsus,Salbiy
+train,Palto yoqmadi afsus,Salbiy
+train,Sandal yoqmadi afsus,Salbiy
+train,Erkaklar ko‘ylagi yoqmadi afsus,Salbiy
+train,Krossovka yoqmadi afsus,Salbiy
+train,Sumka yoqmadi afsus,Salbiy
+train,Etik yoqmadi afsus,Salbiy
+train,mahsulot yoqmadi afsus,Salbiy
+train,bu yoqmadi afsus,Salbiy
+train,kiyim yoqmadi afsus,Salbiy
+train,buyum yoqmadi afsus,Salbiy
+train,bu model yoqmadi afsus,Salbiy
+train,olgan kiyimim yoqmadi afsus,Salbiy
+train,qimmat ekan,Salbiy
+train,Futbolka qimmat ekan,Salbiy
+train,Shim qimmat ekan,Salbiy
+train,Sviter qimmat ekan,Salbiy
+train,Ko‘ylak qimmat ekan,Salbiy
+train,Palto qimmat ekan,Salbiy
+train,Sandal qimmat ekan,Salbiy
+train,Erkaklar ko‘ylagi qimmat ekan,Salbiy
+train,Krossovka qimmat ekan,Salbiy
+train,Sumka qimmat ekan,Salbiy
+train,Etik qimmat ekan,Salbiy
+train,mahsulot qimmat ekan,Salbiy
+train,bu qimmat ekan,Salbiy
+train,kiyim qimmat ekan,Salbiy
+train,buyum qimmat ekan,Salbiy
+train,bu model qimmat ekan,Salbiy
+train,olgan kiyimim qimmat ekan,Salbiy
+train,narxi qancha,Betaraf
+train,Futbolka narxi qancha,Betaraf
+train,Shim narxi qancha,Betaraf
+train,Sviter narxi qancha,Betaraf
+train,Ko‘ylak narxi qancha,Betaraf
+train,Palto narxi qancha,Betaraf
+train,Sandal narxi qancha,Betaraf
+train,Erkaklar ko‘ylagi narxi qancha,Betaraf
+train,Krossovka narxi qancha,Betaraf
+train,Sumka narxi qancha,Betaraf
+train,Etik narxi qancha,Betaraf
+train,mahsulot narxi qancha,Betaraf
+train,bu narxi qancha,Betaraf
+train,kiyim narxi qancha,Betaraf
+train,buyum narxi qancha,Betaraf
+train,bu model narxi qancha,Betaraf
+train,olgan kiyimim narxi qancha,Betaraf
+train,qachon keladi,Betaraf
+train,Futbolka qachon keladi,Betaraf
+train,Shim qachon keladi,Betaraf
+train,Sviter qachon keladi,Betaraf
+train,Ko‘ylak qachon keladi,Betaraf
+train,Palto qachon keladi,Betaraf
+train,Sandal qachon keladi,Betaraf
+train,Erkaklar ko‘ylagi qachon keladi,Betaraf
+train,Krossovka qachon keladi,Betaraf
+train,Sumka qachon keladi,Betaraf
+train,Etik qachon keladi,Betaraf
+train,mahsulot qachon keladi,Betaraf
+train,bu qachon keladi,Betaraf
+train,kiyim qachon keladi,Betaraf
+train,buyum qachon keladi,Betaraf
+train,bu model qachon keladi,Betaraf
+train,olgan kiyimim qachon keladi,Betaraf
+train,bor ekan,Betaraf
+train,Futbolka bor ekan,Betaraf
+train,Shim bor ekan,Betaraf
+train,Sviter bor ekan,Betaraf
+train,Ko‘ylak bor ekan,Betaraf
+train,Palto bor ekan,Betaraf
+train,Sandal bor ekan,Betaraf
+train,Erkaklar ko‘ylagi bor ekan,Betaraf
+train,Krossovka bor ekan,Betaraf
+train,Sumka bor ekan,Betaraf
+train,Etik bor ekan,Betaraf
+train,mahsulot bor ekan,Betaraf
+train,bu bor ekan,Betaraf
+train,kiyim bor ekan,Betaraf
+train,buyum bor ekan,Betaraf
+train,bu model bor ekan,Betaraf
+train,olgan kiyimim bor ekan,Betaraf
+train,bugun keldi,Betaraf
+train,Futbolka bugun keldi,Betaraf
+train,Shim bugun keldi,Betaraf
+train,Sviter bugun keldi,Betaraf
+train,Ko‘ylak bugun keldi,Betaraf
+train,Palto bugun keldi,Betaraf
+train,Sandal bugun keldi,Betaraf
+train,Erkaklar ko‘ylagi bugun keldi,Betaraf
+train,Krossovka bugun keldi,Betaraf
+train,Sumka bugun keldi,Betaraf
+train,Etik bugun keldi,Betaraf
+train,mahsulot bugun keldi,Betaraf
+train,bu bugun keldi,Betaraf
+train,kiyim bugun keldi,Betaraf
+train,buyum bugun keldi,Betaraf
+train,bu model bugun keldi,Betaraf
+train,olgan kiyimim bugun keldi,Betaraf
+train,qora rangda,Betaraf
+train,Futbolka qora rangda,Betaraf
+train,Shim qora rangda,Betaraf
+train,Sviter qora rangda,Betaraf
+train,Ko‘ylak qora rangda,Betaraf
+train,Palto qora rangda,Betaraf
+train,Sandal qora rangda,Betaraf
+train,Erkaklar ko‘ylagi qora rangda,Betaraf
+train,Krossovka qora rangda,Betaraf
+train,Sumka qora rangda,Betaraf
+train,Etik qora rangda,Betaraf
+train,mahsulot qora rangda,Betaraf
+train,bu qora rangda,Betaraf
+train,kiyim qora rangda,Betaraf
+train,buyum qora rangda,Betaraf
+train,bu model qora rangda,Betaraf
+train,olgan kiyimim qora rangda,Betaraf
+train,yetib keldi,Betaraf
+train,Futbolka yetib keldi,Betaraf
+train,Shim yetib keldi,Betaraf
+train,Sviter yetib keldi,Betaraf
+train,Ko‘ylak yetib keldi,Betaraf
+train,Palto yetib keldi,Betaraf
+train,Sandal yetib keldi,Betaraf
+train,Erkaklar ko‘ylagi yetib keldi,Betaraf
+train,Krossovka yetib keldi,Betaraf
+train,Sumka yetib keldi,Betaraf
+train,Etik yetib keldi,Betaraf
+train,mahsulot yetib keldi,Betaraf
+train,bu yetib keldi,Betaraf
+train,kiyim yetib keldi,Betaraf
+train,buyum yetib keldi,Betaraf
+train,bu model yetib keldi,Betaraf
+train,olgan kiyimim yetib keldi,Betaraf
+train,hali sinamadim,Betaraf
+train,Futbolka hali sinamadim,Betaraf
+train,Shim hali sinamadim,Betaraf
+train,Sviter hali sinamadim,Betaraf
+train,Ko‘ylak hali sinamadim,Betaraf
+train,Palto hali sinamadim,Betaraf
+train,Sandal hali sinamadim,Betaraf
+train,Erkaklar ko‘ylagi hali sinamadim,Betaraf
+train,Krossovka hali sinamadim,Betaraf
+train,Sumka hali sinamadim,Betaraf
+train,Etik hali sinamadim,Betaraf
+train,mahsulot hali sinamadim,Betaraf
+train,bu hali sinamadim,Betaraf
+train,kiyim hali sinamadim,Betaraf
+train,buyum hali sinamadim,Betaraf
+train,bu model hali sinamadim,Betaraf
+train,olgan kiyimim hali sinamadim,Betaraf
+train,o'rtacha,Betaraf
+train,Futbolka o'rtacha,Betaraf
+train,Shim o'rtacha,Betaraf
+train,Sviter o'rtacha,Betaraf
+train,Ko‘ylak o'rtacha,Betaraf
+train,Palto o'rtacha,Betaraf
+train,Sandal o'rtacha,Betaraf
+train,Erkaklar ko‘ylagi o'rtacha,Betaraf
+train,Krossovka o'rtacha,Betaraf
+train,Sumka o'rtacha,Betaraf
+train,Etik o'rtacha,Betaraf
+train,mahsulot o'rtacha,Betaraf
+train,bu o'rtacha,Betaraf
+train,kiyim o'rtacha,Betaraf
+train,buyum o'rtacha,Betaraf
+train,bu model o'rtacha,Betaraf
+train,olgan kiyimim o'rtacha,Betaraf
+train,oddiy,Betaraf
+train,Futbolka oddiy,Betaraf
+train,Shim oddiy,Betaraf
+train,Sviter oddiy,Betaraf
+train,Ko‘ylak oddiy,Betaraf
+train,Palto oddiy,Betaraf
+train,Sandal oddiy,Betaraf
+train,Erkaklar ko‘ylagi oddiy,Betaraf
+train,Krossovka oddiy,Betaraf
+train,Sumka oddiy,Betaraf
+train,Etik oddiy,Betaraf
+train,mahsulot oddiy,Betaraf
+train,bu oddiy,Betaraf
+train,kiyim oddiy,Betaraf
+train,buyum oddiy,Betaraf
+train,bu model oddiy,Betaraf
+train,olgan kiyimim oddiy,Betaraf
+train,yomon ham yaxshi ham emas,Betaraf
+train,Futbolka yomon ham yaxshi ham emas,Betaraf
+train,Shim yomon ham yaxshi ham emas,Betaraf
+train,Sviter yomon ham yaxshi ham emas,Betaraf
+train,Ko‘ylak yomon ham yaxshi ham emas,Betaraf
+train,Palto yomon ham yaxshi ham emas,Betaraf
+train,Sandal yomon ham yaxshi ham emas,Betaraf
+train,Erkaklar ko‘ylagi yomon ham yaxshi ham emas,Betaraf
+train,Krossovka yomon ham yaxshi ham emas,Betaraf
+train,Sumka yomon ham yaxshi ham emas,Betaraf
+train,Etik yomon ham yaxshi ham emas,Betaraf
+train,mahsulot yomon ham yaxshi ham emas,Betaraf
+train,bu yomon ham yaxshi ham emas,Betaraf
+train,kiyim yomon ham yaxshi ham emas,Betaraf
+train,buyum yomon ham yaxshi ham emas,Betaraf
+train,bu model yomon ham yaxshi ham emas,Betaraf
+train,olgan kiyimim yomon ham yaxshi ham emas,Betaraf
+train,qancha turadi,Betaraf
+train,Futbolka qancha turadi,Betaraf
+train,Shim qancha turadi,Betaraf
+train,Sviter qancha turadi,Betaraf
+train,Ko‘ylak qancha turadi,Betaraf
+train,Palto qancha turadi,Betaraf
+train,Sandal qancha turadi,Betaraf
+train,Erkaklar ko‘ylagi qancha turadi,Betaraf
+train,Krossovka qancha turadi,Betaraf
+train,Sumka qancha turadi,Betaraf
+train,Etik qancha turadi,Betaraf
+train,mahsulot qancha turadi,Betaraf
+train,bu qancha turadi,Betaraf
+train,kiyim qancha turadi,Betaraf
+train,buyum qancha turadi,Betaraf
+train,bu model qancha turadi,Betaraf
+train,olgan kiyimim qancha turadi,Betaraf
+train,bormi,Betaraf
+train,Futbolka bormi,Betaraf
+train,Shim bormi,Betaraf
+train,Sviter bormi,Betaraf
+train,Ko‘ylak bormi,Betaraf
+train,Palto bormi,Betaraf
+train,Sandal bormi,Betaraf
+train,Erkaklar ko‘ylagi bormi,Betaraf
+train,Krossovka bormi,Betaraf
+train,Sumka bormi,Betaraf
+train,Etik bormi,Betaraf
+train,mahsulot bormi,Betaraf
+train,bu bormi,Betaraf
+train,kiyim bormi,Betaraf
+train,buyum bormi,Betaraf
+train,bu model bormi,Betaraf
+train,olgan kiyimim bormi,Betaraf
+train,buyurtma berdim,Betaraf
+train,Futbolka buyurtma berdim,Betaraf
+train,Shim buyurtma berdim,Betaraf
+train,Sviter buyurtma berdim,Betaraf
+train,Ko‘ylak buyurtma berdim,Betaraf
+train,Palto buyurtma berdim,Betaraf
+train,Sandal buyurtma berdim,Betaraf
+train,Erkaklar ko‘ylagi buyurtma berdim,Betaraf
+train,Krossovka buyurtma berdim,Betaraf
+train,Sumka buyurtma berdim,Betaraf
+train,Etik buyurtma berdim,Betaraf
+train,mahsulot buyurtma berdim,Betaraf
+train,bu buyurtma berdim,Betaraf
+train,kiyim buyurtma berdim,Betaraf
+train,buyum buyurtma berdim,Betaraf
+train,bu model buyurtma berdim,Betaraf
+train,olgan kiyimim buyurtma berdim,Betaraf
+train,necha pul,Betaraf
+train,Futbolka necha pul,Betaraf
+train,Shim necha pul,Betaraf
+train,Sviter necha pul,Betaraf
+train,Ko‘ylak necha pul,Betaraf
+train,Palto necha pul,Betaraf
+train,Sandal necha pul,Betaraf
+train,Erkaklar ko‘ylagi necha pul,Betaraf
+train,Krossovka necha pul,Betaraf
+train,Sumka necha pul,Betaraf
+train,Etik necha pul,Betaraf
+train,mahsulot necha pul,Betaraf
+train,bu necha pul,Betaraf
+train,kiyim necha pul,Betaraf
+train,buyum necha pul,Betaraf
+train,bu model necha pul,Betaraf
+train,olgan kiyimim necha pul,Betaraf
+train,oqi bormi,Betaraf
+train,Futbolka oqi bormi,Betaraf
+train,Shim oqi bormi,Betaraf
+train,Sviter oqi bormi,Betaraf
+train,Ko‘ylak oqi bormi,Betaraf
+train,Palto oqi bormi,Betaraf
+train,Sandal oqi bormi,Betaraf
+train,Erkaklar ko‘ylagi oqi bormi,Betaraf
+train,Krossovka oqi bormi,Betaraf
+train,Sumka oqi bormi,Betaraf
+train,Etik oqi bormi,Betaraf
+train,mahsulot oqi bormi,Betaraf
+train,bu oqi bormi,Betaraf
+train,kiyim oqi bormi,Betaraf
+train,buyum oqi bormi,Betaraf
+train,bu model oqi bormi,Betaraf
+train,olgan kiyimim oqi bormi,Betaraf
+train,o'lchami qanday,Betaraf
+train,Futbolka o'lchami qanday,Betaraf
+train,Shim o'lchami qanday,Betaraf
+train,Sviter o'lchami qanday,Betaraf
+train,Ko‘ylak o'lchami qanday,Betaraf
+train,Palto o'lchami qanday,Betaraf
+train,Sandal o'lchami qanday,Betaraf
+train,Erkaklar ko‘ylagi o'lchami qanday,Betaraf
+train,Krossovka o'lchami qanday,Betaraf
+train,Sumka o'lchami qanday,Betaraf
+train,Etik o'lchami qanday,Betaraf
+train,mahsulot o'lchami qanday,Betaraf
+train,bu o'lchami qanday,Betaraf
+train,kiyim o'lchami qanday,Betaraf
+train,buyum o'lchami qanday,Betaraf
+train,bu model o'lchami qanday,Betaraf
+train,olgan kiyimim o'lchami qanday,Betaraf
+train,qanday ranglari bor,Betaraf
+train,Futbolka qanday ranglari bor,Betaraf
+train,Shim qanday ranglari bor,Betaraf
+train,Sviter qanday ranglari bor,Betaraf
+train,Ko‘ylak qanday ranglari bor,Betaraf
+train,Palto qanday ranglari bor,Betaraf
+train,Sandal qanday ranglari bor,Betaraf
+train,Erkaklar ko‘ylagi qanday ranglari bor,Betaraf
+train,Krossovka qanday ranglari bor,Betaraf
+train,Sumka qanday ranglari bor,Betaraf
+train,Etik qanday ranglari bor,Betaraf
+train,mahsulot qanday ranglari bor,Betaraf
+train,bu qanday ranglari bor,Betaraf
+train,kiyim qanday ranglari bor,Betaraf
+train,buyum qanday ranglari bor,Betaraf
+train,bu model qanday ranglari bor,Betaraf
+train,olgan kiyimim qanday ranglari bor,Betaraf
+train,sotuvda bormi,Betaraf
+train,Futbolka sotuvda bormi,Betaraf
+train,Shim sotuvda bormi,Betaraf
+train,Sviter sotuvda bormi,Betaraf
+train,Ko‘ylak sotuvda bormi,Betaraf
+train,Palto sotuvda bormi,Betaraf
+train,Sandal sotuvda bormi,Betaraf
+train,Erkaklar ko‘ylagi sotuvda bormi,Betaraf
+train,Krossovka sotuvda bormi,Betaraf
+train,Sumka sotuvda bormi,Betaraf
+train,Etik sotuvda bormi,Betaraf
+train,mahsulot sotuvda bormi,Betaraf
+train,bu sotuvda bormi,Betaraf
+train,kiyim sotuvda bormi,Betaraf
+train,buyum sotuvda bormi,Betaraf
+train,bu model sotuvda bormi,Betaraf
+train,olgan kiyimim sotuvda bormi,Betaraf
+train,qachon yetkaziladi,Betaraf
+train,Futbolka qachon yetkaziladi,Betaraf
+train,Shim qachon yetkaziladi,Betaraf
+train,Sviter qachon yetkaziladi,Betaraf
+train,Ko‘ylak qachon yetkaziladi,Betaraf
+train,Palto qachon yetkaziladi,Betaraf
+train,Sandal qachon yetkaziladi,Betaraf
+train,Erkaklar ko‘ylagi qachon yetkaziladi,Betaraf
+train,Krossovka qachon yetkaziladi,Betaraf
+train,Sumka qachon yetkaziladi,Betaraf
+train,Etik qachon yetkaziladi,Betaraf
+train,mahsulot qachon yetkaziladi,Betaraf
+train,bu qachon yetkaziladi,Betaraf
+train,kiyim qachon yetkaziladi,Betaraf
+train,buyum qachon yetkaziladi,Betaraf
+train,bu model qachon yetkaziladi,Betaraf
+train,olgan kiyimim qachon yetkaziladi,Betaraf
+train,kecha oldim,Betaraf
+train,Futbolka kecha oldim,Betaraf
+train,Shim kecha oldim,Betaraf
+train,Sviter kecha oldim,Betaraf
+train,Ko‘ylak kecha oldim,Betaraf
+train,Palto kecha oldim,Betaraf
+train,Sandal kecha oldim,Betaraf
+train,Erkaklar ko‘ylagi kecha oldim,Betaraf
+train,Krossovka kecha oldim,Betaraf
+train,Sumka kecha oldim,Betaraf
+train,Etik kecha oldim,Betaraf
+train,mahsulot kecha oldim,Betaraf
+train,bu kecha oldim,Betaraf
+train,kiyim kecha oldim,Betaraf
+train,buyum kecha oldim,Betaraf
+train,bu model kecha oldim,Betaraf
+train,olgan kiyimim kecha oldim,Betaraf
+train,narxini ayting,Betaraf
+train,Futbolka narxini ayting,Betaraf
+train,Shim narxini ayting,Betaraf
+train,Sviter narxini ayting,Betaraf
+train,Ko‘ylak narxini ayting,Betaraf
+train,Palto narxini ayting,Betaraf
+train,Sandal narxini ayting,Betaraf
+train,Erkaklar ko‘ylagi narxini ayting,Betaraf
+train,Krossovka narxini ayting,Betaraf
+train,Sumka narxini ayting,Betaraf
+train,Etik narxini ayting,Betaraf
+train,mahsulot narxini ayting,Betaraf
+train,bu narxini ayting,Betaraf
+train,kiyim narxini ayting,Betaraf
+train,buyum narxini ayting,Betaraf
+train,bu model narxini ayting,Betaraf
+train,olgan kiyimim narxini ayting,Betaraf
+train,yetkazib berish bormi,Betaraf
+train,Futbolka yetkazib berish bormi,Betaraf
+train,Shim yetkazib berish bormi,Betaraf
+train,Sviter yetkazib berish bormi,Betaraf
+train,Ko‘ylak yetkazib berish bormi,Betaraf
+train,Palto yetkazib berish bormi,Betaraf
+train,Sandal yetkazib berish bormi,Betaraf
+train,Erkaklar ko‘ylagi yetkazib berish bormi,Betaraf
+train,Krossovka yetkazib berish bormi,Betaraf
+train,Sumka yetkazib berish bormi,Betaraf
+train,Etik yetkazib berish bormi,Betaraf
+train,mahsulot yetkazib berish bormi,Betaraf
+train,bu yetkazib berish bormi,Betaraf
+train,kiyim yetkazib berish bormi,Betaraf
+train,buyum yetkazib berish bormi,Betaraf
+train,bu model yetkazib berish bormi,Betaraf
+train,olgan kiyimim yetkazib berish bormi,Betaraf
+train,mavjudmi,Betaraf
+train,Futbolka mavjudmi,Betaraf
+train,Shim mavjudmi,Betaraf
+train,Sviter mavjudmi,Betaraf
+train,Ko‘ylak mavjudmi,Betaraf
+train,Palto mavjudmi,Betaraf
+train,Sandal mavjudmi,Betaraf
+train,Erkaklar ko‘ylagi mavjudmi,Betaraf
+train,Krossovka mavjudmi,Betaraf
+train,Sumka mavjudmi,Betaraf
+train,Etik mavjudmi,Betaraf
+train,mahsulot mavjudmi,Betaraf
+train,bu mavjudmi,Betaraf
+train,kiyim mavjudmi,Betaraf
+train,buyum mavjudmi,Betaraf
+train,bu model mavjudmi,Betaraf
+train,olgan kiyimim mavjudmi,Betaraf
+train,haqida ma'lumot kerak,Betaraf
+train,Futbolka haqida ma'lumot kerak,Betaraf
+train,Shim haqida ma'lumot kerak,Betaraf
+train,Sviter haqida ma'lumot kerak,Betaraf
+train,Ko‘ylak haqida ma'lumot kerak,Betaraf
+train,Palto haqida ma'lumot kerak,Betaraf
+train,Sandal haqida ma'lumot kerak,Betaraf
+train,Erkaklar ko‘ylagi haqida ma'lumot kerak,Betaraf
+train,Krossovka haqida ma'lumot kerak,Betaraf
+train,Sumka haqida ma'lumot kerak,Betaraf
+train,Etik haqida ma'lumot kerak,Betaraf
+train,mahsulot haqida ma'lumot kerak,Betaraf
+train,bu haqida ma'lumot kerak,Betaraf
+train,kiyim haqida ma'lumot kerak,Betaraf
+train,buyum haqida ma'lumot kerak,Betaraf
+train,bu model haqida ma'lumot kerak,Betaraf
+train,olgan kiyimim haqida ma'lumot kerak,Betaraf
+train,o'lchami 42,Betaraf
+train,Futbolka o'lchami 42,Betaraf
+train,Shim o'lchami 42,Betaraf
+train,Sviter o'lchami 42,Betaraf
+train,Ko‘ylak o'lchami 42,Betaraf
+train,Palto o'lchami 42,Betaraf
+train,Sandal o'lchami 42,Betaraf
+train,Erkaklar ko‘ylagi o'lchami 42,Betaraf
+train,Krossovka o'lchami 42,Betaraf
+train,Sumka o'lchami 42,Betaraf
+train,Etik o'lchami 42,Betaraf
+train,mahsulot o'lchami 42,Betaraf
+train,bu o'lchami 42,Betaraf
+train,kiyim o'lchami 42,Betaraf
+train,buyum o'lchami 42,Betaraf
+train,bu model o'lchami 42,Betaraf
+train,olgan kiyimim o'lchami 42,Betaraf
+train,rangi ko'k,Betaraf
+train,Futbolka rangi ko'k,Betaraf
+train,Shim rangi ko'k,Betaraf
+train,Sviter rangi ko'k,Betaraf
+train,Ko‘ylak rangi ko'k,Betaraf
+train,Palto rangi ko'k,Betaraf
+train,Sandal rangi ko'k,Betaraf
+train,Erkaklar ko‘ylagi rangi ko'k,Betaraf
+train,Krossovka rangi ko'k,Betaraf
+train,Sumka rangi ko'k,Betaraf
+train,Etik rangi ko'k,Betaraf
+train,mahsulot rangi ko'k,Betaraf
+train,bu rangi ko'k,Betaraf
+train,kiyim rangi ko'k,Betaraf
+train,buyum rangi ko'k,Betaraf
+train,bu model rangi ko'k,Betaraf
+train,olgan kiyimim rangi ko'k,Betaraf
+train,yaxshi,Ijobiy
+train,Futbolka yaxshi,Ijobiy
+train,Shim yaxshi,Ijobiy
+train,Sviter yaxshi,Ijobiy
+train,Ko‘ylak yaxshi,Ijobiy
+train,Palto yaxshi,Ijobiy
+train,Sandal yaxshi,Ijobiy
+train,Erkaklar ko‘ylagi yaxshi,Ijobiy
+train,Krossovka yaxshi,Ijobiy
+train,Sumka yaxshi,Ijobiy
+train,Etik yaxshi,Ijobiy
+train,mahsulot yaxshi,Ijobiy
+train,bu yaxshi,Ijobiy
+train,kiyim yaxshi,Ijobiy
+train,buyum yaxshi,Ijobiy
+train,bu model yaxshi,Ijobiy
+train,olgan kiyimim yaxshi,Ijobiy
+train,zo'r,Ijobiy
+train,Futbolka zo'r,Ijobiy
+train,Shim zo'r,Ijobiy
+train,Sviter zo'r,Ijobiy
+train,Ko‘ylak zo'r,Ijobiy
+train,Palto zo'r,Ijobiy
+train,Sandal zo'r,Ijobiy
+train,Erkaklar ko‘ylagi zo'r,Ijobiy
+train,Krossovka zo'r,Ijobiy
+train,Sumka zo'r,Ijobiy
+train,Etik zo'r,Ijobiy
+train,mahsulot zo'r,Ijobiy
+train,bu zo'r,Ijobiy
+train,kiyim zo'r,Ijobiy
+train,buyum zo'r,Ijobiy
+train,bu model zo'r,Ijobiy
+train,olgan kiyimim zo'r,Ijobiy
+train,juda zo'r,Ijobiy
+train,Futbolka juda zo'r,Ijobiy
+train,Shim juda zo'r,Ijobiy
+train,Sviter juda zo'r,Ijobiy
+train,Ko‘ylak juda zo'r,Ijobiy
+train,Palto juda zo'r,Ijobiy
+train,Sandal juda zo'r,Ijobiy
+train,Erkaklar ko‘ylagi juda zo'r,Ijobiy
+train,Krossovka juda zo'r,Ijobiy
+train,Sumka juda zo'r,Ijobiy
+train,Etik juda zo'r,Ijobiy
+train,mahsulot juda zo'r,Ijobiy
+train,bu juda zo'r,Ijobiy
+train,kiyim juda zo'r,Ijobiy
+train,buyum juda zo'r,Ijobiy
+train,bu model juda zo'r,Ijobiy
+train,olgan kiyimim juda zo'r,Ijobiy
+train,a'lo,Ijobiy
+train,Futbolka a'lo,Ijobiy
+train,Shim a'lo,Ijobiy
+train,Sviter a'lo,Ijobiy
+train,Ko‘ylak a'lo,Ijobiy
+train,Palto a'lo,Ijobiy
+train,Sandal a'lo,Ijobiy
+train,Erkaklar ko‘ylagi a'lo,Ijobiy
+train,Krossovka a'lo,Ijobiy
+train,Sumka a'lo,Ijobiy
+train,Etik a'lo,Ijobiy
+train,mahsulot a'lo,Ijobiy
+train,bu a'lo,Ijobiy
+train,kiyim a'lo,Ijobiy
+train,buyum a'lo,Ijobiy
+train,bu model a'lo,Ijobiy
+train,olgan kiyimim a'lo,Ijobiy
+train,ajoyib,Ijobiy
+train,Futbolka ajoyib,Ijobiy
+train,Shim ajoyib,Ijobiy
+train,Sviter ajoyib,Ijobiy
+train,Ko‘ylak ajoyib,Ijobiy
+train,Palto ajoyib,Ijobiy
+train,Sandal ajoyib,Ijobiy
+train,Erkaklar ko‘ylagi ajoyib,Ijobiy
+train,Krossovka ajoyib,Ijobiy
+train,Sumka ajoyib,Ijobiy
+train,Etik ajoyib,Ijobiy
+train,mahsulot ajoyib,Ijobiy
+train,bu ajoyib,Ijobiy
+train,kiyim ajoyib,Ijobiy
+train,buyum ajoyib,Ijobiy
+train,bu model ajoyib,Ijobiy
+train,olgan kiyimim ajoyib,Ijobiy
+train,sifatli,Ijobiy
+train,Futbolka sifatli,Ijobiy
+train,Shim sifatli,Ijobiy
+train,Sviter sifatli,Ijobiy
+train,Ko‘ylak sifatli,Ijobiy
+train,Palto sifatli,Ijobiy
+train,Sandal sifatli,Ijobiy
+train,Erkaklar ko‘ylagi sifatli,Ijobiy
+train,Krossovka sifatli,Ijobiy
+train,Sumka sifatli,Ijobiy
+train,Etik sifatli,Ijobiy
+train,mahsulot sifatli,Ijobiy
+train,bu sifatli,Ijobiy
+train,kiyim sifatli,Ijobiy
+train,buyum sifatli,Ijobiy
+train,bu model sifatli,Ijobiy
+train,olgan kiyimim sifatli,Ijobiy
+train,chiroyli,Ijobiy
+train,Futbolka chiroyli,Ijobiy
+train,Shim chiroyli,Ijobiy
+train,Sviter chiroyli,Ijobiy
+train,Ko‘ylak chiroyli,Ijobiy
+train,Palto chiroyli,Ijobiy
+train,Sandal chiroyli,Ijobiy
+train,Erkaklar ko‘ylagi chiroyli,Ijobiy
+train,Krossovka chiroyli,Ijobiy
+train,Sumka chiroyli,Ijobiy
+train,Etik chiroyli,Ijobiy
+train,mahsulot chiroyli,Ijobiy
+train,bu chiroyli,Ijobiy
+train,kiyim chiroyli,Ijobiy
+train,buyum chiroyli,Ijobiy
+train,bu model chiroyli,Ijobiy
+train,olgan kiyimim chiroyli,Ijobiy
+train,qulay,Ijobiy
+train,Futbolka qulay,Ijobiy
+train,Shim qulay,Ijobiy
+train,Sviter qulay,Ijobiy
+train,Ko‘ylak qulay,Ijobiy
+train,Palto qulay,Ijobiy
+train,Sandal qulay,Ijobiy
+train,Erkaklar ko‘ylagi qulay,Ijobiy
+train,Krossovka qulay,Ijobiy
+train,Sumka qulay,Ijobiy
+train,Etik qulay,Ijobiy
+train,mahsulot qulay,Ijobiy
+train,bu qulay,Ijobiy
+train,kiyim qulay,Ijobiy
+train,buyum qulay,Ijobiy
+train,bu model qulay,Ijobiy
+train,olgan kiyimim qulay,Ijobiy
+train,arzon,Ijobiy
+train,Futbolka arzon,Ijobiy
+train,Shim arzon,Ijobiy
+train,Sviter arzon,Ijobiy
+train,Ko‘ylak arzon,Ijobiy
+train,Palto arzon,Ijobiy
+train,Sandal arzon,Ijobiy
+train,Erkaklar ko‘ylagi arzon,Ijobiy
+train,Krossovka arzon,Ijobiy
+train,Sumka arzon,Ijobiy
+train,Etik arzon,Ijobiy
+train,mahsulot arzon,Ijobiy
+train,bu arzon,Ijobiy
+train,kiyim arzon,Ijobiy
+train,buyum arzon,Ijobiy
+train,bu model arzon,Ijobiy
+train,olgan kiyimim arzon,Ijobiy
+train,menga yoqdi,Ijobiy
+train,Futbolka menga yoqdi,Ijobiy
+train,Shim menga yoqdi,Ijobiy
+train,Sviter menga yoqdi,Ijobiy
+train,Ko‘ylak menga yoqdi,Ijobiy
+train,Palto menga yoqdi,Ijobiy
+train,Sandal menga yoqdi,Ijobiy
+train,Erkaklar ko‘ylagi menga yoqdi,Ijobiy
+train,Krossovka menga yoqdi,Ijobiy
+train,Sumka menga yoqdi,Ijobiy
+train,Etik menga yoqdi,Ijobiy
+train,mahsulot menga yoqdi,Ijobiy
+train,bu menga yoqdi,Ijobiy
+train,kiyim menga yoqdi,Ijobiy
+train,buyum menga yoqdi,Ijobiy
+train,bu model menga yoqdi,Ijobiy
+train,olgan kiyimim menga yoqdi,Ijobiy
+train,juda yoqdi,Ijobiy
+train,Futbolka juda yoqdi,Ijobiy
+train,Shim juda yoqdi,Ijobiy
+train,Sviter juda yoqdi,Ijobiy
+train,Ko‘ylak juda yoqdi,Ijobiy
+train,Palto juda yoqdi,Ijobiy
+train,Sandal juda yoqdi,Ijobiy
+train,Erkaklar ko‘ylagi juda yoqdi,Ijobiy
+train,Krossovka juda yoqdi,Ijobiy
+train,Sumka juda yoqdi,Ijobiy
+train,Etik juda yoqdi,Ijobiy
+train,mahsulot juda yoqdi,Ijobiy
+train,bu juda yoqdi,Ijobiy
+train,kiyim juda yoqdi,Ijobiy
+train,buyum juda yoqdi,Ijobiy
+train,bu model juda yoqdi,Ijobiy
+train,olgan kiyimim juda yoqdi,Ijobiy
+train,yaxshi ekan,Ijobiy
+train,Futbolka yaxshi ekan,Ijobiy
+train,Shim yaxshi ekan,Ijobiy
+train,Sviter yaxshi ekan,Ijobiy
+train,Ko‘ylak yaxshi ekan,Ijobiy
+train,Palto yaxshi ekan,Ijobiy
+train,Sandal yaxshi ekan,Ijobiy
+train,Erkaklar ko‘ylagi yaxshi ekan,Ijobiy
+train,Krossovka yaxshi ekan,Ijobiy
+train,Sumka yaxshi ekan,Ijobiy
+train,Etik yaxshi ekan,Ijobiy
+train,mahsulot yaxshi ekan,Ijobiy
+train,bu yaxshi ekan,Ijobiy
+train,kiyim yaxshi ekan,Ijobiy
+train,buyum yaxshi ekan,Ijobiy
+train,bu model yaxshi ekan,Ijobiy
+train,olgan kiyimim yaxshi ekan,Ijobiy
+train,tavsiya qilaman,Ijobiy
+train,Futbolka tavsiya qilaman,Ijobiy
+train,Shim tavsiya qilaman,Ijobiy
+train,Sviter tavsiya qilaman,Ijobiy
+train,Ko‘ylak tavsiya qilaman,Ijobiy
+train,Palto tavsiya qilaman,Ijobiy
+train,Sandal tavsiya qilaman,Ijobiy
+train,Erkaklar ko‘ylagi tavsiya qilaman,Ijobiy
+train,Krossovka tavsiya qilaman,Ijobiy
+train,Sumka tavsiya qilaman,Ijobiy
+train,Etik tavsiya qilaman,Ijobiy
+train,mahsulot tavsiya qilaman,Ijobiy
+train,bu tavsiya qilaman,Ijobiy
+train,kiyim tavsiya qilaman,Ijobiy
+train,buyum tavsiya qilaman,Ijobiy
+train,bu model tavsiya qilaman,Ijobiy
+train,olgan kiyimim tavsiya qilaman,Ijobiy
+train,xursandman,Ijobiy
+train,Futbolka xursandman,Ijobiy
+train,Shim xursandman,Ijobiy
+train,Sviter xursandman,Ijobiy
+train,Ko‘ylak xursandman,Ijobiy
+train,Palto xursandman,Ijobiy
+train,Sandal xursandman,Ijobiy
+train,Erkaklar ko‘ylagi xursandman,Ijobiy
+train,Krossovka xursandman,Ijobiy
+train,Sumka xursandman,Ijobiy
+train,Etik xursandman,Ijobiy
+train,mahsulot xursandman,Ijobiy
+train,bu xursandman,Ijobiy
+train,kiyim xursandman,Ijobiy
+train,buyum xursandman,Ijobiy
+train,bu model xursandman,Ijobiy
+train,olgan kiyimim xursandman,Ijobiy
+train,rahmat,Ijobiy
+train,Futbolka rahmat,Ijobiy
+train,Shim rahmat,Ijobiy
+train,Sviter rahmat,Ijobiy
+train,Ko‘ylak rahmat,Ijobiy
+train,Palto rahmat,Ijobiy
+train,Sandal rahmat,Ijobiy
+train,Erkaklar ko‘ylagi rahmat,Ijobiy
+train,Krossovka rahmat,Ijobiy
+train,Sumka rahmat,Ijobiy
+train,Etik rahmat,Ijobiy
+train,mahsulot rahmat,Ijobiy
+train,bu rahmat,Ijobiy
+train,kiyim rahmat,Ijobiy
+train,buyum rahmat,Ijobiy
+train,bu model rahmat,Ijobiy
+train,olgan kiyimim rahmat,Ijobiy
+train,mos keldi,Ijobiy
+train,Futbolka mos keldi,Ijobiy
+train,Shim mos keldi,Ijobiy
+train,Sviter mos keldi,Ijobiy
+train,Ko‘ylak mos keldi,Ijobiy
+train,Palto mos keldi,Ijobiy
+train,Sandal mos keldi,Ijobiy
+train,Erkaklar ko‘ylagi mos keldi,Ijobiy
+train,Krossovka mos keldi,Ijobiy
+train,Sumka mos keldi,Ijobiy
+train,Etik mos keldi,Ijobiy
+train,mahsulot mos keldi,Ijobiy
+train,bu mos keldi,Ijobiy
+train,kiyim mos keldi,Ijobiy
+train,buyum mos keldi,Ijobiy
+train,bu model mos keldi,Ijobiy
+train,olgan kiyimim mos keldi,Ijobiy
+train,tez keldi,Ijobiy
+train,Futbolka tez keldi,Ijobiy
+train,Shim tez keldi,Ijobiy
+train,Sviter tez keldi,Ijobiy
+train,Ko‘ylak tez keldi,Ijobiy
+train,Palto tez keldi,Ijobiy
+train,Sandal tez keldi,Ijobiy
+train,Erkaklar ko‘ylagi tez keldi,Ijobiy
+train,Krossovka tez keldi,Ijobiy
+train,Sumka tez keldi,Ijobiy
+train,Etik tez keldi,Ijobiy
+train,mahsulot tez keldi,Ijobiy
+train,bu tez keldi,Ijobiy
+train,kiyim tez keldi,Ijobiy
+train,buyum tez keldi,Ijobiy
+train,bu model tez keldi,Ijobiy
+train,olgan kiyimim tez keldi,Ijobiy
+train,juda chiroyli,Ijobiy
+train,Futbolka juda chiroyli,Ijobiy
+train,Shim juda chiroyli,Ijobiy
+train,Sviter juda chiroyli,Ijobiy
+train,Ko‘ylak juda chiroyli,Ijobiy
+train,Palto juda chiroyli,Ijobiy
+train,Sandal juda chiroyli,Ijobiy
+train,Erkaklar ko‘ylagi juda chiroyli,Ijobiy
+train,Krossovka juda chiroyli,Ijobiy
+train,Sumka juda chiroyli,Ijobiy
+train,Etik juda chiroyli,Ijobiy
+train,mahsulot juda chiroyli,Ijobiy
+train,bu juda chiroyli,Ijobiy
+train,kiyim juda chiroyli,Ijobiy
+train,buyum juda chiroyli,Ijobiy
+train,bu model juda chiroyli,Ijobiy
+train,olgan kiyimim juda chiroyli,Ijobiy
+train,sifati yuqori,Ijobiy
+train,Futbolka sifati yuqori,Ijobiy
+train,Shim sifati yuqori,Ijobiy
+train,Sviter sifati yuqori,Ijobiy
+train,Ko‘ylak sifati yuqori,Ijobiy
+train,Palto sifati yuqori,Ijobiy
+train,Sandal sifati yuqori,Ijobiy
+train,Erkaklar ko‘ylagi sifati yuqori,Ijobiy
+train,Krossovka sifati yuqori,Ijobiy
+train,Sumka sifati yuqori,Ijobiy
+train,Etik sifati yuqori,Ijobiy
+train,mahsulot sifati yuqori,Ijobiy
+train,bu sifati yuqori,Ijobiy
+train,kiyim sifati yuqori,Ijobiy
+train,buyum sifati yuqori,Ijobiy
+train,bu model sifati yuqori,Ijobiy
+train,olgan kiyimim sifati yuqori,Ijobiy
+train,juda qulay,Ijobiy
+train,Futbolka juda qulay,Ijobiy
+train,Shim juda qulay,Ijobiy
+train,Sviter juda qulay,Ijobiy
+train,Ko‘ylak juda qulay,Ijobiy
+train,Palto juda qulay,Ijobiy
+train,Sandal juda qulay,Ijobiy
+train,Erkaklar ko‘ylagi juda qulay,Ijobiy
+train,Krossovka juda qulay,Ijobiy
+train,Sumka juda qulay,Ijobiy
+train,Etik juda qulay,Ijobiy
+train,mahsulot juda qulay,Ijobiy
+train,bu juda qulay,Ijobiy
+train,kiyim juda qulay,Ijobiy
+train,buyum juda qulay,Ijobiy
+train,bu model juda qulay,Ijobiy
+train,olgan kiyimim juda qulay,Ijobiy
+train,sifati zo'r,Ijobiy
+train,Futbolka sifati zo'r,Ijobiy
+train,Shim sifati zo'r,Ijobiy
+train,Sviter sifati zo'r,Ijobiy
+train,Ko‘ylak sifati zo'r,Ijobiy
+train,Palto sifati zo'r,Ijobiy
+train,Sandal sifati zo'r,Ijobiy
+train,Erkaklar ko‘ylagi sifati zo'r,Ijobiy
+train,Krossovka sifati zo'r,Ijobiy
+train,Sumka sifati zo'r,Ijobiy
+train,Etik sifati zo'r,Ijobiy
+train,mahsulot sifati zo'r,Ijobiy
+train,bu sifati zo'r,Ijobiy
+train,kiyim sifati zo'r,Ijobiy
+train,buyum sifati zo'r,Ijobiy
+train,bu model sifati zo'r,Ijobiy
+train,olgan kiyimim sifati zo'r,Ijobiy
+train,narxiga arziydi,Ijobiy
+train,Futbolka narxiga arziydi,Ijobiy
+train,Shim narxiga arziydi,Ijobiy
+train,Sviter narxiga arziydi,Ijobiy
+train,Ko‘ylak narxiga arziydi,Ijobiy
+train,Palto narxiga arziydi,Ijobiy
+train,Sandal narxiga arziydi,Ijobiy
+train,Erkaklar ko‘ylagi narxiga arziydi,Ijobiy
+train,Krossovka narxiga arziydi,Ijobiy
+train,Sumka narxiga arziydi,Ijobiy
+train,Etik narxiga arziydi,Ijobiy
+train,mahsulot narxiga arziydi,Ijobiy
+train,bu narxiga arziydi,Ijobiy
+train,kiyim narxiga arziydi,Ijobiy
+train,buyum narxiga arziydi,Ijobiy
+train,bu model narxiga arziydi,Ijobiy
+train,olgan kiyimim narxiga arziydi,Ijobiy
+train,mamnunman,Ijobiy
+train,Futbolka mamnunman,Ijobiy
+train,Shim mamnunman,Ijobiy
+train,Sviter mamnunman,Ijobiy
+train,Ko‘ylak mamnunman,Ijobiy
+train,Palto mamnunman,Ijobiy
+train,Sandal mamnunman,Ijobiy
+train,Erkaklar ko‘ylagi mamnunman,Ijobiy
+train,Krossovka mamnunman,Ijobiy
+train,Sumka mamnunman,Ijobiy
+train,Etik mamnunman,Ijobiy
+train,mahsulot mamnunman,Ijobiy
+train,bu mamnunman,Ijobiy
+train,kiyim mamnunman,Ijobiy
+train,buyum mamnunman,Ijobiy
+train,bu model mamnunman,Ijobiy
+train,olgan kiyimim mamnunman,Ijobiy
+train,yomon emas,Ijobiy
+train,Futbolka yomon emas,Ijobiy
+train,Shim yomon emas,Ijobiy
+train,Sviter yomon emas,Ijobiy
+train,Ko‘ylak yomon emas,Ijobiy
+train,Palto yomon emas,Ijobiy
+train,Sandal yomon emas,Ijobiy
+train,Erkaklar ko‘ylagi yomon emas,Ijobiy
+train,Krossovka yomon emas,Ijobiy
+train,Sumka yomon emas,Ijobiy
+train,Etik yomon emas,Ijobiy
+train,mahsulot yomon emas,Ijobiy
+train,bu yomon emas,Ijobiy
+train,kiyim yomon emas,Ijobiy
+train,buyum yomon emas,Ijobiy
+train,bu model yomon emas,Ijobiy
+train,olgan kiyimim yomon emas,Ijobiy
+train,qimmat emas,Ijobiy
+train,Futbolka qimmat emas,Ijobiy
+train,Shim qimmat emas,Ijobiy
+train,Sviter qimmat emas,Ijobiy
+train,Ko‘ylak qimmat emas,Ijobiy
+train,Palto qimmat emas,Ijobiy
+train,Sandal qimmat emas,Ijobiy
+train,Erkaklar ko‘ylagi qimmat emas,Ijobiy
+train,Krossovka qimmat emas,Ijobiy
+train,Sumka qimmat emas,Ijobiy
+train,Etik qimmat emas,Ijobiy
+train,mahsulot qimmat emas,Ijobiy
+train,bu qimmat emas,Ijobiy
+train,kiyim qimmat emas,Ijobiy
+train,buyum qimmat emas,Ijobiy
+train,bu model qimmat emas,Ijobiy
+train,olgan kiyimim qimmat emas,Ijobiy
+train,noqulay emas,Ijobiy
+train,Futbolka noqulay emas,Ijobiy
+train,Shim noqulay emas,Ijobiy
+train,Sviter noqulay emas,Ijobiy
+train,Ko‘ylak noqulay emas,Ijobiy
+train,Palto noqulay emas,Ijobiy
+train,Sandal noqulay emas,Ijobiy
+train,Erkaklar ko‘ylagi noqulay emas,Ijobiy
+train,Krossovka noqulay emas,Ijobiy
+train,Sumka noqulay emas,Ijobiy
+train,Etik noqulay emas,Ijobiy
+train,mahsulot noqulay emas,Ijobiy
+train,bu noqulay emas,Ijobiy
+train,kiyim noqulay emas,Ijobiy
+train,buyum noqulay emas,Ijobiy
+train,bu model noqulay emas,Ijobiy
+train,olgan kiyimim noqulay emas,Ijobiy
+train,gap yo'q,Ijobiy
+train,Futbolka gap yo'q,Ijobiy
+train,Shim gap yo'q,Ijobiy
+train,Sviter gap yo'q,Ijobiy
+train,Ko‘ylak gap yo'q,Ijobiy
+train,Palto gap yo'q,Ijobiy
+train,Sandal gap yo'q,Ijobiy
+train,Erkaklar ko‘ylagi gap yo'q,Ijobiy
+train,Krossovka gap yo'q,Ijobiy
+train,Sumka gap yo'q,Ijobiy
+train,Etik gap yo'q,Ijobiy
+train,mahsulot gap yo'q,Ijobiy
+train,bu gap yo'q,Ijobiy
+train,kiyim gap yo'q,Ijobiy
+train,buyum gap yo'q,Ijobiy
+train,bu model gap yo'q,Ijobiy
+train,olgan kiyimim gap yo'q,Ijobiy
+train,olishga arziydi,Ijobiy
+train,Futbolka olishga arziydi,Ijobiy
+train,Shim olishga arziydi,Ijobiy
+train,Sviter olishga arziydi,Ijobiy
+train,Ko‘ylak olishga arziydi,Ijobiy
+train,Palto olishga arziydi,Ijobiy
+train,Sandal olishga arziydi,Ijobiy
+train,Erkaklar ko‘ylagi olishga arziydi,Ijobiy
+train,Krossovka olishga arziydi,Ijobiy
+train,Sumka olishga arziydi,Ijobiy
+train,Etik olishga arziydi,Ijobiy
+train,mahsulot olishga arziydi,Ijobiy
+train,bu olishga arziydi,Ijobiy
+train,kiyim olishga arziydi,Ijobiy
+train,buyum olishga arziydi,Ijobiy
+train,bu model olishga arziydi,Ijobiy
+train,olgan kiyimim olishga arziydi,Ijobiy
+train,yumshoq,Ijobiy
+train,Futbolka yumshoq,Ijobiy
+train,Shim yumshoq,Ijobiy
+train,Sviter yumshoq,Ijobiy
+train,Ko‘ylak yumshoq,Ijobiy
+train,Palto yumshoq,Ijobiy
+train,Sandal yumshoq,Ijobiy
+train,Erkaklar ko‘ylagi yumshoq,Ijobiy
+train,Krossovka yumshoq,Ijobiy
+train,Sumka yumshoq,Ijobiy
+train,Etik yumshoq,Ijobiy
+train,mahsulot yumshoq,Ijobiy
+train,bu yumshoq,Ijobiy
+train,kiyim yumshoq,Ijobiy
+train,buyum yumshoq,Ijobiy
+train,bu model yumshoq,Ijobiy
+train,olgan kiyimim yumshoq,Ijobiy
+train,a'lo darajada,Ijobiy
+train,Futbolka a'lo darajada,Ijobiy
+train,Shim a'lo darajada,Ijobiy
+train,Sviter a'lo darajada,Ijobiy
+train,Ko‘ylak a'lo darajada,Ijobiy
+train,Palto a'lo darajada,Ijobiy
+train,Sandal a'lo darajada,Ijobiy
+train,Erkaklar ko‘ylagi a'lo darajada,Ijobiy
+train,Krossovka a'lo darajada,Ijobiy
+train,Sumka a'lo darajada,Ijobiy
+train,Etik a'lo darajada,Ijobiy
+train,mahsulot a'lo darajada,Ijobiy
+train,bu a'lo darajada,Ijobiy
+train,kiyim a'lo darajada,Ijobiy
+train,buyum a'lo darajada,Ijobiy
+train,bu model a'lo darajada,Ijobiy
+train,olgan kiyimim a'lo darajada,Ijobiy
+train,juda yaxshi,Ijobiy
+train,Futbolka juda yaxshi,Ijobiy
+train,Shim juda yaxshi,Ijobiy
+train,Sviter juda yaxshi,Ijobiy
+train,Ko‘ylak juda yaxshi,Ijobiy
+train,Palto juda yaxshi,Ijobiy
+train,Sandal juda yaxshi,Ijobiy
+train,Erkaklar ko‘ylagi juda yaxshi,Ijobiy
+train,Krossovka juda yaxshi,Ijobiy
+train,Sumka juda yaxshi,Ijobiy
+train,Etik juda yaxshi,Ijobiy
+train,mahsulot juda yaxshi,Ijobiy
+train,bu juda yaxshi,Ijobiy
+train,kiyim juda yaxshi,Ijobiy
+train,buyum juda yaxshi,Ijobiy
+train,bu model juda yaxshi,Ijobiy
+train,olgan kiyimim juda yaxshi,Ijobiy
+train,juda sifatli,Ijobiy
+train,Futbolka juda sifatli,Ijobiy
+train,Shim juda sifatli,Ijobiy
+train,Sviter juda sifatli,Ijobiy
+train,Ko‘ylak juda sifatli,Ijobiy
+train,Palto juda sifatli,Ijobiy
+train,Sandal juda sifatli,Ijobiy
+train,Erkaklar ko‘ylagi juda sifatli,Ijobiy
+train,Krossovka juda sifatli,Ijobiy
+train,Sumka juda sifatli,Ijobiy
+train,Etik juda sifatli,Ijobiy
+train,mahsulot juda sifatli,Ijobiy
+train,bu juda sifatli,Ijobiy
+train,kiyim juda sifatli,Ijobiy
+train,buyum juda sifatli,Ijobiy
+train,bu model juda sifatli,Ijobiy
+train,olgan kiyimim juda sifatli,Ijobiy
+train,razmeri mos,Ijobiy
+train,Futbolka razmeri mos,Ijobiy
+train,Shim razmeri mos,Ijobiy
+train,Sviter razmeri mos,Ijobiy
+train,Ko‘ylak razmeri mos,Ijobiy
+train,Palto razmeri mos,Ijobiy
+train,Sandal razmeri mos,Ijobiy
+train,Erkaklar ko‘ylagi razmeri mos,Ijobiy
+train,Krossovka razmeri mos,Ijobiy
+train,Sumka razmeri mos,Ijobiy
+train,Etik razmeri mos,Ijobiy
+train,mahsulot razmeri mos,Ijobiy
+train,bu razmeri mos,Ijobiy
+train,kiyim razmeri mos,Ijobiy
+train,buyum razmeri mos,Ijobiy
+train,bu model razmeri mos,Ijobiy
+train,olgan kiyimim razmeri mos,Ijobiy
+train,o'lchami to'g'ri,Ijobiy
+train,Futbolka o'lchami to'g'ri,Ijobiy
+train,Shim o'lchami to'g'ri,Ijobiy
+train,Sviter o'lchami to'g'ri,Ijobiy
+train,Ko‘ylak o'lchami to'g'ri,Ijobiy
+train,Palto o'lchami to'g'ri,Ijobiy
+train,Sandal o'lchami to'g'ri,Ijobiy
+train,Erkaklar ko‘ylagi o'lchami to'g'ri,Ijobiy
+train,Krossovka o'lchami to'g'ri,Ijobiy
+train,Sumka o'lchami to'g'ri,Ijobiy
+train,Etik o'lchami to'g'ri,Ijobiy
+train,mahsulot o'lchami to'g'ri,Ijobiy
+train,bu o'lchami to'g'ri,Ijobiy
+train,kiyim o'lchami to'g'ri,Ijobiy
+train,buyum o'lchami to'g'ri,Ijobiy
+train,bu model o'lchami to'g'ri,Ijobiy
+train,olgan kiyimim o'lchami to'g'ri,Ijobiy
+validation,juda sifatsiz,Salbiy
+validation,Futbolka juda sifatsiz,Salbiy
+validation,Shim juda sifatsiz,Salbiy
+validation,Sviter juda sifatsiz,Salbiy
+validation,Ko‘ylak juda sifatsiz,Salbiy
+validation,Palto juda sifatsiz,Salbiy
+validation,Sandal juda sifatsiz,Salbiy
+validation,Erkaklar ko‘ylagi juda sifatsiz,Salbiy
+validation,Krossovka juda sifatsiz,Salbiy
+validation,Sumka juda sifatsiz,Salbiy
+validation,Etik juda sifatsiz,Salbiy
+validation,mahsulot juda sifatsiz,Salbiy
+validation,bu juda sifatsiz,Salbiy
+validation,kiyim juda sifatsiz,Salbiy
+validation,buyum juda sifatsiz,Salbiy
+validation,bu model juda sifatsiz,Salbiy
+validation,olgan kiyimim juda sifatsiz,Salbiy
+validation,menga mos kelmadi,Salbiy
+validation,Futbolka menga mos kelmadi,Salbiy
+validation,Shim menga mos kelmadi,Salbiy
+validation,Sviter menga mos kelmadi,Salbiy
+validation,Ko‘ylak menga mos kelmadi,Salbiy
+validation,Palto menga mos kelmadi,Salbiy
+validation,Sandal menga mos kelmadi,Salbiy
+validation,Erkaklar ko‘ylagi menga mos kelmadi,Salbiy
+validation,Krossovka menga mos kelmadi,Salbiy
+validation,Sumka menga mos kelmadi,Salbiy
+validation,Etik menga mos kelmadi,Salbiy
+validation,mahsulot menga mos kelmadi,Salbiy
+validation,bu menga mos kelmadi,Salbiy
+validation,kiyim menga mos kelmadi,Salbiy
+validation,buyum menga mos kelmadi,Salbiy
+validation,bu model menga mos kelmadi,Salbiy
+validation,olgan kiyimim menga mos kelmadi,Salbiy
+validation,rangi yoqmadi,Salbiy
+validation,Futbolka rangi yoqmadi,Salbiy
+validation,Shim rangi yoqmadi,Salbiy
+validation,Sviter rangi yoqmadi,Salbiy
+validation,Ko‘ylak rangi yoqmadi,Salbiy
+validation,Palto rangi yoqmadi,Salbiy
+validation,Sandal rangi yoqmadi,Salbiy
+validation,Erkaklar ko‘ylagi rangi yoqmadi,Salbiy
+validation,Krossovka rangi yoqmadi,Salbiy
+validation,Sumka rangi yoqmadi,Salbiy
+validation,Etik rangi yoqmadi,Salbiy
+validation,mahsulot rangi yoqmadi,Salbiy
+validation,bu rangi yoqmadi,Salbiy
+validation,kiyim rangi yoqmadi,Salbiy
+validation,buyum rangi yoqmadi,Salbiy
+validation,bu model rangi yoqmadi,Salbiy
+validation,olgan kiyimim rangi yoqmadi,Salbiy
+validation,juda noqulay,Salbiy
+validation,Futbolka juda noqulay,Salbiy
+validation,Shim juda noqulay,Salbiy
+validation,Sviter juda noqulay,Salbiy
+validation,Ko‘ylak juda noqulay,Salbiy
+validation,Palto juda noqulay,Salbiy
+validation,Sandal juda noqulay,Salbiy
+validation,Erkaklar ko‘ylagi juda noqulay,Salbiy
+validation,Krossovka juda noqulay,Salbiy
+validation,Sumka juda noqulay,Salbiy
+validation,Etik juda noqulay,Salbiy
+validation,mahsulot juda noqulay,Salbiy
+validation,bu juda noqulay,Salbiy
+validation,kiyim juda noqulay,Salbiy
+validation,buyum juda noqulay,Salbiy
+validation,bu model juda noqulay,Salbiy
+validation,olgan kiyimim juda noqulay,Salbiy
+validation,sifati yaxshi emas,Salbiy
+validation,Futbolka sifati yaxshi emas,Salbiy
+validation,Shim sifati yaxshi emas,Salbiy
+validation,Sviter sifati yaxshi emas,Salbiy
+validation,Ko‘ylak sifati yaxshi emas,Salbiy
+validation,Palto sifati yaxshi emas,Salbiy
+validation,Sandal sifati yaxshi emas,Salbiy
+validation,Erkaklar ko‘ylagi sifati yaxshi emas,Salbiy
+validation,Krossovka sifati yaxshi emas,Salbiy
+validation,Sumka sifati yaxshi emas,Salbiy
+validation,Etik sifati yaxshi emas,Salbiy
+validation,mahsulot sifati yaxshi emas,Salbiy
+validation,bu sifati yaxshi emas,Salbiy
+validation,kiyim sifati yaxshi emas,Salbiy
+validation,buyum sifati yaxshi emas,Salbiy
+validation,bu model sifati yaxshi emas,Salbiy
+validation,olgan kiyimim sifati yaxshi emas,Salbiy
+validation,qora rangda bormi,Betaraf
+validation,Futbolka qora rangda bormi,Betaraf
+validation,Shim qora rangda bormi,Betaraf
+validation,Sviter qora rangda bormi,Betaraf
+validation,Ko‘ylak qora rangda bormi,Betaraf
+validation,Palto qora rangda bormi,Betaraf
+validation,Sandal qora rangda bormi,Betaraf
+validation,Erkaklar ko‘ylagi qora rangda bormi,Betaraf
+validation,Krossovka qora rangda bormi,Betaraf
+validation,Sumka qora rangda bormi,Betaraf
+validation,Etik qora rangda bormi,Betaraf
+validation,mahsulot qora rangda bormi,Betaraf
+validation,bu qora rangda bormi,Betaraf
+validation,kiyim qora rangda bormi,Betaraf
+validation,buyum qora rangda bormi,Betaraf
+validation,bu model qora rangda bormi,Betaraf
+validation,olgan kiyimim qora rangda bormi,Betaraf
+validation,bugun yetib keldi,Betaraf
+validation,Futbolka bugun yetib keldi,Betaraf
+validation,Shim bugun yetib keldi,Betaraf
+validation,Sviter bugun yetib keldi,Betaraf
+validation,Ko‘ylak bugun yetib keldi,Betaraf
+validation,Palto bugun yetib keldi,Betaraf
+validation,Sandal bugun yetib keldi,Betaraf
+validation,Erkaklar ko‘ylagi bugun yetib keldi,Betaraf
+validation,Krossovka bugun yetib keldi,Betaraf
+validation,Sumka bugun yetib keldi,Betaraf
+validation,Etik bugun yetib keldi,Betaraf
+validation,mahsulot bugun yetib keldi,Betaraf
+validation,bu bugun yetib keldi,Betaraf
+validation,kiyim bugun yetib keldi,Betaraf
+validation,buyum bugun yetib keldi,Betaraf
+validation,bu model bugun yetib keldi,Betaraf
+validation,olgan kiyimim bugun yetib keldi,Betaraf
+validation,narxi necha pul,Betaraf
+validation,Futbolka narxi necha pul,Betaraf
+validation,Shim narxi necha pul,Betaraf
+validation,Sviter narxi necha pul,Betaraf
+validation,Ko‘ylak narxi necha pul,Betaraf
+validation,Palto narxi necha pul,Betaraf
+validation,Sandal narxi necha pul,Betaraf
+validation,Erkaklar ko‘ylagi narxi necha pul,Betaraf
+validation,Krossovka narxi necha pul,Betaraf
+validation,Sumka narxi necha pul,Betaraf
+validation,Etik narxi necha pul,Betaraf
+validation,mahsulot narxi necha pul,Betaraf
+validation,bu narxi necha pul,Betaraf
+validation,kiyim narxi necha pul,Betaraf
+validation,buyum narxi necha pul,Betaraf
+validation,bu model narxi necha pul,Betaraf
+validation,olgan kiyimim narxi necha pul,Betaraf
+validation,qachon sotuvda,Betaraf
+validation,Futbolka qachon sotuvda,Betaraf
+validation,Shim qachon sotuvda,Betaraf
+validation,Sviter qachon sotuvda,Betaraf
+validation,Ko‘ylak qachon sotuvda,Betaraf
+validation,Palto qachon sotuvda,Betaraf
+validation,Sandal qachon sotuvda,Betaraf
+validation,Erkaklar ko‘ylagi qachon sotuvda,Betaraf
+validation,Krossovka qachon sotuvda,Betaraf
+validation,Sumka qachon sotuvda,Betaraf
+validation,Etik qachon sotuvda,Betaraf
+validation,mahsulot qachon sotuvda,Betaraf
+validation,bu qachon sotuvda,Betaraf
+validation,kiyim qachon sotuvda,Betaraf
+validation,buyum qachon sotuvda,Betaraf
+validation,bu model qachon sotuvda,Betaraf
+validation,olgan kiyimim qachon sotuvda,Betaraf
+validation,o'lchami qancha,Betaraf
+validation,Futbolka o'lchami qancha,Betaraf
+validation,Shim o'lchami qancha,Betaraf
+validation,Sviter o'lchami qancha,Betaraf
+validation,Ko‘ylak o'lchami qancha,Betaraf
+validation,Palto o'lchami qancha,Betaraf
+validation,Sandal o'lchami qancha,Betaraf
+validation,Erkaklar ko‘ylagi o'lchami qancha,Betaraf
+validation,Krossovka o'lchami qancha,Betaraf
+validation,Sumka o'lchami qancha,Betaraf
+validation,Etik o'lchami qancha,Betaraf
+validation,mahsulot o'lchami qancha,Betaraf
+validation,bu o'lchami qancha,Betaraf
+validation,kiyim o'lchami qancha,Betaraf
+validation,buyum o'lchami qancha,Betaraf
+validation,bu model o'lchami qancha,Betaraf
+validation,olgan kiyimim o'lchami qancha,Betaraf
+validation,juda a'lo,Ijobiy
+validation,Futbolka juda a'lo,Ijobiy
+validation,Shim juda a'lo,Ijobiy
+validation,Sviter juda a'lo,Ijobiy
+validation,Ko‘ylak juda a'lo,Ijobiy
+validation,Palto juda a'lo,Ijobiy
+validation,Sandal juda a'lo,Ijobiy
+validation,Erkaklar ko‘ylagi juda a'lo,Ijobiy
+validation,Krossovka juda a'lo,Ijobiy
+validation,Sumka juda a'lo,Ijobiy
+validation,Etik juda a'lo,Ijobiy
+validation,mahsulot juda a'lo,Ijobiy
+validation,bu juda a'lo,Ijobiy
+validation,kiyim juda a'lo,Ijobiy
+validation,buyum juda a'lo,Ijobiy
+validation,bu model juda a'lo,Ijobiy
+validation,olgan kiyimim juda a'lo,Ijobiy
+validation,menga juda yoqdi,Ijobiy
+validation,Futbolka menga juda yoqdi,Ijobiy
+validation,Shim menga juda yoqdi,Ijobiy
+validation,Sviter menga juda yoqdi,Ijobiy
+validation,Ko‘ylak menga juda yoqdi,Ijobiy
+validation,Palto menga juda yoqdi,Ijobiy
+validation,Sandal menga juda yoqdi,Ijobiy
+validation,Erkaklar ko‘ylagi menga juda yoqdi,Ijobiy
+validation,Krossovka menga juda yoqdi,Ijobiy
+validation,Sumka menga juda yoqdi,Ijobiy
+validation,Etik menga juda yoqdi,Ijobiy
+validation,mahsulot menga juda yoqdi,Ijobiy
+validation,bu menga juda yoqdi,Ijobiy
+validation,kiyim menga juda yoqdi,Ijobiy
+validation,buyum menga juda yoqdi,Ijobiy
+validation,bu model menga juda yoqdi,Ijobiy
+validation,olgan kiyimim menga juda yoqdi,Ijobiy
+validation,narxi arzon,Ijobiy
+validation,Futbolka narxi arzon,Ijobiy
+validation,Shim narxi arzon,Ijobiy
+validation,Sviter narxi arzon,Ijobiy
+validation,Ko‘ylak narxi arzon,Ijobiy
+validation,Palto narxi arzon,Ijobiy
+validation,Sandal narxi arzon,Ijobiy
+validation,Erkaklar ko‘ylagi narxi arzon,Ijobiy
+validation,Krossovka narxi arzon,Ijobiy
+validation,Sumka narxi arzon,Ijobiy
+validation,Etik narxi arzon,Ijobiy
+validation,mahsulot narxi arzon,Ijobiy
+validation,bu narxi arzon,Ijobiy
+validation,kiyim narxi arzon,Ijobiy
+validation,buyum narxi arzon,Ijobiy
+validation,bu model narxi arzon,Ijobiy
+validation,olgan kiyimim narxi arzon,Ijobiy
+validation,ajoyib ekan,Ijobiy
+validation,Futbolka ajoyib ekan,Ijobiy
+validation,Shim ajoyib ekan,Ijobiy
+validation,Sviter ajoyib ekan,Ijobiy
+validation,Ko‘ylak ajoyib ekan,Ijobiy
+validation,Palto ajoyib ekan,Ijobiy
+validation,Sandal ajoyib ekan,Ijobiy
+validation,Erkaklar ko‘ylagi ajoyib ekan,Ijobiy
+validation,Krossovka ajoyib ekan,Ijobiy
+validation,Sumka ajoyib ekan,Ijobiy
+validation,Etik ajoyib ekan,Ijobiy
+validation,mahsulot ajoyib ekan,Ijobiy
+validation,bu ajoyib ekan,Ijobiy
+validation,kiyim ajoyib ekan,Ijobiy
+validation,buyum ajoyib ekan,Ijobiy
+validation,bu model ajoyib ekan,Ijobiy
+validation,olgan kiyimim ajoyib ekan,Ijobiy
+validation,juda yumshoq,Ijobiy
+validation,Futbolka juda yumshoq,Ijobiy
+validation,Shim juda yumshoq,Ijobiy
+validation,Sviter juda yumshoq,Ijobiy
+validation,Ko‘ylak juda yumshoq,Ijobiy
+validation,Palto juda yumshoq,Ijobiy
+validation,Sandal juda yumshoq,Ijobiy
+validation,Erkaklar ko‘ylagi juda yumshoq,Ijobiy
+validation,Krossovka juda yumshoq,Ijobiy
+validation,Sumka juda yumshoq,Ijobiy
+validation,Etik juda yumshoq,Ijobiy
+validation,mahsulot juda yumshoq,Ijobiy
+validation,bu juda yumshoq,Ijobiy
+validation,kiyim juda yumshoq,Ijobiy
+validation,buyum juda yumshoq,Ijobiy
+validation,bu model juda yumshoq,Ijobiy
+validation,olgan kiyimim juda yumshoq,Ijobiy
+test,sifati juda yomon,Salbiy
+test,Futbolka sifati juda yomon,Salbiy
+test,Shim sifati juda yomon,Salbiy
+test,Sviter sifati juda yomon,Salbiy
+test,Ko‘ylak sifati juda yomon,Salbiy
+test,Palto sifati juda yomon,Salbiy
+test,Sandal sifati juda yomon,Salbiy
+test,Erkaklar ko‘ylagi sifati juda yomon,Salbiy
+test,Krossovka sifati juda yomon,Salbiy
+test,Sumka sifati juda yomon,Salbiy
+test,Etik sifati juda yomon,Salbiy
+test,mahsulot sifati juda yomon,Salbiy
+test,bu sifati juda yomon,Salbiy
+test,kiyim sifati juda yomon,Salbiy
+test,buyum sifati juda yomon,Salbiy
+test,bu model sifati juda yomon,Salbiy
+test,olgan kiyimim sifati juda yomon,Salbiy
+test,umuman mos kelmadi,Salbiy
+test,Futbolka umuman mos kelmadi,Salbiy
+test,Shim umuman mos kelmadi,Salbiy
+test,Sviter umuman mos kelmadi,Salbiy
+test,Ko‘ylak umuman mos kelmadi,Salbiy
+test,Palto umuman mos kelmadi,Salbiy
+test,Sandal umuman mos kelmadi,Salbiy
+test,Erkaklar ko‘ylagi umuman mos kelmadi,Salbiy
+test,Krossovka umuman mos kelmadi,Salbiy
+test,Sumka umuman mos kelmadi,Salbiy
+test,Etik umuman mos kelmadi,Salbiy
+test,mahsulot umuman mos kelmadi,Salbiy
+test,bu umuman mos kelmadi,Salbiy
+test,kiyim umuman mos kelmadi,Salbiy
+test,buyum umuman mos kelmadi,Salbiy
+test,bu model umuman mos kelmadi,Salbiy
+test,olgan kiyimim umuman mos kelmadi,Salbiy
+test,menga katta keldi,Salbiy
+test,Futbolka menga katta keldi,Salbiy
+test,Shim menga katta keldi,Salbiy
+test,Sviter menga katta keldi,Salbiy
+test,Ko‘ylak menga katta keldi,Salbiy
+test,Palto menga katta keldi,Salbiy
+test,Sandal menga katta keldi,Salbiy
+test,Erkaklar ko‘ylagi menga katta keldi,Salbiy
+test,Krossovka menga katta keldi,Salbiy
+test,Sumka menga katta keldi,Salbiy
+test,Etik menga katta keldi,Salbiy
+test,mahsulot menga katta keldi,Salbiy
+test,bu menga katta keldi,Salbiy
+test,kiyim menga katta keldi,Salbiy
+test,buyum menga katta keldi,Salbiy
+test,bu model menga katta keldi,Salbiy
+test,olgan kiyimim menga katta keldi,Salbiy
+test,olishga arzimaydi,Salbiy
+test,Futbolka olishga arzimaydi,Salbiy
+test,Shim olishga arzimaydi,Salbiy
+test,Sviter olishga arzimaydi,Salbiy
+test,Ko‘ylak olishga arzimaydi,Salbiy
+test,Palto olishga arzimaydi,Salbiy
+test,Sandal olishga arzimaydi,Salbiy
+test,Erkaklar ko‘ylagi olishga arzimaydi,Salbiy
+test,Krossovka olishga arzimaydi,Salbiy
+test,Sumka olishga arzimaydi,Salbiy
+test,Etik olishga arzimaydi,Salbiy
+test,mahsulot olishga arzimaydi,Salbiy
+test,bu olishga arzimaydi,Salbiy
+test,kiyim olishga arzimaydi,Salbiy
+test,buyum olishga arzimaydi,Salbiy
+test,bu model olishga arzimaydi,Salbiy
+test,olgan kiyimim olishga arzimaydi,Salbiy
+test,juda tor ekan,Salbiy
+test,Futbolka juda tor ekan,Salbiy
+test,Shim juda tor ekan,Salbiy
+test,Sviter juda tor ekan,Salbiy
+test,Ko‘ylak juda tor ekan,Salbiy
+test,Palto juda tor ekan,Salbiy
+test,Sandal juda tor ekan,Salbiy
+test,Erkaklar ko‘ylagi juda tor ekan,Salbiy
+test,Krossovka juda tor ekan,Salbiy
+test,Sumka juda tor ekan,Salbiy
+test,Etik juda tor ekan,Salbiy
+test,mahsulot juda tor ekan,Salbiy
+test,bu juda tor ekan,Salbiy
+test,kiyim juda tor ekan,Salbiy
+test,buyum juda tor ekan,Salbiy
+test,bu model juda tor ekan,Salbiy
+test,olgan kiyimim juda tor ekan,Salbiy
+test,menga qulay emas,Salbiy
+test,Futbolka menga qulay emas,Salbiy
+test,Shim menga qulay emas,Salbiy
+test,Sviter menga qulay emas,Salbiy
+test,Ko‘ylak menga qulay emas,Salbiy
+test,Palto menga qulay emas,Salbiy
+test,Sandal menga qulay emas,Salbiy
+test,Erkaklar ko‘ylagi menga qulay emas,Salbiy
+test,Krossovka menga qulay emas,Salbiy
+test,Sumka menga qulay emas,Salbiy
+test,Etik menga qulay emas,Salbiy
+test,mahsulot menga qulay emas,Salbiy
+test,bu menga qulay emas,Salbiy
+test,kiyim menga qulay emas,Salbiy
+test,buyum menga qulay emas,Salbiy
+test,bu model menga qulay emas,Salbiy
+test,olgan kiyimim menga qulay emas,Salbiy
+test,rangi umuman yoqmadi,Salbiy
+test,Futbolka rangi umuman yoqmadi,Salbiy
+test,Shim rangi umuman yoqmadi,Salbiy
+test,Sviter rangi umuman yoqmadi,Salbiy
+test,Ko‘ylak rangi umuman yoqmadi,Salbiy
+test,Palto rangi umuman yoqmadi,Salbiy
+test,Sandal rangi umuman yoqmadi,Salbiy
+test,Erkaklar ko‘ylagi rangi umuman yoqmadi,Salbiy
+test,Krossovka rangi umuman yoqmadi,Salbiy
+test,Sumka rangi umuman yoqmadi,Salbiy
+test,Etik rangi umuman yoqmadi,Salbiy
+test,mahsulot rangi umuman yoqmadi,Salbiy
+test,bu rangi umuman yoqmadi,Salbiy
+test,kiyim rangi umuman yoqmadi,Salbiy
+test,buyum rangi umuman yoqmadi,Salbiy
+test,bu model rangi umuman yoqmadi,Salbiy
+test,olgan kiyimim rangi umuman yoqmadi,Salbiy
+test,juda kech keldi,Salbiy
+test,Futbolka juda kech keldi,Salbiy
+test,Shim juda kech keldi,Salbiy
+test,Sviter juda kech keldi,Salbiy
+test,Ko‘ylak juda kech keldi,Salbiy
+test,Palto juda kech keldi,Salbiy
+test,Sandal juda kech keldi,Salbiy
+test,Erkaklar ko‘ylagi juda kech keldi,Salbiy
+test,Krossovka juda kech keldi,Salbiy
+test,Sumka juda kech keldi,Salbiy
+test,Etik juda kech keldi,Salbiy
+test,mahsulot juda kech keldi,Salbiy
+test,bu juda kech keldi,Salbiy
+test,kiyim juda kech keldi,Salbiy
+test,buyum juda kech keldi,Salbiy
+test,bu model juda kech keldi,Salbiy
+test,olgan kiyimim juda kech keldi,Salbiy
+test,umuman yaxshi emas,Salbiy
+test,Futbolka umuman yaxshi emas,Salbiy
+test,Shim umuman yaxshi emas,Salbiy
+test,Sviter umuman yaxshi emas,Salbiy
+test,Ko‘ylak umuman yaxshi emas,Salbiy
+test,Palto umuman yaxshi emas,Salbiy
+test,Sandal umuman yaxshi emas,Salbiy
+test,Erkaklar ko‘ylagi umuman yaxshi emas,Salbiy
+test,Krossovka umuman yaxshi emas,Salbiy
+test,Sumka umuman yaxshi emas,Salbiy
+test,Etik umuman yaxshi emas,Salbiy
+test,mahsulot umuman yaxshi emas,Salbiy
+test,bu umuman yaxshi emas,Salbiy
+test,kiyim umuman yaxshi emas,Salbiy
+test,buyum umuman yaxshi emas,Salbiy
+test,bu model umuman yaxshi emas,Salbiy
+test,olgan kiyimim umuman yaxshi emas,Salbiy
+test,oq rangda bormi,Betaraf
+test,Futbolka oq rangda bormi,Betaraf
+test,Shim oq rangda bormi,Betaraf
+test,Sviter oq rangda bormi,Betaraf
+test,Ko‘ylak oq rangda bormi,Betaraf
+test,Palto oq rangda bormi,Betaraf
+test,Sandal oq rangda bormi,Betaraf
+test,Erkaklar ko‘ylagi oq rangda bormi,Betaraf
+test,Krossovka oq rangda bormi,Betaraf
+test,Sumka oq rangda bormi,Betaraf
+test,Etik oq rangda bormi,Betaraf
+test,mahsulot oq rangda bormi,Betaraf
+test,bu oq rangda bormi,Betaraf
+test,kiyim oq rangda bormi,Betaraf
+test,buyum oq rangda bormi,Betaraf
+test,bu model oq rangda bormi,Betaraf
+test,olgan kiyimim oq rangda bormi,Betaraf
+test,necha pul turadi,Betaraf
+test,Futbolka necha pul turadi,Betaraf
+test,Shim necha pul turadi,Betaraf
+test,Sviter necha pul turadi,Betaraf
+test,Ko‘ylak necha pul turadi,Betaraf
+test,Palto necha pul turadi,Betaraf
+test,Sandal necha pul turadi,Betaraf
+test,Erkaklar ko‘ylagi necha pul turadi,Betaraf
+test,Krossovka necha pul turadi,Betaraf
+test,Sumka necha pul turadi,Betaraf
+test,Etik necha pul turadi,Betaraf
+test,mahsulot necha pul turadi,Betaraf
+test,bu necha pul turadi,Betaraf
+test,kiyim necha pul turadi,Betaraf
+test,buyum necha pul turadi,Betaraf
+test,bu model necha pul turadi,Betaraf
+test,olgan kiyimim necha pul turadi,Betaraf
+test,qachon yetib keladi,Betaraf
+test,Futbolka qachon yetib keladi,Betaraf
+test,Shim qachon yetib keladi,Betaraf
+test,Sviter qachon yetib keladi,Betaraf
+test,Ko‘ylak qachon yetib keladi,Betaraf
+test,Palto qachon yetib keladi,Betaraf
+test,Sandal qachon yetib keladi,Betaraf
+test,Erkaklar ko‘ylagi qachon yetib keladi,Betaraf
+test,Krossovka qachon yetib keladi,Betaraf
+test,Sumka qachon yetib keladi,Betaraf
+test,Etik qachon yetib keladi,Betaraf
+test,mahsulot qachon yetib keladi,Betaraf
+test,bu qachon yetib keladi,Betaraf
+test,kiyim qachon yetib keladi,Betaraf
+test,buyum qachon yetib keladi,Betaraf
+test,bu model qachon yetib keladi,Betaraf
+test,olgan kiyimim qachon yetib keladi,Betaraf
+test,qora rangda mavjudmi,Betaraf
+test,Futbolka qora rangda mavjudmi,Betaraf
+test,Shim qora rangda mavjudmi,Betaraf
+test,Sviter qora rangda mavjudmi,Betaraf
+test,Ko‘ylak qora rangda mavjudmi,Betaraf
+test,Palto qora rangda mavjudmi,Betaraf
+test,Sandal qora rangda mavjudmi,Betaraf
+test,Erkaklar ko‘ylagi qora rangda mavjudmi,Betaraf
+test,Krossovka qora rangda mavjudmi,Betaraf
+test,Sumka qora rangda mavjudmi,Betaraf
+test,Etik qora rangda mavjudmi,Betaraf
+test,mahsulot qora rangda mavjudmi,Betaraf
+test,bu qora rangda mavjudmi,Betaraf
+test,kiyim qora rangda mavjudmi,Betaraf
+test,buyum qora rangda mavjudmi,Betaraf
+test,bu model qora rangda mavjudmi,Betaraf
+test,olgan kiyimim qora rangda mavjudmi,Betaraf
+test,qanday o'lchami bor,Betaraf
+test,Futbolka qanday o'lchami bor,Betaraf
+test,Shim qanday o'lchami bor,Betaraf
+test,Sviter qanday o'lchami bor,Betaraf
+test,Ko‘ylak qanday o'lchami bor,Betaraf
+test,Palto qanday o'lchami bor,Betaraf
+test,Sandal qanday o'lchami bor,Betaraf
+test,Erkaklar ko‘ylagi qanday o'lchami bor,Betaraf
+test,Krossovka qanday o'lchami bor,Betaraf
+test,Sumka qanday o'lchami bor,Betaraf
+test,Etik qanday o'lchami bor,Betaraf
+test,mahsulot qanday o'lchami bor,Betaraf
+test,bu qanday o'lchami bor,Betaraf
+test,kiyim qanday o'lchami bor,Betaraf
+test,buyum qanday o'lchami bor,Betaraf
+test,bu model qanday o'lchami bor,Betaraf
+test,olgan kiyimim qanday o'lchami bor,Betaraf
+test,kecha buyurtma berdim,Betaraf
+test,Futbolka kecha buyurtma berdim,Betaraf
+test,Shim kecha buyurtma berdim,Betaraf
+test,Sviter kecha buyurtma berdim,Betaraf
+test,Ko‘ylak kecha buyurtma berdim,Betaraf
+test,Palto kecha buyurtma berdim,Betaraf
+test,Sandal kecha buyurtma berdim,Betaraf
+test,Erkaklar ko‘ylagi kecha buyurtma berdim,Betaraf
+test,Krossovka kecha buyurtma berdim,Betaraf
+test,Sumka kecha buyurtma berdim,Betaraf
+test,Etik kecha buyurtma berdim,Betaraf
+test,mahsulot kecha buyurtma berdim,Betaraf
+test,bu kecha buyurtma berdim,Betaraf
+test,kiyim kecha buyurtma berdim,Betaraf
+test,buyum kecha buyurtma berdim,Betaraf
+test,bu model kecha buyurtma berdim,Betaraf
+test,olgan kiyimim kecha buyurtma berdim,Betaraf
+test,rangi qanday,Betaraf
+test,Futbolka rangi qanday,Betaraf
+test,Shim rangi qanday,Betaraf
+test,Sviter rangi qanday,Betaraf
+test,Ko‘ylak rangi qanday,Betaraf
+test,Palto rangi qanday,Betaraf
+test,Sandal rangi qanday,Betaraf
+test,Erkaklar ko‘ylagi rangi qanday,Betaraf
+test,Krossovka rangi qanday,Betaraf
+test,Sumka rangi qanday,Betaraf
+test,Etik rangi qanday,Betaraf
+test,mahsulot rangi qanday,Betaraf
+test,bu rangi qanday,Betaraf
+test,kiyim rangi qanday,Betaraf
+test,buyum rangi qanday,Betaraf
+test,bu model rangi qanday,Betaraf
+test,olgan kiyimim rangi qanday,Betaraf
+test,yetkazib berish qancha,Betaraf
+test,Futbolka yetkazib berish qancha,Betaraf
+test,Shim yetkazib berish qancha,Betaraf
+test,Sviter yetkazib berish qancha,Betaraf
+test,Ko‘ylak yetkazib berish qancha,Betaraf
+test,Palto yetkazib berish qancha,Betaraf
+test,Sandal yetkazib berish qancha,Betaraf
+test,Erkaklar ko‘ylagi yetkazib berish qancha,Betaraf
+test,Krossovka yetkazib berish qancha,Betaraf
+test,Sumka yetkazib berish qancha,Betaraf
+test,Etik yetkazib berish qancha,Betaraf
+test,mahsulot yetkazib berish qancha,Betaraf
+test,bu yetkazib berish qancha,Betaraf
+test,kiyim yetkazib berish qancha,Betaraf
+test,buyum yetkazib berish qancha,Betaraf
+test,bu model yetkazib berish qancha,Betaraf
+test,olgan kiyimim yetkazib berish qancha,Betaraf
+test,bugun oldim,Betaraf
+test,Futbolka bugun oldim,Betaraf
+test,Shim bugun oldim,Betaraf
+test,Sviter bugun oldim,Betaraf
+test,Ko‘ylak bugun oldim,Betaraf
+test,Palto bugun oldim,Betaraf
+test,Sandal bugun oldim,Betaraf
+test,Erkaklar ko‘ylagi bugun oldim,Betaraf
+test,Krossovka bugun oldim,Betaraf
+test,Sumka bugun oldim,Betaraf
+test,Etik bugun oldim,Betaraf
+test,mahsulot bugun oldim,Betaraf
+test,bu bugun oldim,Betaraf
+test,kiyim bugun oldim,Betaraf
+test,buyum bugun oldim,Betaraf
+test,bu model bugun oldim,Betaraf
+test,olgan kiyimim bugun oldim,Betaraf
+test,sifati juda yaxshi,Ijobiy
+test,Futbolka sifati juda yaxshi,Ijobiy
+test,Shim sifati juda yaxshi,Ijobiy
+test,Sviter sifati juda yaxshi,Ijobiy
+test,Ko‘ylak sifati juda yaxshi,Ijobiy
+test,Palto sifati juda yaxshi,Ijobiy
+test,Sandal sifati juda yaxshi,Ijobiy
+test,Erkaklar ko‘ylagi sifati juda yaxshi,Ijobiy
+test,Krossovka sifati juda yaxshi,Ijobiy
+test,Sumka sifati juda yaxshi,Ijobiy
+test,Etik sifati juda yaxshi,Ijobiy
+test,mahsulot sifati juda yaxshi,Ijobiy
+test,bu sifati juda yaxshi,Ijobiy
+test,kiyim sifati juda yaxshi,Ijobiy
+test,buyum sifati juda yaxshi,Ijobiy
+test,bu model sifati juda yaxshi,Ijobiy
+test,olgan kiyimim sifati juda yaxshi,Ijobiy
+test,chiroyli va qulay,Ijobiy
+test,Futbolka chiroyli va qulay,Ijobiy
+test,Shim chiroyli va qulay,Ijobiy
+test,Sviter chiroyli va qulay,Ijobiy
+test,Ko‘ylak chiroyli va qulay,Ijobiy
+test,Palto chiroyli va qulay,Ijobiy
+test,Sandal chiroyli va qulay,Ijobiy
+test,Erkaklar ko‘ylagi chiroyli va qulay,Ijobiy
+test,Krossovka chiroyli va qulay,Ijobiy
+test,Sumka chiroyli va qulay,Ijobiy
+test,Etik chiroyli va qulay,Ijobiy
+test,mahsulot chiroyli va qulay,Ijobiy
+test,bu chiroyli va qulay,Ijobiy
+test,kiyim chiroyli va qulay,Ijobiy
+test,buyum chiroyli va qulay,Ijobiy
+test,bu model chiroyli va qulay,Ijobiy
+test,olgan kiyimim chiroyli va qulay,Ijobiy
+test,menga mos keldi,Ijobiy
+test,Futbolka menga mos keldi,Ijobiy
+test,Shim menga mos keldi,Ijobiy
+test,Sviter menga mos keldi,Ijobiy
+test,Ko‘ylak menga mos keldi,Ijobiy
+test,Palto menga mos keldi,Ijobiy
+test,Sandal menga mos keldi,Ijobiy
+test,Erkaklar ko‘ylagi menga mos keldi,Ijobiy
+test,Krossovka menga mos keldi,Ijobiy
+test,Sumka menga mos keldi,Ijobiy
+test,Etik menga mos keldi,Ijobiy
+test,mahsulot menga mos keldi,Ijobiy
+test,bu menga mos keldi,Ijobiy
+test,kiyim menga mos keldi,Ijobiy
+test,buyum menga mos keldi,Ijobiy
+test,bu model menga mos keldi,Ijobiy
+test,olgan kiyimim menga mos keldi,Ijobiy
+test,sifatli ekan,Ijobiy
+test,Futbolka sifatli ekan,Ijobiy
+test,Shim sifatli ekan,Ijobiy
+test,Sviter sifatli ekan,Ijobiy
+test,Ko‘ylak sifatli ekan,Ijobiy
+test,Palto sifatli ekan,Ijobiy
+test,Sandal sifatli ekan,Ijobiy
+test,Erkaklar ko‘ylagi sifatli ekan,Ijobiy
+test,Krossovka sifatli ekan,Ijobiy
+test,Sumka sifatli ekan,Ijobiy
+test,Etik sifatli ekan,Ijobiy
+test,mahsulot sifatli ekan,Ijobiy
+test,bu sifatli ekan,Ijobiy
+test,kiyim sifatli ekan,Ijobiy
+test,buyum sifatli ekan,Ijobiy
+test,bu model sifatli ekan,Ijobiy
+test,olgan kiyimim sifatli ekan,Ijobiy
+test,juda tez keldi,Ijobiy
+test,Futbolka juda tez keldi,Ijobiy
+test,Shim juda tez keldi,Ijobiy
+test,Sviter juda tez keldi,Ijobiy
+test,Ko‘ylak juda tez keldi,Ijobiy
+test,Palto juda tez keldi,Ijobiy
+test,Sandal juda tez keldi,Ijobiy
+test,Erkaklar ko‘ylagi juda tez keldi,Ijobiy
+test,Krossovka juda tez keldi,Ijobiy
+test,Sumka juda tez keldi,Ijobiy
+test,Etik juda tez keldi,Ijobiy
+test,mahsulot juda tez keldi,Ijobiy
+test,bu juda tez keldi,Ijobiy
+test,kiyim juda tez keldi,Ijobiy
+test,buyum juda tez keldi,Ijobiy
+test,bu model juda tez keldi,Ijobiy
+test,olgan kiyimim juda tez keldi,Ijobiy
+test,zo'r tavsiya qilaman,Ijobiy
+test,Futbolka zo'r tavsiya qilaman,Ijobiy
+test,Shim zo'r tavsiya qilaman,Ijobiy
+test,Sviter zo'r tavsiya qilaman,Ijobiy
+test,Ko‘ylak zo'r tavsiya qilaman,Ijobiy
+test,Palto zo'r tavsiya qilaman,Ijobiy
+test,Sandal zo'r tavsiya qilaman,Ijobiy
+test,Erkaklar ko‘ylagi zo'r tavsiya qilaman,Ijobiy
+test,Krossovka zo'r tavsiya qilaman,Ijobiy
+test,Sumka zo'r tavsiya qilaman,Ijobiy
+test,Etik zo'r tavsiya qilaman,Ijobiy
+test,mahsulot zo'r tavsiya qilaman,Ijobiy
+test,bu zo'r tavsiya qilaman,Ijobiy
+test,kiyim zo'r tavsiya qilaman,Ijobiy
+test,buyum zo'r tavsiya qilaman,Ijobiy
+test,bu model zo'r tavsiya qilaman,Ijobiy
+test,olgan kiyimim zo'r tavsiya qilaman,Ijobiy
+test,juda chiroyli ekan,Ijobiy
+test,Futbolka juda chiroyli ekan,Ijobiy
+test,Shim juda chiroyli ekan,Ijobiy
+test,Sviter juda chiroyli ekan,Ijobiy
+test,Ko‘ylak juda chiroyli ekan,Ijobiy
+test,Palto juda chiroyli ekan,Ijobiy
+test,Sandal juda chiroyli ekan,Ijobiy
+test,Erkaklar ko‘ylagi juda chiroyli ekan,Ijobiy
+test,Krossovka juda chiroyli ekan,Ijobiy
+test,Sumka juda chiroyli ekan,Ijobiy
+test,Etik juda chiroyli ekan,Ijobiy
+test,mahsulot juda chiroyli ekan,Ijobiy
+test,bu juda chiroyli ekan,Ijobiy
+test,kiyim juda chiroyli ekan,Ijobiy
+test,buyum juda chiroyli ekan,Ijobiy
+test,bu model juda chiroyli ekan,Ijobiy
+test,olgan kiyimim juda chiroyli ekan,Ijobiy
+test,sifati yomon emas,Ijobiy
+test,Futbolka sifati yomon emas,Ijobiy
+test,Shim sifati yomon emas,Ijobiy
+test,Sviter sifati yomon emas,Ijobiy
+test,Ko‘ylak sifati yomon emas,Ijobiy
+test,Palto sifati yomon emas,Ijobiy
+test,Sandal sifati yomon emas,Ijobiy
+test,Erkaklar ko‘ylagi sifati yomon emas,Ijobiy
+test,Krossovka sifati yomon emas,Ijobiy
+test,Sumka sifati yomon emas,Ijobiy
+test,Etik sifati yomon emas,Ijobiy
+test,mahsulot sifati yomon emas,Ijobiy
+test,bu sifati yomon emas,Ijobiy
+test,kiyim sifati yomon emas,Ijobiy
+test,buyum sifati yomon emas,Ijobiy
+test,bu model sifati yomon emas,Ijobiy
+test,olgan kiyimim sifati yomon emas,Ijobiy
+test,yoqdi rahmat,Ijobiy
+test,Futbolka yoqdi rahmat,Ijobiy
+test,Shim yoqdi rahmat,Ijobiy
+test,Sviter yoqdi rahmat,Ijobiy
+test,Ko‘ylak yoqdi rahmat,Ijobiy
+test,Palto yoqdi rahmat,Ijobiy
+test,Sandal yoqdi rahmat,Ijobiy
+test,Erkaklar ko‘ylagi yoqdi rahmat,Ijobiy
+test,Krossovka yoqdi rahmat,Ijobiy
+test,Sumka yoqdi rahmat,Ijobiy
+test,Etik yoqdi rahmat,Ijobiy
+test,mahsulot yoqdi rahmat,Ijobiy
+test,bu yoqdi rahmat,Ijobiy
+test,kiyim yoqdi rahmat,Ijobiy
+test,buyum yoqdi rahmat,Ijobiy
+test,bu model yoqdi rahmat,Ijobiy
+test,olgan kiyimim yoqdi rahmat,Ijobiy

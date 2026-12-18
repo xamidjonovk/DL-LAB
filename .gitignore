@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.log
+*.err
+*.zip
+.ruff_cache/
+
+motion/node_modules/
+
+.gapiring/
+.render/
+sites/
+*.mp4
+**/.hyperframes/
+.env*
+

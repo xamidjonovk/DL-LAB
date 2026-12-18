@@ -1,0 +1,170 @@
+# 1
+@ Tarmoq | Kompyuter etikni qanday taniydi?
+Siz bu rasmga qarab, darrov etikni tanidingiz.
+Kompyuter esa avval faqat yorug‘ va qorong‘i nuqtalarni ko‘radi.
+Ularning yorqinligini sonlarga aylantirib, bir-biriga ulangan kichik hisoblagichlarga uzatamiz.
+Har bir hisoblagichni sun’iy neyron, ularning birgalikda ishlashini esa neyron tarmog‘i deb tasavvur qiling.
+@ Kirishlar | Nechta son kerak?
+Keling, bitta neyronni yaqindan ko‘ramiz.
+Agar faqat bo‘y va enni o‘lchasak, ikkita son yetadi.
+Lekin bu rasmda yigirma sakkiz qator va shuncha ustun bor.
+Har bir nuqtani ulasak, bitta neyronning o‘ziga yetti yuz sakson to‘rtta son kiradi.
+@ Vaznlar | Qaysi signal kuchliroq?
+Hisobni ko‘rish oson bo‘lsin deb, endi uchta signal bilan ishlaymiz.
+Birinchi signal birga teng, uni o‘z vazniga ko‘paytirsak, nol butun o‘ndan sakkiz chiqadi.
+Ikkinchi vazn manfiy, shu sabab yig‘indidan nol butun o‘ndan ikki ayriladi.
+Uchinchi hissani ham qo‘shsak, yig‘indi bir butun yuzdan sakkiz bo‘ladi.
+@ Natija | Bitta sondan qarorgacha
+Siljish deb ataladigan doimiy sonni qo‘shamiz, natijada nol butun yuzdan yetmish sakkiz qoladi.
+Sigmoid degan egri chiziq shu sonni nol bilan bir orasiga o‘tkazadi.
+Chiqqan qiymat taxminan nol butun yuzdan oltmish to‘qqiz, uni keyingi neyronlar oladi.
+Ko‘p rasmda mashq qilgan tarmoq shunday signallarni birlashtirib, oxirida etikni tanlaydi.
+# 2
+@ Piksellar | Rasm ichida nima bor?
+Telefoningizda suratni juda kattalashtirsangiz, mayda kataklarni ko‘rasiz.
+Bu kataklarning har biri bitta piksel deb ataladi.
+Mana shu etikning o‘rtasidan to‘rtga to‘rt katakli joyni ajratib olaylik.
+Qora katakda nol, eng yorug‘ katakda esa ikki yuz ellik besh yoziladi.
+@ Tekshiruv | Xatoni modeldan oldin topamiz
+Rasmlarni tarmoqqa uzatishdan oldin uch narsani tekshiramiz.
+Avval har bir rasmning eni va bo‘yi yigirma sakkiz piksel ekaniga qarang.
+Keyin yorliqni tekshiring, bu to‘plamda to‘qqiz raqami etikni bildiradi.
+Bir rasm ikki marta uchrasa, nusxalari ham mashqqa, ham imtihonga tushmasin.
+@ Masshtab | Yorqinlikni qanday saqlaymiz?
+Endi ko‘k katakdagi bir yuz o‘n beshga qarang.
+Uni eng katta qiymatga, ya’ni ikki yuz ellik beshga bo‘lamiz.
+Natija taxminan nol butun mingdan to‘rt yuz ellik birga teng.
+Qolgan kataklarni ham shunday o‘zgartirsak, rasm saqlanadi, sonlar esa nol bilan bir orasiga tushadi.
+@ Bo‘lish | Mashq, tanlov va imtihon
+Tasavvur qiling, oldimizda yetmish mingta rasm bor.
+Ellik to‘rt mingta rasm orqali tarmoq vaznlarini o‘rganadi.
+Yana olti mingta rasmda qaysi sozlama yaxshiroq ishlashini tanlaymiz.
+Oxirgi o‘n mingta rasmni esa yakuniy imtihongacha ko‘rsatmaymiz.
+# 3
+@ Qatlamlar | Ko‘ylakdan o‘nta ballgacha
+Bu safar oldimizda ko‘ylak rasmi turibdi.
+Rasmdagi yetti yuz sakson to‘rtta sonni bitta qatorga yoyamiz.
+Yashirin qatlamdagi har bir neyron shu sonlarning hammasini o‘z vaznlari bilan hisoblaydi.
+Manfiy javoblarni nolga aylantiramiz, qolgan signallar esa o‘nta toifa uchun ball hosil qiladi.
+@ Taxmin | Ball nimani anglatadi?
+Tarmoqning dastlabki ballari hatto manfiy bo‘lishi mumkin.
+Softmaks ularni yig‘indisi birga teng bo‘lgan ulushlarga aylantiradi.
+Mana, ko‘ylakka to‘qson to‘qqiz foizdan ham ko‘proq ulush ajratildi.
+Endi yashirib turgan yorlig‘imizni ochamiz, chindan ham ko‘ylak ekan.
+@ Xato | To‘g‘ri topganda ham xato bormi?
+To‘g‘ri topgan bo‘lsa, nega hali ham xato bor?
+Tasavvur qiling, javobga bor-yo‘g‘i yarim ulush berilgan.
+To‘g‘ri javob ulushi birga yaqinlashgan sari, egri chiziqda xato pasayadi.
+Bizning ko‘ylagimizda xato juda kichik, lekin hali nolga teng emas.
+@ O‘rganish | Xato ortga qaytadi
+Endi signalning yo‘nalishiga e’tibor bering, xato haqidagi ma’lumot orqaga qaytmoqda.
+Gradient har bir vaznni qaysi tomonga o‘zgartirsak xato ortishini bildiradi.
+Shuning uchun oxirgi qatlam nusxasida teskari tomonga kichik qadam tashlaymiz.
+Ayni rasmda xato kamaydi, boshqa rasmlarda ham yaxshilandimi, alohida tekshiramiz.
+# 4
+@ Oyna | Etikning chetini qanday topamiz?
+Etikning yuqori chetini barmog‘ingiz bilan kuzatib ko‘ring.
+Chegarada qorong‘i va yorug‘ piksellar yonma-yon turadi.
+Tarmoq shunday kichik belgilarni izlab, uchga uch katakli oynani siljitadi.
+Mana, oynani to‘xtatdik, uning ichidagi to‘qqizta sonni kattalashtiramiz.
+@ Filtr | To‘qqizta sondan bitta javob
+Ikkinchi to‘rda filtrning o‘rganilgan to‘qqizta vazni bor.
+Har pikselni ro‘parasidagi vaznga ko‘paytiramiz, o‘rtadagi manfiy vaznga qarang.
+To‘qqizta ko‘paytmani yig‘ib, filtrning siljishini qo‘shamiz.
+Hosil bo‘lgan bitta son yangi xaritadagi bitta katakka tushadi.
+@ Kichraytirish | Muhim belgi yo‘qolmasin
+Xuddi shu filtrni boshqa joylarga ham surib, javoblar xaritasini to‘ldiramiz.
+Manfiy javoblarni nolga aylantiramiz.
+Endi ajratilgan to‘rtta katakdan faqat eng katta qiymatni olamiz.
+Ikki katakdan siljib borsak, xaritaning bo‘yi ham, eni ham yarmiga qisqaradi.
+@ Toifa | Belgilar qanday birlashadi?
+Turli filtrlar bir rasmning turli joylariga kuchli javob beradi.
+Keyingi qatlamlar bu mahalliy belgilarni birlashtiradi.
+Oxiridagi oltmish to‘rtta kichik xaritani yoyib, o‘nta toifani baholaymiz.
+Eng uzun ustun etikka tegishli, amaliy qismda boshqa rasmni ham sinab ko‘ring.
+# 5
+@ Tarix | Ertaga nechta krossovka sotiladi?
+Do‘konimizga kelasi hafta qancha krossovka kerak bo‘ladi?
+Mana, har bir ustun bir kunlik sotuvni ko‘rsatadi.
+Oldingi yigirma sakkiz kunni ko‘ramiz, keyingi yetti kunni esa yopib qo‘yamiz.
+Faqat o‘tgan kunlar o‘rtachasini topib, har kungi sotuvni shu songa bo‘lamiz.
+@ Xotira | Kechagi ma’lumot qayerga boradi?
+Oddiy qaytuvchi tarmoq kunlarni birma-bir o‘qiydi.
+Yangi sotuv kechadan qolgan xotira bilan birlashadi.
+Pastdagi rangli chiziqlar xotiradagi o‘ttiz ikkita sonning o‘zgarishini ko‘rsatadi.
+So‘nggi kunni o‘qigach, shu holat keyingi hafta taxminiga yordam beradi.
+@ Bashorat | Yashirin haftani ochamiz
+Avval modelning yetti kunlik taxminini ko‘k ustunlarda ko‘ramiz.
+Birinchi kun uchun deyarli o‘n yetti dona kutilmoqda.
+Endi yashirilgan sotuvni ochamiz, birinchi kuni o‘n ikki dona sotilgan ekan.
+Demak, birinchi kundagi farq taxminan besh dona, qolganlarini ham shunday tekshiramiz.
+@ Taqqoslash | Qaysi xotira foydaliroq?
+Oddiy tarmoq har kuni xotirasini yangilaydi, eski ma’lumot asta-sekin yo‘qolishi mumkin.
+El es ti em alohida xotirada nimani saqlash va nimani unutishni o‘rganadi.
+Ji ar yu esa yangilash va tiklash darvozalari yordamida ishlaydi.
+Yetti kunlik mutlaq farqlarni o‘rtachalasak, shu haftada ikkinchi model eng kam adashdi.
+
+# 6
+@ Tokenlar | Mijozning kayfiyati qanday?
+Mijoz yozgan izohni o‘qib ko‘ring, sifati juda yomon.
+Siz darrov tushundingiz, lekin tarmoq sonlar bilan ishlaydi.
+Shuning uchun jumlani so‘zlarga ajratamiz, bu misolda har bir so‘z bitta token.
+Har biriga lug‘atdan raqam olamiz, katta raqam kuchli hissiyot degani emas.
+@ Vektorlar | So‘z qanday qilib sonlarga aylanadi?
+Raqamni kutubxonadagi kitob manziliga o‘xshatish mumkin.
+Shu manzilda so‘zga tegishli o‘ttiz ikkita son saqlanadi.
+Bu sonlar ro‘yxati vektor deyiladi, model ularni izohlar bilan mashq qilib o‘rgangan.
+Uchta so‘zni yonma-yon ko‘raylik, ularning rangli naqshlari turlicha.
+@ O‘rtacha | Uch so‘zdan bitta ifoda
+Endi birinchi ustundagi uchta sonni kuzating.
+Ularni qo‘shib, uchga bo‘lsak, birinchi o‘rtacha qiymatni olamiz.
+Shu ishni barcha ustunlarda takrorlasak, jumla uchun bitta vektor qoladi.
+So‘zlarning joyini almashtirib ko‘ring, oddiy o‘rtacha o‘zgarmaydi.
+@ Kayfiyat | Salbiymi yoki ijobiymi?
+Jumla vektoridan uchta ball hisoblaymiz.
+Biri salbiy, biri betaraf, yana biri ijobiy fikrga tegishli.
+Ballarni ulushlarga aylantirsak, salbiy fikrga taxminan yetmish foiz to‘g‘ri keladi.
+So‘z tartibi muhim bo‘lganda esa, keyingi darsdagi usul yordam beradi.
+# 7
+@ Jumboq | Qaysi so‘z tushib qoldi?
+Tasavvur qiling, xaridorning xabaridan bitta so‘z o‘chib ketdi.
+Mahsulot narxi, bo‘sh joy, turadi.
+Siz bo‘sh joyning ikki tomoniga qarab taxmin qildingiz, to‘g‘rimi?
+Bizning transformerimiz ham shu joyga maxsus belgi qo‘yib, ikkala tomonni ko‘radi.
+@ O‘rin | Bir xil so‘z, boshqa joy
+Avval so‘zlar lug‘atdagi sonlar ro‘yxatiga aylanadi.
+Har biriga gapdagi o‘rnini bildiradigan yana bir vektorni qo‘shamiz.
+Endi bir so‘z boshqa joyga ko‘chsa, uning kirish qiymatlari ham o‘zgaradi.
+To‘rtta diqqat boshi bir xil jumlada turli bog‘lanishlarni izlaydi.
+@ Diqqat | Qaysi so‘zga ko‘proq qaraymiz?
+Bo‘sh joydan chiqqan so‘rovni har bir so‘zning kaliti bilan solishtiramiz.
+Moslik ballarini ulushlarga aylantiramiz, qalinroq yo‘l kattaroq ulushni bildiradi.
+Bu boshda eng katta vazn turadi so‘ziga tushdi.
+Shu vaznlar bilan so‘zlardan ma’lumot yig‘amiz, hali javob tanlamadik.
+@ Javob | Diqqatdan so‘z tanlashgacha
+Diqqat boshlaridan kelgan ma’lumotlar birlashtiriladi.
+Ikki qatlamdan so‘ng model lug‘atdagi mumkin bo‘lgan javoblarni baholaydi.
+Eng katta ulush qancha so‘ziga tegishli.
+Jumlani yana o‘qiymiz, mahsulot narxi qancha turadi?
+# 8
+@ Shovqin | Yangi etikni qanday chizamiz?
+Avvalgi darslarda tarmoq tayyor rasmni tanigan edi.
+Endi esa undan yangi etik rasmini yaratishni so‘raymiz.
+Buning uchun qirq sakkizta tasodifiy son olamiz.
+Ularga etikni bildiradigan o‘nta sonli kodni ulaymiz, asl rasmni generatorga bermaymiz.
+@ Generator | Sonlar rasmga aylanadi
+Tasvir yaratuvchi tarmoq generator deb ataladi.
+Ellik sakkizta son ikki yashirin qatlamdan o‘tadi.
+Chiqishda yetti yuz sakson to‘rtta yorqinlik qiymati hosil bo‘ladi.
+Ularni yigirma sakkiz qatorga joylasak, yangi etikning tasviri ko‘rinadi.
+@ Hakam | Ikki tarmoq qanday o‘rganadi?
+Hakam vazifasidagi ikkinchi tarmoqni diskriminator deymiz.
+U haqiqiy va sun’iy rasmlarni alohida baholab, ularni ajratishni o‘rganadi.
+Keyin hakam vaznlarini vaqtincha o‘zgartirmay, xato signalini generatorga qaytaramiz.
+Generator ishonarliroq rasm chizishga o‘rganadi, shu ikki mashq navbat bilan takrorlanadi.
+@ Sinov | Rasmni yana kim tekshiradi?
+Yaratilgan rasmni endi alohida tasniflovchi tarmoqqa beramiz.
+Bu tarmoq rasmda qanday kiyim borligini taxmin qiladi.
+U etikni tanidi, ammo bundan rasm mukammal degan xulosa chiqmaydi.
+Tasodifiy sonlarni almashtirsak, eskizlar qanchalik xilma-xil bo‘lishini amaliy qismda tekshiring.
+

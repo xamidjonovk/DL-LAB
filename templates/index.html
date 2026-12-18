@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DL-LAB • Savdo tahlili</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="/static/logo.svg">
+<script defer src="/static/art.js"></script>
+<script defer src="/static/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#savdo"><img src="/static/logo.svg" width="37" alt="">DL-LAB</a>
+<nav>
+<a href="#savdo"><i data-i="chart"></i>Savdo tahlili</a>
+<a href="#fikr"><i data-i="chat"></i>Fikrlar</a>
+<a href="#studio"><i data-i="design"></i>Dizayn studiyasi</a>
+<a href="#lab"><i data-i="lab"></i>Laboratoriya</a>
+</nav>
+<div class="local"><b></b> Lokal rejim</div>
+</div></header>
+<main class="wrap">
+<section id="savdo">
+<div class="heading"><div><h1>Zaxira rejasi</h1><p id="source">Namuna savdo ma’lumotlari</p></div>
+<div class="row"><button id="import"><i data-i="upload"></i>CSV yuklash</button><button class="primary" id="export" disabled><i data-i="download"></i>Hisobot olish</button></div></div>
+<div class="dashboard">
+<div class="panel product">
+<div class="between"><h2>Mahsulot</h2><button class="text" id="recognize"><i data-i="scan"></i>Rasmdan topish</button></div>
+<div class="art" id="art"></div>
+<label for="item">Mahsulot toifasi</label>
+<select id="item">{% for n in names %}<option value="{{loop.index0}}" {% if loop.index0==7 %}selected{% endif %}>{{n}}</option>{% endfor %}</select>
+<label for="stock">Ombordagi qoldiq</label>
+<div class="stepper"><button id="minus" aria-label="Kamaytirish">−</button><input id="stock" type="number" min="0" max="10000000" value="124" required><button id="plus" aria-label="Ko‘paytirish">+</button></div>
+<div class="between model"><label for="model">Prognoz modeli</label><select id="model">{% for m in ['RNN','LSTM','GRU'] %}<option {% if default==m %}selected{% endif %}>{{m}}</option>{% endfor %}</select></div>
+</div>
+<div class="panel results">
+<div class="stats" aria-live="polite">
+<div><span><i data-i="bars"></i>Oxirgi 7 kun</span><strong id="last">…</strong> dona</div>
+<div><span><i data-i="trend"></i>Keyingi 7 kun</span><strong id="next">…</strong> dona</div>
+<div><span><i data-i="box"></i>Kerakli buyurtma</span><strong id="order">…</strong> dona</div>
+</div>
+<div class="chart">
+<div class="between"><h2>Kunlik sotuv</h2><select id="period" aria-label="Tarix davri"><option value="14">Oxirgi 14 kun</option><option value="28">Oxirgi 28 kun</option><option value="7">Oxirgi 7 kun</option></select></div>
+<div class="legend"><span>Sotilgan</span><span>Prognoz</span></div>
+<div class="plot" id="plot"><canvas id="salesChart"></canvas><output id="point" hidden></output></div>
+<div id="decision"></div>
+</div>
+</div></div>
+<div class="panel details">
+<div class="between"><h2>Haftalik prognoz</h2><span id="range"></span></div>
+<div id="week"></div><a hidden id="summary" href="#fikr"></a>
+<details><summary>Model qancha adashdi?</summary><p id="check"></p></details>
+</div>
+</section>
+<section id="fikr" hidden>
+<div class="heading"><div><h1>Mijozlar fikri</h1><p>O‘zbekcha izohlarni ikki model yordamida solishtiring.</p></div><button class="category"></button></div>
+<div class="split">
+<div class="panel"><h2>Izohlar</h2><label for="reviews">Har bir fikrni yangi qatordan yozing.</label>
+<textarea id="reviews" rows="9" maxlength="50100"></textarea>
+<div class="between"><button class="text" id="examples">Namuna qo‘yish</button><button id="analyze" class="primary"><i data-i="chat"></i>Tahlil qilish</button></div>
+<p class="note">O‘quv to‘plami sun’iy tuzilgan. Modellar lotin yozuvidagi dastlabki 32 ta so‘zni tahlil qiladi. Murakkab jumla yoki kinoyada xato qilishi mumkin.</p></div>
+<div class="panel"><h2>Tahlil natijalari</h2><div id="opinions" aria-live="polite"></div></div>
+</div></section>
+<section id="studio" hidden>
+<div class="heading"><div><h1>Dizayn studiyasi</h1><p>GAN tanlangan toifa uchun sakkizta yangi eskiz chizadi.</p></div><button class="category"></button></div>
+<div class="panel"><div class="between"><h2 id="collection"></h2><button class="primary" id="generate"><i data-i="design"></i>Yangi eskizlar</button></div>
+<div id="gallery"></div><p class="note">Har bir eskiz 28 × 28 pikseldan iborat. Pastdagi nom CNN aniqlagan toifani bildiradi. Foiz esa tanlangan toifaning modeldagi ulushi. Rasmni yuklab olish uchun ustiga bosing.</p></div>
+</section>
+<section id="natijalar" hidden>
+<div class="heading"><div><h1>Laboratoriya</h1><p>O‘qitish tarixi, tekshiruv natijalari va A1–A8 amaliy mashg‘ulotlari.</p></div></div>
+<div class="split lab">
+<div class="panel"><h2>Amaliy mavzular</h2><div id="topics"></div></div>
+<div class="panel"><div class="between"><h2 id="labTitle"></h2><select id="net" aria-label="Model"></select></div>
+<p id="about"></p><div id="numbers"></div>
+<form id="mask" hidden>
+<label for="sentence">Bitta so‘z o‘rniga _ qo‘ying. Masalan, “Sumka bugun _ keldi”.</label>
+<div class="row"><input id="sentence" maxlength="300" value="Krossovka narxi _ turadi" required><button class="primary">Topish</button></div>
+<p id="choices" aria-live="polite"></p>
+</form><h3>O‘qitishdagi yo‘qotish</h3><div class="legend" id="keys"></div>
+<div class="plot"><canvas id="learning"></canvas></div><p class="note" id="info"></p></div>
+</div></section>
+<footer><span>DL-LAB</span><a href="#natijalar">Modellar va ma’lumotlar haqida</a></footer>
+</main>
+<iframe id="classroom" title="DL-LAB Virtual Lab" hidden allow="fullscreen"></iframe>
+<dialog id="csv"><div class="between"><h2>Savdo tarixini yuklash</h2><button class="close" aria-label="Yopish">×</button></div>
+<p>Tanlangan toifa uchun UTF-8 CSV fayl yuklang. Har sana uchun bitta qator, kamida 28 kun ketma-ket bo‘lishi kerak.</p>
+<pre>date,sales
+2026-06-01,24
+2026-06-02,17</pre>
+<a href="/sample.csv">10 toifali namunani yuklab olish</a>
+<label for="csvFile">CSV fayl</label><input id="csvFile" type="file" accept=".csv">
+<div class="between"><button class="text" id="reset">Namunaga qaytish</button><button class="primary" id="apply">Yuklash</button></div>
+</dialog>
+<dialog id="photo"><div class="between"><h2>Rasmdan topish</h2><button class="close" aria-label="Yopish">×</button></div>
+<p>Bir xil fondagi bitta mahsulotni tanlang. Model 28 × 28 o‘lchamdagi oq-qora rasmlarda o‘qitilgan. Oddiy fotosuratda natijani tekshiring.</p>
+<input type="file" id="image" accept="image/jpeg,image/png,image/webp">
+<button id="try" class="text">Fashion-MNIST namunasini sinash</button>
+<div id="matches"></div>
+<button id="confirm" class="primary" hidden>Toifani tanlash</button>
+</dialog>
+<div id="error" role="alert" hidden></div>
+</body></html>
