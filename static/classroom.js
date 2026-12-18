@@ -74,10 +74,10 @@ function conceptIntro(i) {
     `<h2>${heading}</h2><p>${text}</p>` +
     (i === 0
       ? `<div class="libraries">
-    <section><h3>TensorFlow <span>· Keras</span></h3>
+    <section><div class="brand-logo"><img src="/static/brands/tensorflow.svg" alt="TensorFlow logotipi"></div><h3>TensorFlow <span>· Keras</span></h3>
     <p><code>Dense</code> qatlamini quramiz. <code>compile()</code> orqali xato o‘lchovi va vaznni yangilash usulini tanlaymiz. <code>fit()</code> o‘qitish qadamlarini takrorlaydi.</p>
     <a href="https://www.tensorflow.org/guide/keras/training_with_built_in_methods" target="_blank" rel="noopener">Keras qo‘llanmasi ${icon("external")}</a></section>
-    <section><h3>PyTorch <span>· torch.nn</span></h3>
+    <section><div class="brand-logo"><img src="/static/brands/pytorch.svg" alt="PyTorch logotipi"></div><h3>PyTorch <span>· torch.nn</span></h3>
     <p><code>Linear</code> qatlamini quramiz. <code>zero_grad()</code> eski gradientlarni tozalaydi, <code>backward()</code> xato vaznga qanday bog‘liqligini hisoblaydi. <code>step()</code> vaznni yangilaydi.</p>
     <a href="https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html" target="_blank" rel="noopener">PyTorch qo‘llanmasi ${icon("external")}</a></section>
     </div>
