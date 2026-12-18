@@ -26,7 +26,7 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 
 ## Nimalar saqlanadi?
 
-- Dastlab kunduzgi rejim ochiladi. Oy yoki quyosh belgisini bosib ranglarni almashtiring. Brauzer tanlangan rejimni saqlaydi.
+- Dastlab tungi rejim ochiladi. Oy yoki quyosh belgisini bosib ranglarni almashtiring. Brauzer tanlangan rejimni saqlaydi.
 - Tajriba sozlamalari dars qismini almashtirganda qayta boshlanadi. Taqqoslash uchun ish varag‘iga o‘lchovlarni yozing.
 - A1 va A3 kichik, brauzerda hisoblanadigan tajribalar. A2 ulush shkalasi yangi bo‘linishni hisoblaydi. A4–A8 DL-LABning saqlangan model parametrlarini ishlatadi. A4 konvolyutsiyani shu vaznlar bilan brauzerda hisoblaydi. O‘qitish grafiklari avval saqlangan natijalardan olinadi.
 - Fashion-MNIST tasvirlari 28 × 28. Savdo tarixi va izohlar sun’iy. Diqqat xaritalari modeldagi aralashish vaznlarini ko‘rsatadi. Ular sabab-oqibat isboti bo‘la olmaydi.

@@ -6,7 +6,7 @@ Prism.languages.insertBefore("python", "operator", {
 async function movie(l) {
   const stamp = serial,
     unit = page + 1;
-  $("stage").innerHTML = '<p role="status">Animatsiya tayyorlanmoqda…</p>';
+  $("stage-4").innerHTML = '<p role="status">Animatsiya tayyorlanmoqda…</p>';
   try {
     const res = await fetch("/static/films/chapters.json");
     const chapters = (await res.json())[unit];
@@ -21,7 +21,7 @@ async function movie(l) {
       );
     const poster =
       chapters[0].cues[3] + (chapters[0].end - chapters[0].cues[3]) * 0.7;
-    $("stage").innerHTML = `<article class="cinema">
+    $("stage-4").innerHTML = `<article class="cinema">
       <div id="screen">
       <div class="frame"><hyperframes-player id="film" runtime-src="/static/vendor/hyperframe.runtime.iife.js" width="1440" height="810" sandbox-origin assets-loading-ui="none" disable-click-to-play></hyperframes-player>
       <button id="overlay" aria-label="Animatsiyani boshlash" disabled></button></div>
@@ -210,7 +210,7 @@ async function movie(l) {
     player.setAttribute("src", "/static/films/a" + unit + "/index.html");
   } catch (err) {
     if (stamp === serial)
-      $("stage").innerHTML =
+      $("stage-4").innerHTML =
         '<p role="alert">Animatsiyani ochib bo‘lmadi. Sahifani yangilang.</p>';
     console.error(err);
   }

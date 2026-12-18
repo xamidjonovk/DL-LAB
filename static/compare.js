@@ -479,7 +479,7 @@ function compareLesson() {
   const k = page,
     c = comparisons[k],
     stamp = serial;
-  $("stage").innerHTML = `<article class="comparison">
+  $("stage-6").innerHTML = `<article class="comparison">
  <div class="compare-intro"><h2>${esc(c.question)}</h2><p>${esc(c.idea)}</p></div>
  <div class="inputs"><div id="commonInput"></div><div class="variants" role="group" aria-label="Kirishni tanlang">${c.options.map((s, i) => `<button data-variant="${i}" aria-pressed="${i === 0}">${esc(s)}</button>`).join("")}</div></div>
  <div class="compare-grid count-${c.methods.length}">${c.methods.map(([name, flow, desc]) => `<section><h3>${esc(name)}</h3><b>${esc(flow)}</b><div class="sample"></div><p>${esc(desc)}</p></section>`).join("")}</div>

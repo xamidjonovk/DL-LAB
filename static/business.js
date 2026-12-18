@@ -131,13 +131,13 @@ async function business() {
     ref,
     url,
   ] = scenarios[page];
-  $("stage").innerHTML = '<p class="pad">Ma’lumot yuklanmoqda…</p>';
+  $("stage-5").innerHTML = '<p class="pad">Ma’lumot yuklanmoqda…</p>';
   let rows;
   try {
     rows = (await (await fetch("/static/cases.json")).json())[id];
   } catch {
     if (stamp === serial)
-      $("stage").textContent = "Mashqni yuklab bo‘lmadi. Qayta oching.";
+      $("stage-5").textContent = "Mashqni yuklab bo‘lmadi. Qayta oching.";
     return;
   }
   if (stamp !== serial) return;
@@ -147,7 +147,7 @@ async function business() {
   const models = ["RNN", "LSTM", "GRU"];
   let chosen = id === 4 ? 3 : power ? 2 : 0,
     m = 0;
-  $("stage").innerHTML =
+  $("stage-5").innerHTML =
     `<article class="pad biz"><div class="line"><b>${esc(industry)} · A${id}</b><a href="${url}" target="_blank" rel="noopener">${ref} ${icon("external")}</a></div>
     <h2>${title}</h2><p>${lead}</p><div class="bizGrid"><section><div class="line"><h3>5 ta namuna</h3><button id="caseReset">Tiklash</button></div>
     <p>${source}</p><div class="scroll"><table><thead><tr>${cols.map((c) => "<th>" + c + "</th>").join("")}<th>${power ? "Taxmin" : courier ? "Masshtab" : "Ball"}</th></tr></thead><tbody id="examples"></tbody></table></div>

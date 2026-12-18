@@ -2,7 +2,7 @@
 
 O‘zbek tilidagi sakkizta dars. **Nazariya** bo‘limida tushuncha, ovozli animatsiya va [modellar taqqoslanishi](https://xamidjonovk.github.io/DL-LAB/#A4-7) bor. **Amaliy** bo‘limida tajriba, loyiha va biznes mashqi berilgan. Yuqoridagi oy yoki quyosh tugmasi kunduzgi va tungi ko‘rinishni almashtiradi.
 
-[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.2/DL-LAB.zip)
+[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.3/DL-LAB.zip)
 
 A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal ishonchni 85% dan 50% ga tushirib, avtomatik qabul qilingan xatolarni sanang.
 
