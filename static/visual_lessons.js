@@ -126,15 +126,36 @@ function visualMarkup(kind) {
     case 'ganloop': return seq(block('1','<strong>D</strong>','Haqiqiy va sun’iyni farqlaydi'),block('2','<strong>G</strong>','D bahosiga qarab yangilanadi'),block('3','<strong>Takrorlash ↻</strong>','Ko‘plab misollar bilan'));
   }
 }
+const sceneLabels = [
+ ['Kirishlar', 'Vaznlar', 'Yig‘indi va siljish', 'Aktivatsiya'],
+ ['Rasmlar', 'Tozalash', 'Uch to‘plam', 'Masshtab'],
+ ['Kirish qatlami', 'Yashirin qatlam', 'Chiqish qatlami', 'Natijani tekshirish'],
+ ['Piksellar', 'Filtr oynasi', 'Belgilar xaritasi', 'Pooling'],
+ ['Sotuv tarixi', 'Ketma-ket hisob', 'Yashirin holat', 'Prognoz'],
+ ['Matn tokenlari', 'So‘z vektorlari', 'Tasniflagich', 'Sinf ballari'],
+ ['Tokenlar', 'So‘rov', 'Diqqat ulushlari', 'Vaznli yig‘indi'],
+ ['Tasodifiy vektor', 'Generator', 'Ikki turdagi rasm', 'Diskriminator']
+];
+const sceneNotes = [
+ 'Har bir kirishning vazni bor. Pastki signal siljishni, yashil qism aktivatsiyani ifodalaydi. Kirishlar soni masalaga bog‘liq.',
+ 'Chapda rasmlar, o‘rtada tayyorlash, o‘ngda uch to‘plam ko‘rsatilgan. Har bir to‘plamda bir nechta kiyim sinfi bo‘lishi kerak.',
+ 'Chapdan o‘ngga kirish, yashirin va chiqish qatlamlari ko‘rsatilgan. Tugunlar soni tasviriy tanlangan.',
+ 'Kichik oyna rasm bo‘ylab siljiydi. Keyingi xaritalar belgi va kichraytirish g‘oyasini ko‘rsatadi.',
+ 'Har bir katak vaqt qadamini, yashil chiziq uzatiladigan holatni, oxirgi ustunlar prognozni bildiradi.',
+ 'Matn tokenlari vektorlarga, so‘ng sinflar bo‘yicha ballarga aylanadi.',
+ 'Yuqoridagi token so‘rovni, ulanish qalinligi esa moslikning tasviriy kuchini ko‘rsatadi.',
+ 'Generator yaratgan va ma’lumotdagi haqiqiy rasm diskriminatorga beriladi. O‘qlar o‘qitish jarayonini tasvirlaydi.'
+];
 function renderVisualLesson(i) {
   const info=visualLessons[i];
   if (!info) return;
   const host=document.getElementById('visual-explainer');
   let step=0;
-  host.innerHTML='<div class="vx-head"><div><span>Ko‘rgazmali tushuntirish</span><h3>'+info.title+'</h3></div><span class="vx-counter"></span></div><div class="vx-tabs" aria-label="Bosqichlar"></div><div class="vx-canvas"></div><div class="vx-detail" aria-live="polite"></div><div class="vx-actions"><button class="vx-prev">Oldingi</button><button class="vx-next primary">Keyingi bosqich →</button></div><p class="vx-note">'+info.takeaway+'</p>';
+  host.innerHTML='<div class="vx-head"><div><span>Ko‘rgazmali tushuntirish</span><h3>'+info.title+'</h3></div><span class="vx-counter"></span></div><figure class="vx-scene"><img src="/static/lesson-scenes/a'+(i+1)+'.webp" alt="'+esc(info.title)+' mavzusidagi 3D ko‘rgazmali tasvir" loading="lazy" decoding="async"><figcaption><div class="vx-scene-labels">'+sceneLabels[i].map((name,j)=>'<span data-scene-step="'+j+'">'+esc(name)+'</span>').join('')+'</div><p>'+sceneNotes[i]+'</p><small>3D tasvir soddalashtirilgan. Aniq hisob quyidagi sxemada.</small></figcaption></figure><div class="vx-tabs" aria-label="Bosqichlar"></div><div class="vx-canvas"></div><div class="vx-detail" aria-live="polite"></div><div class="vx-actions"><button class="vx-prev">Oldingi</button><button class="vx-next primary">Keyingi bosqich →</button></div><p class="vx-note">'+info.takeaway+'</p>';
   function paint() {
     const [name,tag,description,kind]=info.steps[step];
     host.querySelector('.vx-counter').textContent=(step+1)+' / '+info.steps.length;
+    host.querySelectorAll('[data-scene-step]').forEach((el,j)=>el.classList.toggle('active',j===step));
     host.querySelector('.vx-tabs').innerHTML=info.steps.map((item,j)=>'<button type="button" data-step="'+j+'" aria-pressed="'+(j===step)+'">'+item[0]+'</button>').join('');
     host.querySelector('.vx-canvas').innerHTML=visualMarkup(kind);
     host.querySelector('.vx-detail').innerHTML='<b>'+tag+'</b><p>'+description+'</p>';
@@ -147,7 +168,7 @@ function renderVisualLesson(i) {
   paint();
   const live = document.createElement('div');
   live.className = 'vx-live';
-  live.innerHTML = '<h4>O‘qitilgan modelni sinang</h4><p>Namunani tanlang. Natija laboratoriyadagi modeldan olinadi.</p><div class="vx-live-choices"></div><div class="vx-live-status" role="status"></div><div class="vx-live-results"></div>';
+  live.innerHTML = '<h4>'+(i < 3 ? 'Hisobni sinang' : 'O‘qitilgan modelni sinang')+'</h4><p>'+(i < 3 ? 'Namunani tanlang. Natija ko‘rsatilgan qoidalar bilan hisoblanadi.' : i === 6 ? 'MLM javobi modeldan olinadi. Dekoder ko‘rinishi tushuntirish uchun berilgan.' : 'Namunani tanlang. Natija laboratoriyadagi modeldan olinadi.')+'</p><div class="vx-live-choices"></div><div class="vx-live-status" role="status"></div><div class="vx-live-results"></div>';
   host.appendChild(live);
   const options = comparisons[i].options;
   live.querySelector('.vx-live-choices').innerHTML = options.map((label,j) => '<button type="button" data-live="'+j+'" aria-pressed="'+(j===0)+'">'+esc(label)+'</button>').join('');
@@ -167,7 +188,7 @@ function renderVisualLesson(i) {
         '<div class="vx-live-grid">'+result.outputs.map((o,k)=>
           '<div><b>'+esc(comparisons[i].methods[k][0])+'</b>'+
           (o.visual ? '<div class="compare-vis">'+o.visual+'</div>' : '')+
-          '<strong>'+esc(o.title)+'</strong><small>'+esc(o.note)+'</small></div>').join('')+'</div>';
+          '<strong>'+esc(o.title)+'</strong><small>'+esc(o.note)+'</small>'+(o.bar === null ? '' : '<div class="vx-live-bar"><i style="width:'+Math.max(0,Math.min(100,o.bar*100))+'%"></i></div>')+'</div>').join('')+'</div>';
     } catch(e) {
       if(ticket===request && stamp===serial && host.isConnected) live.querySelector('.vx-live-status').textContent='Natija yuklanmadi. Namunani qayta tanlang.';
     }

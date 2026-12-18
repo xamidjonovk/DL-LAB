@@ -2,7 +2,7 @@
 
 O‘zbek tilidagi sakkizta dars. **Nazariya** bo‘limida tushuncha, ovozli animatsiya va [modellar taqqoslanishi](https://xamidjonovk.github.io/DL-LAB/#A4-7) bor. **Amaliy** bo‘limida tajriba, loyiha va biznes mashqi berilgan. Yuqoridagi oy yoki quyosh tugmasi kunduzgi va tungi ko‘rinishni almashtiradi.
 
-[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.4/DL-LAB.zip)
+[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.5/DL-LAB.zip)
 
 A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal ishonchni 85% dan 50% ga tushirib, avtomatik qabul qilingan xatolarni sanang.
 
@@ -10,7 +10,7 @@ A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal i
 
 Har bir darsdagi Nazariya → Tushuncha qismida to‘rt bosqichli chizma mavjud. Tugmalar orqali ma’lumotning kirishdan natijagacha bo‘lgan yo‘lini kuzating. Chizmalardagi soddalashtirilgan raqamlar misol sifatida ko‘rsatilgan. Ularning ostida o‘qitilgan modellardan olingan haqiqiy natijalarni boshqa namunalarda solishtirish mumkin.
 
-TensorFlow logotipi [TensorFlow Transform](https://github.com/tensorflow/transform/blob/master/docs/images/tf_full_color_primary_icon.svg), PyTorch logotipi [PyTorch](https://github.com/pytorch/pytorch/blob/main/docs/source/_static/img/pytorch-logo-dark.svg) manbalaridan olingan. Neyron tarmoq maketi sun’iy intellekt bilan yaratilgan badiiy tasvir.
+TensorFlow logotipi [TensorFlow Transform](https://github.com/tensorflow/transform/blob/master/docs/images/tf_full_color_primary_icon.svg), PyTorch logotipi [PyTorch](https://github.com/pytorch/pytorch/blob/main/docs/source/_static/img/pytorch-logo-dark.svg) manbalaridan olingan. Har darsdagi 3D ko‘rgazma sun’iy intellekt bilan yaratilgan va jarayonni soddalashtiradi. Bosiladigan sxemalar ko‘rinadigan sonlarni hisoblaydi, model namunalarida esa o‘qitilgan model natijalari olinadi.
 
 ## Bir neyronni ikki kutubxonada o‘qitish
 
