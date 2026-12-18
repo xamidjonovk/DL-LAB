@@ -10,6 +10,24 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 4. **Nazariya** ichida **Tushuncha**ni o‘qing, so‘ng **Animatsiya**ni ko‘ring. **Taqqoslash**da bir xil kirishni ikki yoki uch usulga berib, farqini tushuntiring.
 5. **Amaliy** ichida **Tajriba**da parametrni o‘zgartiring. **Amaliy loyiha**da ma’lumotning dastlabki beshta qatori, Python kodi va natijalarini ko‘ring. **Biznes**da qaror chegarasini sinang.
 
+## Amaliy laboratoriya
+
+1. [Amaliy mashg‘ulotni oching](http://127.0.0.1:5178/lab#A1-1). Simulyator topshiriq qadamlarini hisoblangan natijaga qarab belgilaydi. Chap menyudan boshqa mavzuni tanlasangiz, amaliy bo‘lim ochiq qoladi.
+2. **Qayd etish** tugmasini bosing. Bitta parametrni o‘zgartiring. **Daftar**da tayanch qatorni tanlang. Δ joriy natijadan tayanch qiymatni ayiradi. Foizli ko‘rsatkichlar farqi foiz punktlarida beriladi.
+3. **Grafik va kod** ichida sichqoncha yoki shkala bilan nuqtani tekshiring. Grafikni CSV sifatida yuklash mumkin. A4 da ustunni tanlasangiz, simulyatordagi filtr ham almashadi.
+4. Python misolini **Ishga tushirish** yoki **Ctrl + Enter** orqali bajaring. Koddagi `qator` ro‘yxatida 2–500 ta son bo‘lsa, indekslar bo‘yicha grafik chiqadi. Kodni tahrirlaganingizda kirish qiymatlari saqlanadi. **Tiklash** tahrirni almashtirib, joriy tajriba qiymatlarini oladi. O‘z kodingizni saqlash uchun darsdan chiqishdan oldin **.py** ni bosing.
+5. **Loyiha**da beshta namuna bilan hisoblash zanjirini kuzating. **O‘qitish**da ikkala grafik uchun bitta epoxani tanlang. Saqlangan modelni tanlashda validatsiya xatosi ishlatiladi. GAN uchun oxirgi epoxa ko‘rsatiladi. **Biznes**da chegara grafigi beshta namuna bo‘yicha qaysi qarorlar almashishini ko‘rsatadi.
+
+### Python muhiti
+
+Misollar mahalliy MicroPython WebAssembly orqali alohida brauzer ishchisida bajariladi. Har safar yangi muhit yaratiladi. Vaqt chegarasi 5 soniya. Katta modellar avvalgi hisoblash mexanizmida ishlaydi. Kod oynasi tanlangan tajribadagi qiymatlarni oladi. PyTorch, TensorFlow va NumPy talab qiladigan loyiha kodlari uchun loyihaning to‘liq Python muhitini ishlating.
+
+`static/vendor/micropython.js` va `micropython.wasm` manbasi `@micropython/micropython-webassembly-pyscript@1.29.0-6`. Litsenziya [MicroPython-LICENSE](static/vendor/MicroPython-LICENSE) faylida. WebAssembly fayli o‘zgarishsiz olingan. Oddiy Worker uchun JS faylini npm paketidagi `micropython.mjs` dan quyidagicha yig‘ish mumkin.
+
+```sh
+esbuild micropython.mjs --format=iife --platform=browser --define:process=undefined --define:import.meta.url=self.location.href --minify --outfile=micropython.js
+```
+
 ## Tajriba marshruti
 
 | Dars | Sinfga topshiriq | Kutiladigan kuzatuv |
@@ -27,12 +45,12 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 ## Nimalar saqlanadi?
 
 - Dastlab tungi rejim ochiladi. Oy yoki quyosh belgisini bosib ranglarni almashtiring. Brauzer tanlangan rejimni saqlaydi.
-- Tajriba sozlamalari dars qismini almashtirganda qayta boshlanadi. Taqqoslash uchun ish varag‘iga o‘lchovlarni yozing.
+- Tajriba sozlamalari dars qismini almashtirganda qayta boshlanadi. «Qayd etish» orqali har bir darsda 20 tagacha o‘lchovni yozing. Shu brauzer varag‘ida sahifani yangilasangiz ham qaydlar va izohlar qoladi. Varaqni yopishdan oldin daftarni CSV qilib yuklang.
 - A1 va A3 kichik, brauzerda hisoblanadigan tajribalar. A2 ulush shkalasi yangi bo‘linishni hisoblaydi. A4–A8 DL-LABning saqlangan model parametrlarini ishlatadi. A4 konvolyutsiyani shu vaznlar bilan brauzerda hisoblaydi. O‘qitish grafiklari avval saqlangan natijalardan olinadi.
 - Fashion-MNIST tasvirlari 28 × 28. Savdo tarixi va izohlar sun’iy. Diqqat xaritalari modeldagi aralashish vaznlarini ko‘rsatadi. Ular sabab-oqibat isboti bo‘la olmaydi.
 - Server faqat 127.0.0.1 manzilida ishlaydi. Auditoriyada proyektor yoki har kompyuterda arxivning alohida nusxasidan foydalaning.
 
 ## Tekshirish
 
-`.venv\Scripts\python.exe -m unittest -v` API va hisoblarni tekshiradi. Server ochiq holatda, Chrome va Playwright o‘rnatilgan muhitda `check_classroom.py`, `check_comparisons.py`, `check_lab.py` hamda `check_ui.py` fayllarini Python orqali ishga tushiring. [Modellar va o‘qitish](README.md) · [Vizual manba](VISUAL.md).
+`.venv\Scripts\python.exe -m unittest -v` API va hisoblarni tekshiradi. Server ochiq holatda, Chrome va Playwright o‘rnatilgan muhitda `check_practice.py`, `check_classroom.py`, `check_comparisons.py`, `check_lab.py` hamda `check_ui.py` fayllarini Python orqali ishga tushiring. [Modellar va o‘qitish](README.md) · [Vizual manba](VISUAL.md).
 

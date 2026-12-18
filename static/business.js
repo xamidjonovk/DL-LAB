@@ -140,6 +140,7 @@ async function business() {
       $("stage-5").textContent = "Mashqni yuklab bo‘lmadi. Qayta oching.";
     return;
   }
+  const { chart, indices } = await import("./lab_chart.js");
   if (stamp !== serial) return;
   const power = id === 5,
     courier = id === 2,
@@ -157,6 +158,9 @@ async function business() {
     <div id="choices"></div><p id="total" aria-live="polite"></p></section>
     <section><div class="line"><h3 id="caseTitle"></h3>${power ? '<select id="powerModel" aria-label="Prognoz modeli"><option>RNN</option><option>LSTM</option><option>GRU</option></select>' : ""}</div>
     <p>${how}</p><div id="caseVisual"></div><div id="caseDecision"></div><p id="caseNote"></p></section></div>
+    <div class="lc-dual case-curve"><section id="ruleChart"></section>
+    <section><h3>Qaror qachon o‘zgaradi?</h3><p id="switchNote"></p>
+    <p>Grafikdan boshqa chegarani tanlang. Har bir nuqtada bir xil beshta namuna tekshiriladi. Natija shu namunalarga tegishli.</p></section></div>
     <small>Natijalar DL-LAB modellarida oldindan hisoblangan. Slayder qaror qoidasini o‘zgartiradi. Manbada sohadagi usul tavsiflangan. Bu mashqdagi ballar kompaniya natijalarini ifodalamaydi.</small></article>`;
   const score = (r) => r.scores[m];
   const value = (r) =>
@@ -165,15 +169,33 @@ async function business() {
       : courier
         ? r.scaled.toFixed(2)
         : (score(r) * 100).toFixed(1) + "%";
-  function draw() {
-    const limit = +$("rule").value;
-    const pass = (r) =>
+  const passes = (r, limit) =>
       power
         ? score(r) * (1 + limit / 100) >= r.cells[2]
         : courier
           ? score(r) >= limit
           : score(r) * 100 >= limit;
+  const thresholds = indices(+$("rule").max + 1, 0);
+  let previousModel, move, counts;
+  function draw() {
+    const limit = +$("rule").value;
+    const pass = r => passes(r,limit);
     const count = rows.filter(pass).length;
+    if (previousModel !== m) {
+      previousModel = m;
+      counts = thresholds.map(t => rows.filter(r => passes(r,t)).length);
+      move = chart($("ruleChart"), {
+        title:"Qarorlar soni", x: thresholds, axis: label + " (" + unit.trim() + ")",
+        ceiling:5, series:{[yes]:counts,[no]:counts.map(v=>5-v)},
+        onPick(i) { $("rule").value = i; draw(); },
+      });
+    }
+    move(limit);
+    const next = thresholds.filter(i => counts[i] !== count)
+      .sort((a,b) => Math.abs(a-limit)-Math.abs(b-limit))[0];
+    $("switchNote").textContent = next === undefined
+      ? "Ushbu oraliqda chegarani o‘zgartirish qarorlarga ta’sir qilmaydi."
+      : `Eng yaqin o‘zgarish ${next}${unit} da. “${yes}” qarori ${count} tadan ${counts[next]} taga o‘tadi. Qarori o‘zgaradigan qatorlar · ${rows.flatMap((r,i) => passes(r,next) !== pass(r) ? [i+1] : []).join(", ")}.`;
     $("ruleVal").textContent = limit + unit;
     $("examples").innerHTML = rows
       .map(

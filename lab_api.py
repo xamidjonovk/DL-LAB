@@ -184,4 +184,5 @@ def classroom(
                 for img, score, p in zip(images, d, predictions)
             ],
             code=codes[1].tolist(),
+            endpoints=z.tolist(),
         )

@@ -35,7 +35,7 @@ with sync_playwright() as pl:
     def go(i, t=1):
         p.goto(f"{base}#A{i}-{t}")
         p.wait_for_selector(
-            [ready[i - 1], ".formula", "#history .plot"][t - 1]
+            [ready[i - 1], ".formula", "#history .lc-plot"][t - 1]
         )
         p.evaluate("document.fonts.ready")
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), (i, t)
