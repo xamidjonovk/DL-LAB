@@ -834,3 +834,5 @@ button:enabled:active:not(#overlay),
     }
   }
 }
+
+.lessonNav {justify-content:flex-start} .lesson-section {margin:0 0 38px;scroll-margin-top:20px} .section-heading {font-size:clamp(22px,2vw,30px);margin:0 0 14px;color:var(--ink)} .lesson-section article+article {margin-top:20px} .lesson-section .bizLink {margin-top:18px} #stage-4 .task {margin-bottom:0}

@@ -72,53 +72,44 @@ function nav() {
         `<a href="${link(page, order[i * 3])}" ${activeLink(i === group)}>${icon(i ? "lab" : "book")}${name}</a>`,
     )
     .join("");
-  $("parts").innerHTML = order
-    .slice(group * 3, group * 3 + 3)
-    .map(
-      (i) =>
-        `<a href="${link(page, i)}" ${activeLink(tab === i)}>${parts[i]}</a>`,
-    )
-    .join("");
+
 }
 function activeLink(current) {
   return current ? 'class="on" aria-current="page"' : "";
 }
 function goto(delta) {
-  const n = page * order.length + order.indexOf(tab) + delta;
-  if (n >= 0 && n < order.length * lessons.length)
-    location.hash = link(Math.floor(n / order.length), order[n % order.length]);
+  const n = page * 2 + (order.indexOf(tab) >= 3 ? 1 : 0) + delta;
+  if (n >= 0 && n < lessons.length * 2) location.hash = link(Math.floor(n / 2), n % 2 ? 0 : 4);
 }
 function route() {
   const m = location.hash.match(/^#A([1-8])(?:-([1-7]))?$/);
-  page = m ? +m[1] - 1 : 0;
-  tab = m && m[2] ? +m[2] - 1 : 1;
-  if (!parts[tab]) {
-    tab = 1;
-    history.replaceState(null, "", link(page));
+  const nextPage = m ? +m[1] - 1 : 0;
+  const nextTab = m && m[2] ? +m[2] - 1 : 4;
+  const group = [0,2,5].includes(nextTab) ? 1 : 0;
+  const same = nextPage === page && document.body.dataset.group === (group ? "practice" : "theory") && $("stage").children.length;
+  page = nextPage; tab = group ? 0 : 4;
+  if (same) {
+    const target = [0,1,2,1,4,5,6].includes(nextTab) ? nextTab : 4;
+    document.getElementById("section-" + target)?.scrollIntoView({behavior:"smooth"});
+    return;
   }
-  const pos = order.indexOf(tab);
-  dispose();
-  dispose = () => {};
-  serial++;
-  setMenu(false);
-  const l = lessons[page];
-  nav();
+  dispose(); dispose = () => {}; serial++; setMenu(false);
+  const l = lessons[page]; nav();
   $("location").textContent = "Dars " + (page + 1) + " / " + lessons.length;
   document.title = "DL-LAB — " + l.title;
   $("label").innerHTML = "<b>A" + (page + 1) + "</b>" + l.tag;
-  $("title").textContent = l.title;
-  $("intro").textContent = l.intro;
+  $("title").textContent = l.title; $("intro").textContent = l.intro;
   $("drawing").innerHTML = lessonDiagram(page);
-  $("prev").disabled = !pos && !page;
-  $("prev").innerHTML = icon("prev") + (pos ? "Ortga" : "Oldingi mavzu");
-  const last = page === lessons.length - 1 && pos === order.length - 1;
-  $("next").innerHTML =
-    (last ? "Birinchi dars" : parts[order[pos + 1]] || "Keyingi mavzu") +
-    icon("next");
-  $("counter").textContent = pos + 1 + " / " + order.length;
-  $("stage").replaceChildren();
-  [demo, theory, practice, null, movie, business, compareLesson][tab](l);
-  window.scrollTo(0, 0);
+  $("prev").disabled = !page && !group;
+  $("prev").innerHTML = icon("prev") + "Ortga";
+  $("next").innerHTML = (group ? (page === 7 ? "Birinchi dars" : "Keyingi mavzu") : "Amaliy") + icon("next");
+  $("counter").textContent = (group + 1) + " / 2";
+  const sections = group ? [[0,"Tajriba"],[2,"Amaliy loyiha"],[5,"Biznes"]] : [[4,"Animatsiya"],[1,"Tushuncha"],[6,"Taqqoslash"]];
+  $("stage").innerHTML = sections.map(([id,name]) => `<section class="lesson-section" id="section-${id}"><h2 class="section-heading">${name}</h2><div id="stage-${id}"></div></section>`).join("");
+  if (group) { demo(l); practice(l); business(l); }
+  else { movie(l); theory(l); compareLesson(l); }
+  if (m && m[2] && nextTab !== (group ? 0 : 4)) document.getElementById("section-" + nextTab)?.scrollIntoView();
+  else window.scrollTo(0,0);
 }
 function demo(l) {
   const names = [
@@ -131,21 +122,21 @@ function demo(l) {
     "Diqqat xaritasi",
     "Yashirin fazo",
   ];
-  $("stage").innerHTML =
+  $("stage-0").innerHTML =
     `<article><div class="line boardTitle"><h2><span class="live"></span>${names[page]}</h2><div class="row" id="actions"><button id="reset" title="Boshlang‘ich holat" aria-label="Qayta boshlash">${icon("reset")}</button></div></div><div id="bench"></div><p id="error" role="alert" hidden></p></article><div class="task">${icon("light")}<div><strong>Sinab ko‘ring</strong><p>${l.task}</p></div></div>`;
-  $("reset").onclick = route;
+  $("reset").onclick = () => { delete document.body.dataset.group; route(); };
   experiments[page]();
 }
 function theory(l) {
-  $("stage").innerHTML =
+  $("stage-1").innerHTML =
     `<article class="pad concepts">${conceptIntro(page)}<div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page, 6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
   illustrate();
 }
 async function practice(l) {
   const stamp = serial;
-  $("stage").innerHTML =
+  $("stage-2").innerHTML =
     `<article class="pad"><div class="line"><h2>Savdo loyihasida</h2><a class="btn primary" target="_top" href="/DL-LAB/andoza/#${l.link}">Loyihada sinash ${icon("external")}</a></div><p>${l.use}</p>${page === 0 ? '<details class="install"><summary>Python 3.12 muhitini tayyorlash</summary><p>Loyiha papkasida yangi o‘quv muhiti uchun PowerShell buyruqlari. Avval uv o‘rnatilgan bo‘lishi kerak. Paketlar yuklanishi uchun internet kerak.</p><pre>uv venv --python 3.12 .venv-dars\nuv pip install --python .venv-dars/Scripts/python.exe -r requirements-lock.txt\n.venv-dars/Scripts/python.exe -c "import torch, tensorflow as tf; print(torch.__version__, tf.__version__)"</pre><p>Birinchi modelni o‘qitish uchun arxivning alohida nusxasida .venv-dars/Scripts/python.exe train_ann.py buyrug‘ini bajaring. Model fayllari yangilanadi.</p></details>' : ""}<div class="split"><div><div class="line"><h3>O‘qitish natijasi</h3><select aria-label="Model" id="model">${l.models.map((m) => "<option>" + m + "</option>").join("")}</select></div><div id="history">Hisoblanmoqda…</div></div><div><h3>${sources[page][0]}</h3>${pythonBlock(sources[page][1])}<p>${l.code}</p></div></div></article>`;
-  $("stage").insertAdjacentHTML("afterbegin", '<div id="trace"></div>');
+  $("stage-2").insertAdjacentHTML("afterbegin", '<div id="trace"></div>');
   if (page === 0) frameworkLab();
   showTrace(page + 1, stamp);
   try {
@@ -223,7 +214,7 @@ $("guide").onclick = () => {
 $("close").onclick = () => $("modal").close();
 $("prev").onclick = () => goto(-1);
 $("next").onclick = () => {
-  if (page === lessons.length - 1 && tab === order.at(-1))
+  if (page === lessons.length - 1 && tab === 0)
     location.hash = link(0);
   else goto(1);
 };
