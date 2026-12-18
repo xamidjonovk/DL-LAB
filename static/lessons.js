@@ -1,13 +1,12 @@
-// Each question stores the correct option index and an explanation.
 const lessons = [
   {
-    short: "Sun’iy neyron",
+    short: "TensorFlow va PyTorch",
     icon: "atom",
-    title: "Sun’iy neyron",
-    tag: "TensorFlow va PyTorch",
+    title: "TensorFlow va PyTorch",
+    tag: "Sun’iy neyron",
     intro:
-      "Neyron qanday hisoblaydi? Bitta rasm misolida piksellardan qarorgacha bo‘lgan yo‘lni kuzating.",
-    goal: "O‘quvchi neyron chiqishini qo‘lda hisoblaydi va vazn bilan siljish ta’sirini ajratadi.",
+      "TensorFlow va PyTorch — neyron tarmoq qurish va o‘qitish uchun ikkita kutubxona. Har ikkisida model taxmin qiladi, xatosini o‘lchaydi va vaznlarini tuzatadi.",
+    goal: "O‘quvchi neyron natijasini hisoblaydi va TensorFlow hamda PyTorch bir xil vaznni qanday yangilashini ko‘rsatadi.",
     ask: "Ikkinchi signalning vazni manfiy bo‘lsa, uni kuchaytirish natijani oshiradimi?",
     answer:
       "Musbat kirishning vazni yanada manfiylashsa, yig‘indi kamayadi. Sigmoid chiqishi pasayadi. ReLU esa nolga tushgach o‘zgarmaydi.",
@@ -16,7 +15,7 @@ const lessons = [
     steps: [
       [
         "Kirish",
-        "Kirishlar soni qatlamga bog‘liq. Simulyatorda 3 ta signal bor. DL-LAB ANN modelining birinchi zich qatlamida har bir neyron 784 ta piksel qiymatini oladi. Vazn w har bir signalning ishorasi va ta’sirini belgilaydi.",
+        "Kirishlar soni qatlamga bog‘liq. Simulyatorda 1 dan 5 tagacha kirishni tanlang. DL-LAB ANN modelining birinchi zich qatlamida har bir neyron 784 ta piksel qiymatini oladi. Vazn w har bir signalning ishorasi va ta’sirini belgilaydi.",
       ],
       [
         "Yig‘indi",
@@ -36,32 +35,8 @@ const lessons = [
     trap: "Neyron biologiyasiga o‘xshatish cheklangan. Bu yerda hisoblovchi matematik funksiya ko‘rsatilgan.",
     models: ["ANN", "CNN"],
     link: "savdo",
-    use: "Rasmdan topish orqali bir tasvirda ikkita model javobini ko‘ring. TensorFlow’dagi Dense va PyTorch’dagi Linear bir xil turdagi vaznli yig‘indini hisoblaydi. Arxitekturalar farq qiladi.",
+    use: "Do‘kon rasmlarini tasniflash uchun TensorFlow’da zich tarmoq, PyTorch’da CNN o‘qitilgan. Natijaga qatlamlar tuzilishi ham ta’sir qiladi. Bu ikki kutubxonaning tezlik sinovi emas.",
     code: "Keras kirishga 784 son oladi. Dense(128) ning har bir neyroni 784 signalga bog‘langan. Oxirgi 10 ball logit deb ataladi.",
-    quiz: [
-      [
-        "z = 0 bo‘lsa sigmoid qancha?",
-        ["0", "0.5", "1"],
-        1,
-        "1 / (1 + exp(0)) = 1/2.",
-      ],
-      [
-        "x = 2, w = −3, b = 1. ReLU natijasi-chi?",
-        ["−5", "5", "0"],
-        2,
-        "Yig‘indi −5. ReLU manfiy sonni nolga almashtiradi.",
-      ],
-      [
-        "Vaznni o‘rganish uchun nima kerak?",
-        [
-          "Xato va uning gradienti",
-          "Faqat test rasmlari",
-          "Faqat ko‘proq qatlam",
-        ],
-        0,
-        "Gradient vaznni qaysi tomonga o‘zgartirishni ko‘rsatadi.",
-      ],
-    ],
   },
   {
     short: "Ma’lumot tayyorlash",
@@ -69,7 +44,7 @@ const lessons = [
     title: "Ma’lumot tayyorlash",
     tag: "Tozalash va masshtablash",
     intro:
-      "Rasm ichidagi sonlarni ko‘ring. Pikselni tanlang va ma’lumotni uch qismga ajrating.",
+      "Model misollardan o‘rganadi. Takrorlarni olib tashlaymiz, rasmlarni uch guruhga ajratamiz va piksel qiymatlarini bir xil oraliqqa keltiramiz.",
     goal: "O‘quvchi xom pikselni normallashtiradi va test to‘plamini nega alohida saqlash kerakligini tushuntiradi.",
     ask: "Bitta mahsulotning aynan bir xil rasmi ham o‘quv, ham test qismida bo‘lsa nima bo‘ladi?",
     answer:
@@ -101,21 +76,6 @@ const lessons = [
     link: "savdo",
     use: "CSV yuklash oynasidan namunani oling. Bir sana takrorlangan nusxani yuklab tekshirish xabarini kuzating.",
     code: "Aralashtirish faqat dastlabki 60 000 ta misolga qo‘llanadi. 42 soni tajribani takrorlash uchun tasodifiy generator boshlang‘ich qiymati.",
-    quiz: [
-      ["255 qanday qiymatga aylanadi?", ["255", "0", "1"], 2, "255 / 255 = 1."],
-      [
-        "Model sozlamasini qaysi bo‘limda tanlaysiz?",
-        ["Validatsiya", "Test", "Yangi prognoz"],
-        0,
-        "Test oxirgi baholashga qoladi.",
-      ],
-      [
-        "Savdo qatorini qanday bo‘lish kerak?",
-        ["Sotuv miqdori bo‘yicha", "Vaqt tartibida", "Tasodifiy"],
-        1,
-        "Kelajakdagi kuzatuv o‘tmishdagi prognozga kirmasligi kerak.",
-      ],
-    ],
   },
   {
     short: "ANN",
@@ -123,7 +83,7 @@ const lessons = [
     title: "Ko‘p qatlamli tarmoq",
     tag: "ANN · o‘qitish",
     intro:
-      "XOR masalasida yashirin qatlamni sinang. Tarmoqning qaror chegarasi qanday o‘zgarishini kuzating.",
+      "Har qatlam avvalgi natijani qayta ishlaydi. Yashirin qatlam oddiy belgilarni birlashtirib, bitta neyron ajrata olmaydigan holatlarni farqlaydi.",
     goal: "O‘quvchi chiziqli model chegarasini ko‘rsatadi va gradient yordamida kichik tarmoqni o‘qitadi.",
     ask: "Qarama-qarshi burchakdagi ikki nuqtani qolgan ikkitasidan bitta to‘g‘ri chiziq bilan ajrata olamizmi?",
     answer:
@@ -155,21 +115,6 @@ const lessons = [
     link: "savdo",
     use: "DL-LAB ANN tarmog‘ida 784 → 128 → 10 tuzilmasi ishlatiladi. XOR kichik tajribasi shu o‘qitish tamoyilini alohida ko‘rsatadi.",
     code: "PyTorch siklida zero_grad avvalgi gradientni tozalaydi, backward hosilalarni hisoblaydi, step parametrlarni yangilaydi. Keras fit bu ishlarni ichkarida bajaradi.",
-    quiz: [
-      ["XOR(1, 1) nimaga teng?", ["0", "1", "2"], 0, "Ikkita kirish bir xil."],
-      [
-        "Gradientni qaysi amal hisoblaydi?",
-        ["step", "backward", "zero_grad"],
-        1,
-        "backward hisoblash grafigi bo‘ylab hosila oladi.",
-      ],
-      [
-        "Validatsiya xatosi oshib, o‘quv xatosi tushmoqda. Ehtimoliy sabab?",
-        ["Ma’lumot avtomatik ko‘paydi", "Aniqlik 100%", "Ortiqcha moslashish"],
-        2,
-        "Model o‘quv misollarining ayrim tasodifiy xususiyatlariga bog‘lanib qolishi mumkin.",
-      ],
-    ],
   },
   {
     short: "CNN",
@@ -177,7 +122,7 @@ const lessons = [
     title: "Tasvirni o‘qish",
     tag: "CNN · konvolyutsiya",
     intro:
-      "3 × 3 filtrni rasm ustida siljiting. Bitta piksel qanday hisoblanishini bosqichma-bosqich ko‘ring.",
+      "CNN kichik filtrni rasm bo‘ylab siljitadi. Birinchi qatlam chetlarni, keyingi qatlamlar esa ulardan tuzilgan shakllarni aniqlashi mumkin.",
     goal: "O‘quvchi 3 × 3 hududdan bitta qiymatni chiqaradi va pooling o‘lchamni qanday kamaytirishini ko‘rsatadi.",
     ask: "Bitta filtr rasmning turli joylarida yangi vaznlar talab qiladimi?",
     answer:
@@ -209,30 +154,6 @@ const lessons = [
     link: "savdo",
     use: "Rasmdan topish oynasida test rasmlarini almashtiring. Ikkala modelning topgan toifasi va ballarini solishtiring.",
     code: "Birinchi konvolyutsiyada 1 ta kirish kanali, 24 ta chiqish kanali mavjud. Ikki poolingdan so‘ng 7 × 7 o‘lcham qoladi.",
-    quiz: [
-      [
-        "3 × 3 filtrda bir kanalga nechta vazn bor?",
-        ["3", "9", "28"],
-        1,
-        "Siljish alohida sanaladi.",
-      ],
-      [
-        "Max pooling [1, 4, 3, 2] natijasi?",
-        ["4", "2.5", "10"],
-        0,
-        "Faqat eng katta qiymat olinadi.",
-      ],
-      [
-        "CNNning muhim xususiyati qaysi?",
-        [
-          "Har pikselga butunlay boshqa filtr",
-          "So‘zlarni tarjima qilish",
-          "Vaznlarni joylar bo‘yicha ulashish",
-        ],
-        2,
-        "Bir xil yadro tasvir bo‘ylab qo‘llanadi.",
-      ],
-    ],
   },
 
   {
@@ -241,7 +162,7 @@ const lessons = [
     title: "Vaqt qatorlari",
     tag: "RNN · LSTM · GRU",
     intro:
-      "Bir xil 28 kunlik tarixni uch modelga bering. Oxirgi kun sotuvini o‘zgartirib, 7 kunlik prognozlarni solishtiring.",
+      "RNN har kunlik sotuvni avvalgi kunlardan qolgan xotira bilan birga hisoblaydi. LSTM va GRU qaysi ma’lumotni saqlashni ham o‘rganadi.",
     goal: "O‘quvchi ketma-ketlik va yashirin holatni tushuntiradi, modellarni ayni tarixda MAE orqali baholaydi.",
     ask: "Nega eng murakkab model har hafta yutmasligi mumkin?",
     answer:
@@ -273,21 +194,6 @@ const lessons = [
     link: "savdo",
     use: "Modelni almashtirib bir mahsulot uchun kerakli buyurtmani solishtiring. So‘ng qoldiqni o‘zgartiring. Qoldiq qarorni o‘zgartiradi, prognoz esa bir xil qoladi.",
     code: "Har uch model 32 qiymatli oxirgi yashirin holatni 7 ta songa o‘tkazadi. Oxirgi qatorda oldingi haftaga bog‘liq qo‘shimcha hadni toping.",
-    quiz: [
-      [
-        "Alohida c xotirasi qaysi modelda?",
-        ["GRU", "RNN", "LSTM"],
-        2,
-        "LSTM yashirin holatga qo‘shimcha xotira saqlaydi.",
-      ],
-      ["Xatolar −2 va 4. MAE nechta?", ["3", "1", "6"], 0, "(2 + 4) / 2 = 3."],
-      [
-        "28 → 7 nimani anglatadi?",
-        ["28 toifa va 7 filtr", "28 kun tarixdan 7 kun prognoz", "28 ta sinov"],
-        1,
-        "Faqat oldingi kunlar kirish bo‘ladi.",
-      ],
-    ],
   },
   {
     short: "NLP",
@@ -295,7 +201,7 @@ const lessons = [
     title: "Matndan ma’noga",
     tag: "NLP · embedding",
     intro:
-      "O‘zbekcha izoh yozing. Har bir so‘zning raqami va 32 o‘lchovli vektorini ko‘rib, ikkita modelni solishtiring.",
+      "Model matnni token deb ataladigan bo‘laklarga ajratadi. Har bir tokenni sonlar qatoriga aylantirib, izoh ijobiy yoki salbiy ekanini baholaydi.",
     goal: "O‘quvchi token, identifikator va o‘rganilgan vektorni farqlaydi. So‘z tartibi qaysi modelga ta’sir etishini tajribada tekshiradi.",
     ask: "“Sifati yaxshi emas” va “emas yaxshi sifati” uchun vektorlar o‘rtachasi o‘zgaradimi?",
     answer:
@@ -327,26 +233,6 @@ const lessons = [
     link: "fikr",
     use: "Fikrlar bo‘limida bir nechta izohni qatorlarga ajrating. Model ikkilanadigan jumlalarda so‘zlarning qancha qismi lug‘atda borligini ko‘ring.",
     code: "tokens matnni ajratadi. encode 32 joyni to‘ldiradi. Padding o‘rtachani hisoblashda qatnashmaydi.",
-    quiz: [
-      [
-        "Embedding nima?",
-        ["O‘rganiladigan sonlar vektori", "Rasm filtri", "Sana"],
-        0,
-        "Jadvaldagi qator o‘qitish davomida o‘zgaradi.",
-      ],
-      [
-        "Notanish token bu loyihada qaysi ID?",
-        ["0", "1", "32"],
-        1,
-        "0 bo‘sh joy, 1 notanish so‘z.",
-      ],
-      [
-        "O‘rtachalash nimani yo‘qotadi?",
-        ["Hamma sonlarni", "Vektor uzunligini", "So‘z tartibini"],
-        2,
-        "Yig‘indi qo‘shiluvchilar tartibiga bog‘liq emas.",
-      ],
-    ],
   },
   {
     short: "Transformer",
@@ -354,7 +240,7 @@ const lessons = [
     title: "Diqqat mexanizmi",
     tag: "Transformer · attention",
     intro:
-      "Bitta so‘zni yashiring. Har bir diqqat boshi jumlaning qaysi joylariga qanday vazn berishini tekshiring.",
+      "Transformer har bir so‘z uchun boshqa so‘zlar qanchalik muhimligini hisoblaydi. Bu diqqat mexanizmi tushib qolgan so‘zni topishga yordam beradi.",
     goal: "O‘quvchi Q, K, V vazifalarini ajratadi va diqqat jadvalidagi bitta qatorni o‘qiy oladi.",
     ask: "Jadvalda eng yorqin katak har doim model javobining yagona sababimi?",
     answer:
@@ -386,26 +272,6 @@ const lessons = [
     link: "fikr",
     use: "Izohlar tasnifida Transformer va o‘rtacha vektorli modelni solishtiring. MLM uchun alohida lug‘at va alohida vaznlar o‘qitilgan.",
     code: "x.eq(2) yashirilgan tokenni topadi. Encoder mazmunli vektor qaytaradi. Output shu token uchun lug‘atdagi ballarni beradi.",
-    quiz: [
-      [
-        "Diqqat qatori yig‘indisi qancha?",
-        ["Boshlar soni", "1", "0"],
-        1,
-        "Softmax qator qiymatlarini normallashtiradi.",
-      ],
-      [
-        "Pozitsiya vektori nimani qo‘shadi?",
-        ["Toifa sonini", "Piksel rangini", "Token o‘rnini"],
-        2,
-        "Tartib haqida ma’lumot beradi.",
-      ],
-      [
-        "V nimani bildiradi?",
-        ["Uzatiladigan qiymat", "So‘rov", "Kalit"],
-        0,
-        "Q va K moslikni topadi, V aralashtiriladi.",
-      ],
-    ],
   },
   {
     short: "GAN",
@@ -413,7 +279,7 @@ const lessons = [
     title: "Yangi tasvir yaratish",
     tag: "GAN · generator va diskriminator",
     intro:
-      "Ikki yashirin vektor orasida harakatlaning. Generator chiqishini hamda diskriminator va CNN bahosini ko‘ring.",
+      "Generator tasodifiy sonlardan rasm chizadi. Diskriminator uni haqiqiy rasmlardan ajratishga urinadi. Ikkalasi navbat bilan o‘rganadi.",
     goal: "O‘quvchi generator, diskriminator va tasniflagichning turli vazifalarini amalda ko‘rsatadi.",
     ask: "CNN “krossovka” uchun yuqori ball bersa, diskriminator ham yuqori baho berishi shartmi?",
     answer:
@@ -445,33 +311,5 @@ const lessons = [
     link: "studio",
     use: "Dizayn studiyasida 8 yangi tasvir oling. Bir xil ko‘rinishlar ko‘pmi? Qaysi eskizlarda CNN toifasi mos kelmadi?",
     code: "detach diskriminator yangilanganda generatorga gradient o‘tishini to‘xtatadi. Keyingi qadamda generator uchun alohida xato hisoblanadi.",
-    quiz: [
-      [
-        "Generator kirishi nima?",
-        ["Faqat tayyor javob", "Faqat test bahosi", "Shovqin va toifa"],
-        2,
-        "Shartli GAN tasodifiy vektor va toifa kodini oladi.",
-      ],
-      [
-        "Diskriminatorning vazifasi?",
-        [
-          "Haqiqiy va yaratilgan tasvirni ajratish",
-          "Sana topish",
-          "So‘zlarni bo‘lish",
-        ],
-        0,
-        "U ikki turdagi rasmni ajratishni o‘rganadi.",
-      ],
-      [
-        "Har xil z bilan deyarli bir xil rasm chiqsa nima kuzatiladi?",
-        [
-          "Mukammal aniqlik",
-          "Xilma-xillik kamayishi",
-          "Test qismi kattalashishi",
-        ],
-        1,
-        "Bu mode collapse belgisi bo‘lishi mumkin.",
-      ],
-    ],
   },
 ];

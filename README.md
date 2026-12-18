@@ -1,10 +1,16 @@
 # DL-LAB
 
-O‘zbek tilida sun’iy neyron tarmoqlar bo‘yicha virtual laboratoriya. Har darsda ovozli animatsiya, boshqariladigan tajriba, nazariya, [modellarning farqi va real loyihalar](https://xamidjonovk.github.io/DL-LAB/#A4-7), amaliy hisoblar, biznes mashqi va bilim sinovi bor.
+O‘zbek tilidagi sakkizta dars. **Nazariya** bo‘limida tushuncha, ovozli animatsiya va [modellar taqqoslanishi](https://xamidjonovk.github.io/DL-LAB/#A4-7) bor. **Amaliy** bo‘limida tajriba, loyiha va biznes mashqi berilgan. Yuqoridagi oy yoki quyosh tugmasi kunduzgi va tungi ko‘rinishni almashtiradi.
 
-[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.1/DL-LAB.zip)
+[DL-LAB saytini ochish](https://xamidjonovk.github.io/DL-LAB/) · [Ovozli darslar](ANIMATSIYA.md) · [Biznes mashqlari va ma’lumot manbalari](BIZNES.md) · [O‘qituvchi qo‘llanmasi](NEUROLAB.md) · [8 ta MP4](https://github.com/xamidjonovk/DL-LAB/releases/tag/v1.0) · [To‘liq arxiv](https://github.com/xamidjonovk/DL-LAB/releases/download/v1.2/DL-LAB.zip)
 
 A4 → Biznes sahifasida 4-rasmni tanlang. Model 8 ni 9 deb o‘qigan. Minimal ishonchni 85% dan 50% ga tushirib, avtomatik qabul qilingan xatolarni sanang.
+
+## Bir neyronni ikki kutubxonada o‘qitish
+
+[A1 nazariyasi](https://xamidjonovk.github.io/DL-LAB/#A1-2) va [ikki kodning amaliy taqqoslanishi](https://xamidjonovk.github.io/DL-LAB/#A1-3). 2 km yo‘l uchun haqiqiy narx 6 ming so‘m. Boshlang‘ich vazn 1, siljish 0. SGD tezligi 0,0625. To‘rt qadamda taxmin 2 dan 5,75 ming so‘mga yetadi. Bitta misol o‘qitish mexanizmini ko‘rsatadi. Boshqa masofalarda aniqlikni baholash uchun alohida ma’lumot kerak.
+
+TensorFlow va PyTorch o‘rnatilgan muhitda [framework_lesson.py](framework_lesson.py) faylini ishga tushiring. Skript ikkala kodni bajaradi, natijalar tengligini tekshiradi va darsda ko‘rinadigan kod hamda natijalarni qayta yozadi. Brauzer saqlangan qadamlarni ko‘rsatadi. [Keras qo‘llanmasi](https://www.tensorflow.org/guide/keras/training_with_built_in_methods) va [PyTorch qo‘llanmasi](https://docs.pytorch.org/tutorials/beginner/basics/optimization_tutorial.html).
 
 ## Ikki ish muhiti
 

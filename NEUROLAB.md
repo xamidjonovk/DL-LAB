@@ -5,15 +5,16 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 ## Dars olib borish
 
 1. A1–A8 mavzularidan birini tanlang. Telefonda menyu yuqori chapda.
-2. **Dars rejasi** tugmasida 20 daqiqalik namoyish rejasi va sinfga savol bor. Avval taxminlarni eshiting. Keyin javobni oching. O‘qituvchi nusxasida javob kaliti bor. O‘quvchi ish varag‘i javoblarsiz chop etiladi.
+2. **Dars rejasi** tugmasida 20 daqiqalik namoyish rejasi va sinfga savol bor. Avval taxminlarni eshiting. Keyin javobni oching. O‘quvchi ish varag‘i javoblarsiz chop etiladi.
 3. **Dars rejimi** katta ekranga mo‘ljallangan. To‘liq ekranga ruxsat bo‘lmaganda ham kattalashtirilgan ko‘rinish ishlaydi. 1–8 bilan mavzuni, ← va → bilan bo‘limni tanlang. Shkalada yoki rasmda turgan bo‘lsangiz, avval bo‘sh joyni bosing. Esc bilan qayting.
-4. **Tajriba**da bir parametrni o‘zgartiring. **Nazariya**da bloklarni bosib izohni oching. **Amaliy loyiha**da Python kodini hamda saqlangan epoxa grafigini tahlil qiling. **Bilim sinovi**da 3 savol bor. Har tanlovdan keyin izoh chiqadi.
-5. **Taqqoslash**da bitta kirishni bir necha usulda hisoblang. Birinchi natijani ko‘rib, ikkinchi misolda qaysi natija o‘zgarishini oldindan ayting. Usul tanlovini asoslang va haqiqiy loyiha manbasini oching. **Biznes** bo‘limida qaror chegarasini sinang.
+4. **Nazariya** ichida **Tushuncha**ni o‘qing, so‘ng **Animatsiya**ni ko‘ring. **Taqqoslash**da bir xil kirishni ikki yoki uch usulga berib, farqini tushuntiring.
+5. **Amaliy** ichida **Tajriba**da parametrni o‘zgartiring. **Amaliy loyiha**da ma’lumotning dastlabki beshta qatori, Python kodi va natijalarini ko‘ring. **Biznes**da qaror chegarasini sinang.
 
 ## Tajriba marshruti
 
 | Dars | Sinfga topshiriq | Kutiladigan kuzatuv |
 |---|---|---|
+| [A1 kutubxonalar](http://127.0.0.1:5178/lab#A1-3) | Har qadamni ikkala kodda solishtiring. | TensorFlow va PyTorch bir xil qoida bilan narxni 2 mingdan 5,75 ming so‘mgacha aniqlashtiradi. |
 | [A1](http://127.0.0.1:5178/lab#A1-1) | Dastlabki qiymatlarda z ni hisoblang. Siljishni −1.1 ga tushiring. | z dastlab 0.78, keyin −0.02. Sigmoid 0.5 ga yaqinlashadi. ReLU nolga tushadi. |
 | [A2](http://127.0.0.1:5178/lab#A2-1) | Pikselni tanlang. Validatsiya ulushini 20% qiling. | 48 000 o‘quv, 12 000 validatsiya va o‘zgarishsiz 10 000 test. |
 | [A3](http://127.0.0.1:5178/lab#A3-1) | Yashirin qatlamsiz va 4 neyronli variantda +500 ni bosing. | Dastlabki η = 0.3 da 4 neyronli model 4 nuqtani ajratadi. Chiziqli chegara XORni yecha olmaydi. |
@@ -25,7 +26,7 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 
 ## Nimalar saqlanadi?
 
-- Javoblar joriy brauzerning lokal xotirasida saqlanadi. Bir xil profilni bir necha talaba ishlatsa, natijalar umumiy bo‘ladi. “Qayta ishlash” joriy mavzuni tozalaydi. Baholar serverga yuborilmaydi.
+- Dastlab kunduzgi rejim ochiladi. Oy yoki quyosh belgisini bosib ranglarni almashtiring. Brauzer tanlangan rejimni saqlaydi.
 - Tajriba sozlamalari dars qismini almashtirganda qayta boshlanadi. Taqqoslash uchun ish varag‘iga o‘lchovlarni yozing.
 - A1 va A3 kichik, brauzerda hisoblanadigan tajribalar. A2 ulush shkalasi yangi bo‘linishni hisoblaydi. A4–A8 DL-LABning saqlangan model parametrlarini ishlatadi. A4 konvolyutsiyani shu vaznlar bilan brauzerda hisoblaydi. O‘qitish grafiklari avval saqlangan natijalardan olinadi.
 - Fashion-MNIST tasvirlari 28 × 28. Savdo tarixi va izohlar sun’iy. Diqqat xaritalari modeldagi aralashish vaznlarini ko‘rsatadi. Ular sabab-oqibat isboti bo‘la olmaydi.
@@ -33,5 +34,5 @@ DL-LAB ichidagi o‘zbekcha virtual laboratoriya. Windows’da **DL-LAB.bat** ni
 
 ## Tekshirish
 
-`.venv\Scripts\python.exe -m unittest -v` API va hisoblarni tekshiradi. Server ochiq holatda, Chrome va Playwright o‘rnatilgan muhitda `check_lab.py` hamda `check_ui.py` fayllarini Python orqali ishga tushiring. [Modellar va o‘qitish](README.md) · [Vizual manba](VISUAL.md).
+`.venv\Scripts\python.exe -m unittest -v` API va hisoblarni tekshiradi. Server ochiq holatda, Chrome va Playwright o‘rnatilgan muhitda `check_classroom.py`, `check_comparisons.py`, `check_lab.py` hamda `check_ui.py` fayllarini Python orqali ishga tushiring. [Modellar va o‘qitish](README.md) · [Vizual manba](VISUAL.md).
 

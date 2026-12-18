@@ -35,7 +35,7 @@ with sync_playwright() as pl:
     def go(i, t=1):
         p.goto(f"{base}#A{i}-{t}")
         p.wait_for_selector(
-            [ready[i - 1], ".formula", "#history .plot", ".question"][t - 1]
+            [ready[i - 1], ".formula", "#history .plot"][t - 1]
         )
         p.evaluate("document.fonts.ready")
         assert p.evaluate("document.documentElement.scrollWidth<=innerWidth"), (i, t)
@@ -51,7 +51,7 @@ with sync_playwright() as pl:
                 p.click("#many")
                 assert "4 / 4" not in p.inner_text("#ep")
             snap("lab" + str(i))
-            for t in [2, 3, 4]:
+            for t in [2, 3]:
                 go(i, t)
                 if t == 2:
                     p.locator(".blocks button").last.click()
@@ -61,25 +61,31 @@ with sync_playwright() as pl:
                     )
                 if i == 1:
                     snap("tab" + str(t))
-            p.locator('[data-q="0"]').first.click()
+
         go(1)
         p.click("#advance")
         assert "1." in p.inner_text("#explain")
         p.click("#change")
         assert p.locator("#x0").is_visible()
-        assert p.locator("header .tools button").count() == 1
+        assert p.locator("#tabs a").all_inner_texts() == ["Nazariya","Amaliy"]
         p.click("#guide")
         p.click("#modal summary")
         p.evaluate("window.print=()=>{}")
-        p.click("#work")
+        p.click("#printSheet")
         p.emulate_media(media="print")
         assert p.locator(".handout").is_visible()
         assert p.locator(".handout tr").count() == 4
         p.emulate_media(media="screen")
         p.click("#teach")
-        p.keyboard.press("ArrowRight")
+        p.keyboard.press("ArrowLeft")
+        p.wait_for_selector(".comparison")
+        p.keyboard.press("ArrowLeft")
+        p.wait_for_selector("#film")
+        p.keyboard.press("ArrowLeft")
         p.wait_for_selector(".formula")
         p.keyboard.press("4")
+        p.wait_for_url(base + "#A4-2")
+        p.click("#tabs a:last-child")
         p.wait_for_selector("#pick")
         snap("present")
         p.click("#teach")
@@ -90,7 +96,7 @@ with sync_playwright() as pl:
         for i in range(1, 9):
             go(i)
             snap("mobile" + str(i))
-            for t in [2, 3, 4]:
+            for t in [2, 3]:
                 go(i, t)
     finally:
         print("Errors", errors)

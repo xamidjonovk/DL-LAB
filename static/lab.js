@@ -17,7 +17,6 @@ const paths = {
   teacher: "M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v7",
   lab: "M8 3h8m-6 0v7L4 20q0 1 2 1h12q2 0 2-1L14 10V3M8 14h8",
   code: "M7 7l-5 5 5 5m10-10 5 5-5 5M14 3l-4 18",
-  quiz: "M8 5H4v16h16V5h-4M9 3h6v4H9zm-1 11 3 3 5-6",
   reset: "M3 4v6h6M4 10a8 8 0 1 1 1 8",
   next: "M4 12h16m-6-6 6 6-6 6",
   prev: "M20 12H4m6-6-6 6 6 6",
@@ -40,44 +39,49 @@ const esc = (s) =>
     .replaceAll('"', "&quot;");
 const fmt = (x, d = 2) => Number(x).toFixed(d),
   pct = (x) => fmt(x * 100, 1) + "%";
-const tabs = [
-    "Tajriba",
-    "Nazariya",
-    "Amaliy loyiha",
-    "Bilim sinovi",
-    "Animatsiya", "Biznes", "Taqqoslash",
-  ],
-  signs = ["lab", "book", "code", "quiz", "play", "box", "layers"];
-const order = [4, 0, 1, 6, 2, 5, 3];
+// Keep existing public links stable even though the two groups have a new order.
+const parts = [
+  "Tajriba",
+  "Tushuncha",
+  "Amaliy loyiha",
+  null,
+  "Animatsiya",
+  "Biznes",
+  "Taqqoslash",
+];
+const order = [1, 4, 6, 0, 2, 5];
 let page = 0,
-  tab = 0,
+  tab = 1,
   serial = 0,
   presenter = false,
   dispose = () => {},
-  answers = {},
   metrics;
-try {
-  answers = JSON.parse(localStorage.getItem("neuroLab-v1") || "{}") || {};
-} catch {}
-const link = (i, j = 0) => "#A" + (i + 1) + "-" + (j + 1);
-const correct = (i) =>
-  lessons[i].quiz.filter((q, k) => answers[i]?.[k] === q[2]).length;
+const link = (i, j = 1) => "#A" + (i + 1) + "-" + (j + 1);
 function nav() {
-  const done = lessons.filter((l, i) => correct(i) === 3).length;
-  $("done").textContent = done + " / 8";
-  document.querySelector("progress").value = done;
+  const group = order.indexOf(tab) < 3 ? 0 : 1;
+  document.body.dataset.group = group ? "practice" : "theory";
   $("lessons").innerHTML = lessons
     .map(
       (l, i) =>
-        `<a href="${link(i, 4)}" class="${page === i ? "on" : ""}" ${page === i ? 'aria-current="page"' : ""}>${icon(l.icon)}<span>${l.short}</span><small>${correct(i) === 3 ? icon("check") : "A" + (i + 1)}</small></a>`,
+        `<a href="${link(i)}" ${activeLink(page === i)}>${icon(l.icon)}<span>${l.short}</span><small>A${i + 1}</small></a>`,
     )
     .join("");
-  $("tabs").innerHTML = order
+  $("tabs").innerHTML = ["Nazariya", "Amaliy"]
+    .map(
+      (name, i) =>
+        `<a href="${link(page, order[i * 3])}" ${activeLink(i === group)}>${icon(i ? "lab" : "book")}${name}</a>`,
+    )
+    .join("");
+  $("parts").innerHTML = order
+    .slice(group * 3, group * 3 + 3)
     .map(
       (i) =>
-        `<a href="${link(page, i)}" class="${tab === i ? "on" : ""}">${icon(signs[i])}${tabs[i]}</a>`,
+        `<a href="${link(page, i)}" ${activeLink(tab === i)}>${parts[i]}</a>`,
     )
     .join("");
+}
+function activeLink(current) {
+  return current ? 'class="on" aria-current="page"' : "";
 }
 function goto(delta) {
   const n = page * order.length + order.indexOf(tab) + delta;
@@ -87,33 +91,33 @@ function goto(delta) {
 function route() {
   const m = location.hash.match(/^#A([1-8])(?:-([1-7]))?$/);
   page = m ? +m[1] - 1 : 0;
-  tab = m && m[2] ? +m[2] - 1 : 4;
+  tab = m && m[2] ? +m[2] - 1 : 1;
+  if (!parts[tab]) {
+    tab = 1;
+    history.replaceState(null, "", link(page));
+  }
   const pos = order.indexOf(tab);
-  document.body.classList.toggle("focused", tab === 4 || tab === 2 || tab === 6);
   dispose();
   dispose = () => {};
   serial++;
-  document.body.classList.remove("open");
+  setMenu(false);
   const l = lessons[page];
   nav();
-  $("location").textContent = "A" + (page + 1) + " · " + l.short;
+  $("location").textContent = "Dars " + (page + 1) + " / " + lessons.length;
   document.title = "DL-LAB — " + l.title;
   $("label").innerHTML = "<b>A" + (page + 1) + "</b>" + l.tag;
   $("title").textContent = l.title;
   $("intro").textContent = l.intro;
+  $("drawing").innerHTML = lessonDiagram(page);
   $("prev").disabled = !pos && !page;
   $("prev").innerHTML = icon("prev") + (pos ? "Ortga" : "Oldingi mavzu");
+  const last = page === lessons.length - 1 && pos === order.length - 1;
   $("next").innerHTML =
-    (tab === 3
-      ? page === 7
-        ? "Natijalar"
-        : "Keyingi mavzu"
-      : tabs[order[pos + 1]]) + icon("next");
+    (last ? "Birinchi dars" : parts[order[pos + 1]] || "Keyingi mavzu") +
+    icon("next");
   $("counter").textContent = pos + 1 + " / " + order.length;
   $("stage").replaceChildren();
-  [demo, theory, practice, quiz, movie, business, compareLesson][tab](l);
-  const active = document.querySelector("#tabs .on");
-  $("tabs").scrollLeft = active.offsetLeft - $("tabs").offsetLeft - 16;
+  [demo, theory, practice, null, movie, business, compareLesson][tab](l);
   window.scrollTo(0, 0);
 }
 function demo(l) {
@@ -134,7 +138,7 @@ function demo(l) {
 }
 function theory(l) {
   $("stage").innerHTML =
-    `<article class="pad"><h2>${l.goal}</h2><div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page,6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
+    `<article class="pad concepts">${conceptIntro(page)}<div id="walk"></div><div class="formula">${l.formula}</div><div class="steps">${l.steps.map(([name, txt], i) => `<div><b>0${i + 1}</b><h3>${name}</h3><p>${txt}</p></div>`).join("")}</div><div class="note"><h3>Hisoblash misoli</h3><p>${l.example}</p></div><p class="warn">${l.trap}</p><a class="btn comparison-link" href="${link(page, 6)}">${icon("layers")} ${comparisons[page].question}</a></article>`;
   illustrate();
 }
 async function practice(l) {
@@ -142,6 +146,7 @@ async function practice(l) {
   $("stage").innerHTML =
     `<article class="pad"><div class="line"><h2>Savdo loyihasida</h2><a class="btn primary" target="_top" href="/#${l.link}">Loyihada sinash ${icon("external")}</a></div><p>${l.use}</p>${page === 0 ? '<details class="install"><summary>Python 3.12 muhitini tayyorlash</summary><p>Loyiha papkasida yangi o‘quv muhiti uchun PowerShell buyruqlari. Avval uv o‘rnatilgan bo‘lishi kerak. Paketlar yuklanishi uchun internet kerak.</p><pre>uv venv --python 3.12 .venv-dars\nuv pip install --python .venv-dars/Scripts/python.exe -r requirements-lock.txt\n.venv-dars/Scripts/python.exe -c "import torch, tensorflow as tf; print(torch.__version__, tf.__version__)"</pre><p>Birinchi modelni o‘qitish uchun arxivning alohida nusxasida .venv-dars/Scripts/python.exe train_ann.py buyrug‘ini bajaring. Model fayllari yangilanadi.</p></details>' : ""}<div class="split"><div><div class="line"><h3>O‘qitish natijasi</h3><select aria-label="Model" id="model">${l.models.map((m) => "<option>" + m + "</option>").join("")}</select></div><div id="history">Hisoblanmoqda…</div></div><div><h3>${sources[page][0]}</h3>${pythonBlock(sources[page][1])}<p>${l.code}</p></div></div></article>`;
   $("stage").insertAdjacentHTML("afterbegin", '<div id="trace"></div>');
+  if (page === 0) frameworkLab();
   showTrace(page + 1, stamp);
   try {
     metrics ??= await fetch("/api/metrics").then((r) => r.json());
@@ -188,53 +193,12 @@ async function practice(l) {
       $("history").textContent = "Natijalar yuklanmadi. Sahifani yangilang.";
   }
 }
-function quiz(l) {
-  const a = (answers[page] ??= {});
-  $("stage").innerHTML =
-    `<article class="pad"><div class="line"><h2>O‘zingizni tekshiring</h2><b>${correct(page)} / 3</b></div>${l.quiz.map(([q, opts, key, note], i) => `<div class="question"><h3>${i + 1}. ${q}</h3><div class="choices">${opts.map((o, j) => `<button class="${a[i] === j ? (j === key ? "yes" : "no") : ""}" data-q="${i}" data-a="${j}">${"ABC"[j]}. ${o}</button>`).join("")}</div>${a[i] === undefined ? "" : `<p class="${a[i] === key ? "ok" : "warn"}">${a[i] === key ? "To‘g‘ri. " : "Yana urinib ko‘ring. "}${note}</p>`}</div>`).join("")}<div class="line"><button id="retry">Qayta ishlash</button><button id="score">Natijalar</button></div></article>`;
-  function save() {
-    try {
-      localStorage.setItem("neuroLab-v1", JSON.stringify(answers));
-    } catch {}
-    nav();
-    quiz(l);
-  }
-  all("[data-q]").forEach(
-    (b) =>
-      (b.onclick = () => {
-        a[b.dataset.q] = +b.dataset.a;
-        save();
-        document
-          .querySelector(
-            '[data-q="' + b.dataset.q + '"][data-a="' + b.dataset.a + '"]',
-          )
-          .focus({ preventScroll: true });
-      }),
-  );
-  $("retry").onclick = () => {
-    answers[page] = {};
-    save();
-  };
-  $("score").onclick = results;
-}
 function dialog(title, body) {
   $("dialogTitle").textContent = title;
   $("dialogBody").innerHTML = body;
   $("modal").showModal();
   $("modal").scrollTop = 0;
   all("#dialogBody a").forEach((a) => (a.onclick = () => $("modal").close()));
-}
-function results() {
-  dialog(
-    "Natijalar",
-    `<p>Ushbu brauzerda saqlanadi. To‘g‘ri javoblar soni <b>${lessons.reduce((s, _, i) => s + correct(i), 0)} / 24</b></p>` +
-      lessons
-        .map(
-          (l, i) =>
-            `<a class="line result" href="${link(i, 3)}">A${i + 1} · ${l.title}<b>${correct(i)} / 3</b></a>`,
-        )
-        .join(""),
-  );
 }
 function printLesson(content) {
   $("modal").close();
@@ -244,35 +208,35 @@ function printLesson(content) {
 function plan(i) {
   const l = lessons[i];
   return `<div class="plan"><p>Dars rejimida ← va → dars qismlarini, 1–8 tugmalari mavzuni almashtiradi. Shkala yoki pikselda turgan bo‘lsangiz, avval bo‘sh joyni bosing.</p><h3>A${i + 1} · ${l.title}</h3><p>${l.goal}</p><b>1. Taxmin · 2 daqiqa</b><p>${l.ask}</p><details><summary>Javobni ochish</summary><p>${l.answer}</p></details>
- <b>2. Tajriba · 6 daqiqa</b><p>${l.task}</p><b>3. Izoh · 4 daqiqa</b><p>${l.example}</p><p>Taqqoslashda sinab ko‘ring. ${comparisons[i].question} ${comparisons[i].tryIt}</p><b>4. Loyiha · 5 daqiqa</b><p>${l.use}</p><b>5. Tekshiruv · 3 daqiqa</b><p>Uch savolga javob oling. O‘quvchi qaysi parametrni o‘zgartirgani va natija nega o‘zgarganini bir jumlada aytsin.</p><p class="warn">${l.trap}</p></div>`;
+ <b>2. Tajriba · 6 daqiqa</b><p>${l.task}</p><b>3. Izoh · 4 daqiqa</b><p>${l.example}</p><p>Taqqoslashda sinab ko‘ring. ${comparisons[i].question} ${comparisons[i].tryIt}</p><b>4. Loyiha · 5 daqiqa</b><p>${i === 0 ? "Ikkala kutubxonada 2 km uchun taxminni solishtiring. Vazn yangilanganda xato qanday o‘zgaradi?" : l.use}</p><b>5. Xulosa · 3 daqiqa</b><p>O‘quvchi qaysi parametrni o‘zgartirgani va natija nega o‘zgarganini bir jumlada aytsin.</p><p class="warn">${l.trap}</p></div>`;
 }
 $("guide").onclick = () => {
   dialog(
     "20 daqiqalik dars rejasi",
     plan(page) +
-      '<div id="planActions" class="row"><button id="printPlan">Rejani chop etish</button><button id="work" class="primary">O‘quvchi ish varag‘i</button></div>',
+      '<div id="planActions" class="row"><button id="printPlan">Rejani chop etish</button><button id="printSheet" class="primary">O‘quvchi ish varag‘i</button></div>',
   );
-  $("work").onclick = () => printLesson(worksheet(page));
+  $("printSheet").onclick = () => printLesson(worksheet(page));
   $("printPlan").onclick = () =>
-    printLesson(
-      plan(page).replace("<details>", "<details open>") +
-        "<h3>Javob kaliti</h3>" +
-        lessons[page].quiz
-          .map(
-            (q, i) =>
-              "<p>" + (i + 1) + ". " + "ABC"[q[2]] + " · " + q[3] + "</p>",
-          )
-          .join(""),
-    );
+    printLesson(plan(page).replace("<details>", "<details open>"));
 };
 $("close").onclick = () => $("modal").close();
 $("prev").onclick = () => goto(-1);
-$("next").onclick = () => (page === 7 && tab === 3 ? results() : goto(1));
-$("menu").onclick = () => document.body.classList.add("open");
+$("next").onclick = () => {
+  if (page === lessons.length - 1 && tab === order.at(-1))
+    location.hash = link(0);
+  else goto(1);
+};
+function setMenu(open) {
+  document.body.classList.toggle("open", open);
+  $("menu").setAttribute("aria-expanded", open);
+}
+$("menu").onclick = () => setMenu(true);
 $("shade").onclick =
   $("hide").onclick =
   $("lessons").onclick =
-    () => document.body.classList.remove("open");
+    () => setMenu(false);
+setupTheme();
 function mode(on) {
   presenter = on;
   document.body.classList.toggle("present", on);
@@ -292,7 +256,7 @@ document.addEventListener("keydown", (e) => {
   if ($("modal").open || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
   if (e.key === "Escape") {
     mode(false);
-    document.body.classList.remove("open");
+    setMenu(false);
   }
   if (!presenter) return;
   if (e.key === "ArrowRight") goto(1);
@@ -302,7 +266,7 @@ document.addEventListener("keydown", (e) => {
 window.onhashchange = route;
 route();
 
-// A blank classroom handout intentionally excludes the answer key.
+// Printable observations for the current experiment.
 function worksheet(i) {
   const lesson = lessons[i];
   const fields = [
@@ -322,5 +286,5 @@ function worksheet(i) {
  <table><tr><th>Urinish</th><th>${fields[i]}</th><th>Taxminim</th><th>Kuzatuvim</th></tr>
  ${[1, 2, 3].map((k) => "<tr><td>" + k + "</td><td></td><td></td><td></td></tr>").join("")}</table>
  <h3>3. Xulosa</h3><p>${comparisons[i].question} Qaysi natija siz kutgandan farq qildi? ${lesson.formula} ifodasi bilan bog‘lab tushuntiring.</p><div class="blank"></div>
- <h3>4. Mustaqil tekshiruv</h3>${lesson.quiz.map(([q, opts], j) => "<p><b>" + (j + 1) + ". " + q + "</b><br>" + opts.map((s, k) => "□ " + "ABC"[k] + ". " + s).join(" &nbsp; ") + "</p>").join("")}</div>`;
+ <h3>4. Amaliy qo‘llash</h3><p>${studentCases[i][2]}</p><div class="blank"></div></div>`;
 }

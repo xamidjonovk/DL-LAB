@@ -4,12 +4,12 @@ Arxivni to‘liq oching va Windows’da **DL-LAB.bat** faylini ishga tushiring. 
 
 ## Sinfda foydalanish
 
-1. Bir mavzuni oching. **Animatsiya** dastlab birinchi sahnaning tayyor ko‘rinishini chiqaradi. ▶ tugmasi bilan boshidan ijro eting. Har darsda to‘rtta bo‘lim bor. Ularning davomiyligi o‘zbekcha izohga mos. Ovoz belgisi orqali nutqni o‘chirib, subtitr bilan davom etish mumkin.
+1. Bir mavzuni oching va **Nazariya** ichidan **Animatsiya**ni tanlang. **Animatsiya** dastlab birinchi sahnaning tayyor ko‘rinishini chiqaradi. ▶ tugmasi bilan boshidan ijro eting. Har darsda to‘rtta bo‘lim bor. Ularning davomiyligi o‘zbekcha izohga mos. Ovoz belgisi orqali nutqni o‘chirib, subtitr bilan davom etish mumkin.
 2. **Har bosqichda to‘xtash**ni yoqing. Bosqich nomlari orqali lavhaga qayting. Tezlikni 0.5× dan 2× gacha o‘zgartirish mumkin. Pleerning o‘ng chetidagi ekran tugmasi proyektor uchun qulay.
-3. Savolga avval o‘quvchilar javob bersin. **Javobni tekshirish** ochilganda ijro to‘xtaydi. Davom etish uchun ▶ ni bosing. 32 ta savol og‘zaki mashq uchun. Ular **Bilim sinovi**dagi 24 savol bahosiga qo‘shilmaydi.
+3. Savolga avval o‘quvchilar javob bersin. **Javobni tekshirish** ochilganda ijro to‘xtaydi. Davom etish uchun ▶ ni bosing. 32 ta savol og‘zaki mashq uchun.
 4. **Hisobni ko‘rish** yoki **Amaliy loyiha** orqali beshta namunani oching. Jadvaldan qator tanlang. Keyingi qadamga o‘ting yoki raqamli tugmani bosing. Qatorni almashtirsangiz, qadam saqlanadi.
 5. **Koddagi belgilar** o‘zgaruvchilarni izohlaydi. **Shu bosqichgacha bo‘lgan kod** oldingi hisoblarni ham ochadi. Parchalar serverdagi Python funksiyasidan olinadi. Ular tayyor model va tanlangan kirishdan foydalanadi. Mustaqil skript sifatida ishlamaydi.
-6. **Tajriba**da parametrni o‘zgartiring. **Nazariya**dagi formulani kuzatuvga bog‘lang. Darsni **Bilim sinovi** bilan yakunlang. O‘qituvchi rejasi va ish varag‘i [DL-LAB qo‘llanmasi](NEUROLAB.md)da tushuntirilgan.
+6. **Tajriba**da parametrni o‘zgartiring. **Nazariya**dagi formulani kuzatuvga bog‘lang. Darsni **Amaliy** ichidagi **Biznes** mashqi bilan yakunlang. O‘qituvchi rejasi va ish varag‘i [DL-LAB qo‘llanmasi](NEUROLAB.md)da tushuntirilgan.
 
 ## Birinchi darsda sinab ko‘ring
 

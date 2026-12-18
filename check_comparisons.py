@@ -22,8 +22,8 @@ with sync_playwright() as pw:
             p.locator(".comparison-link").click()
             p.wait_for_selector(".sample strong")
             assert p.url.endswith(f"#A{i}-7")
-            assert p.locator("header .tools button").count() == 1
-            assert p.locator("#tabs a").count() == 7
+            assert p.inner_text("#tabs .on") == "Nazariya"
+            assert p.locator("#parts a").count() == 3
             assert p.locator(".applications section a").count() >= 1
             if i in (4, 5, 8):
                 p.screenshot(
@@ -48,13 +48,13 @@ with sync_playwright() as pw:
                         "Ijobiy",
                         "Salbiy",
                     ]
-            for choice in p.locator("[data-pick]").all():
-                choice.click()
-                assert p.inner_text("#whyChoice")
             p.click("#prev")
-            p.wait_for_selector(".formula")
+            p.wait_for_selector("#film")
             p.click("#next")
             p.wait_for_selector(".sample strong")
+            p.click("#next")
+            p.wait_for_selector("#bench")
+            assert p.inner_text("#tabs .on") == "Amaliy"
             p.click("#next")
             p.wait_for_selector("#stepTitle")
             print(i, width, "OK", flush=True)

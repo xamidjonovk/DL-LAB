@@ -1,30 +1,41 @@
 <!doctype html>
-<html lang="uz">
+<html lang="uz" data-type="software" data-theme="day">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="software"><meta name="site-kind" content="software">
+<meta name="description" content="Sakkizta o‘zbekcha darsda neyron tarmoqlarni o‘rganing. Modellarni bir xil ma’lumotda sinab ko‘ring.">
+<meta name="theme-color" content="#f4f7fc">
+<script>try{if(localStorage.getItem("dl-lab-theme")==="night")document.documentElement.dataset.theme="night"}catch{}</script>
 <title>DL-LAB virtual laboratoriyasi</title>
 <link rel="icon" href="/static/neuro.svg"><link rel="stylesheet" href="/static/lab.css"><link rel="stylesheet" href="/static/walkthrough.css"><link rel="stylesheet" href="/static/compare.css">
+<link rel="stylesheet" href="/static/classroom.css">
 <script>const products={{ names|tojson }}, sources={{ code|tojson }};</script>
 <script defer src="/static/lessons.js"></script><script defer src="/static/demos.js"></script><script defer data-manual src="/static/vendor/prism-core.min.js"></script>
 <script defer src="/static/vendor/prism-python.min.js"></script>
 <script defer src="/static/vendor/hyperframes-player.global.js"></script>
-<script defer src="/static/prompts.js"></script><script defer src="/static/walkthrough.js"></script><script defer src="/static/business.js"></script><script defer src="/static/compare.js"></script><script defer src="/static/lab.js"></script></head>
+<script defer src="/static/prompts.js"></script><script defer src="/static/walkthrough.js"></script><script defer src="/static/business.js"></script><script defer src="/static/compare.js"></script><script defer src="/static/framework_runs.js"></script>
+<script defer src="/static/classroom.js"></script><script defer src="/static/lab.js"></script></head>
 <body>
+<button class="skip" onclick="document.getElementById('stage').focus()">Darsga o‘tish</button>
 <aside id="rail">
 <div class="brand"><img src="/static/neuro.svg" alt="">DL<span>-LAB</span><button id="hide" aria-label="Menyuni yopish">×</button></div>
 <div class="railTitle">Amaliy mashg‘ulotlar</div>
 <nav id="lessons" aria-label="Mashg‘ulotlar"></nav>
 <div class="spacer"></div>
-<div class="status"><div class="line"><span>O‘zlashtirish</span><b id="done"></b></div><progress max="8" value="0"></progress><small>Har mavzuda 3 ta to‘g‘ri javob</small></div>
 <a class="return" href="/#savdo" target="_top"><i data-icon="box"></i>Savdo loyihasi <i data-icon="external"></i></a>
 </aside>
 <div id="shade" hidden></div>
 <main>
-<header><div class="row"><button id="menu" aria-label="Mavzular"><i data-icon="menu"></i></button><i data-icon="layers"></i><strong>Virtual laboratoriya</strong><span class="crumb">/</span><span id="location"></span></div>
-<div class="row tools"><button id="teach" class="primary"><i data-icon="screen"></i>Dars rejimi</button></div></header>
+<header><div class="row"><button id="menu" aria-controls="rail" aria-expanded="false" aria-label="Mavzular"><i data-icon="menu"></i></button><strong>Virtual laboratoriya</strong><span class="crumb">/</span><span id="location"></span></div>
+<div class="row tools">
+<button id="theme"></button>
+<button id="guide" aria-label="O‘qituvchi uchun dars rejasi" title="Dars rejasi"><i data-icon="teacher"></i><span>Dars rejasi</span></button><button id="teach" class="primary"><i data-icon="screen"></i>Dars rejimi</button></div></header>
 <div class="wrap">
-<div id="hero"><div><div id="label"></div><h1 id="title"></h1><p id="intro"></p></div></div>
-<div class="line tabs"><nav id="tabs" aria-label="Dars qismlari"></nav><button id="guide" aria-label="O‘qituvchi uchun dars rejasi"><i data-icon="teacher"></i><span>Dars rejasi</span></button></div>
-<div id="stage"></div>
+<div id="hero" data-enter><div><div id="label"></div><h1 id="title"></h1><p id="intro"></p></div><div id="drawing" aria-hidden="true"></div></div>
+<div class="lessonNav">
+<nav id="tabs" aria-label="Dars bo‘limlari"></nav>
+<nav id="parts" aria-label="Dars qismlari"></nav>
+</div>
+<div id="stage" tabindex="-1"></div>
 <div class="line bottom"><button id="prev"></button><span id="counter"></span><button id="next"></button></div>
 </div>
 </main>

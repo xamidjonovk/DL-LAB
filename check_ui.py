@@ -48,7 +48,7 @@ with sync_playwright() as playwright:
     p.wait_for_selector("#gallery img")
     shot("gan")
     p.click('nav a[href="#lab"]')
-    p.frame_locator("#classroom").locator("#film").wait_for()
+    p.frame_locator("#classroom").locator("#walk").wait_for()
     p.frame_locator("#classroom").locator(".return").click()
     p.click('footer a[href="#natijalar"]')
     p.locator("#topics button").nth(4).click()

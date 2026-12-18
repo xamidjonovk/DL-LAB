@@ -1,0 +1,836 @@
+/* Shared classroom layout. Day and night use the same space and controls. */
+:root {
+  --inkBlue: #68caff;
+  --jade: #5ce2bd;
+  --amber: #ffb675;
+  --soft: #13213a;
+  --group: var(--inkBlue);
+  --nav: #111c30;
+  --sky: #142e48;
+  --mint: #13352f;
+  --warm: #37291f;
+  --track: #253755;
+}
+:root[data-theme="day"] {
+  color-scheme: light;
+  --bg: #f4f7fc;
+  --surface: #fff;
+  --ink: #152540;
+  --dim: #3d516b;
+  --line: #d7e2ef;
+  --blue: #1556bd;
+  --lilac: #006c68;
+  --soft: #f1f6fb;
+  --nav: #e5ecf6;
+  --sky: #e6f1ff;
+  --mint: #def6ef;
+  --warm: #fff1db;
+  --track: #cedff0;
+  --inkBlue: #1c5acc;
+  --jade: #007366;
+  --amber: #a94d06;
+}
+body[data-group="practice"] {
+  --group: var(--jade);
+}
+.skip {
+  position: fixed;
+  left: 10px;
+  top: -100px;
+  z-index: 8;
+}
+.skip:focus {
+  top: 10px;
+}
+#stage:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 4px;
+}
+button,
+.btn,
+#lessons a,
+#tabs a,
+#parts a {
+  transition:
+    background 0.17s,
+    color 0.17s,
+    transform 0.17s,
+    border-color 0.17s;
+}
+@media (hover: hover) {
+  button:enabled:hover:not(#overlay, .blocks button),
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+  #lessons a:hover {
+    transform: translateX(2px);
+  }
+}
+button:enabled:active:not(#overlay),
+.btn:active {
+  transform: translateY(1px);
+}
+#lessons a {
+  min-height: 49px;
+}
+#lessons .on {
+  box-shadow: inset 3px 0 var(--blue);
+}
+#lessons .icon {
+  color: var(--blue);
+}
+#lessons a:nth-child(3n + 2) .icon {
+  color: var(--jade);
+}
+#lessons a:nth-child(3n) .icon {
+  color: var(--amber);
+}
+#lessons small {
+  font-size: 12px;
+}
+.brand {
+  letter-spacing: -1px;
+}
+.tools {
+  gap: 10px;
+}
+.tools button,
+#menu,
+#hide {
+  min-height: 44px;
+}
+#theme,
+#guide {
+  color: var(--ink);
+  background: none;
+  border-color: transparent;
+  padding: 8px 10px;
+}
+#theme:hover,
+#guide:hover {
+  background: var(--nav);
+}
+#theme svg {
+  color: var(--amber);
+}
+#guide svg {
+  color: var(--jade);
+}
+#hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4%;
+  padding: clamp(22px, 2.1vw, 36px) 0;
+}
+#hero h1 {
+  max-width: none;
+  font-size: clamp(29px, 2.8vw, 46px);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+}
+#hero #intro {
+  font-size: max(16px, 1.02em);
+  line-height: 1.58;
+  margin-top: 9px;
+  max-width: 76ch;
+}
+#label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 0.91em;
+  font-weight: 700;
+  color: var(--group);
+}
+#label b {
+  padding: 3px 9px;
+  background: var(--sky);
+  color: var(--inkBlue);
+  border-radius: 7px;
+}
+#drawing {
+  width: 29%;
+  max-width: 332px;
+  flex-shrink: 0;
+  background: radial-gradient(var(--line) 0.85px, transparent 1px) center/15px
+    15px;
+}
+#drawing svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.present #hero {
+  padding: 17px 0;
+}
+.present #hero h1 {
+  font-size: 1.55em;
+}
+.lessonNav,
+#parts,
+#parts a {
+  display: flex;
+  align-items: center;
+}
+.lessonNav {
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+#tabs {
+  gap: 3px;
+  padding: 4px;
+  background: var(--nav);
+  border-radius: 13px;
+  margin-bottom: 12px;
+}
+#tabs a,
+#parts a {
+  justify-content: center;
+  min-height: 44px;
+  gap: 8px;
+  font-weight: 750;
+  color: var(--dim);
+  font-size: 0.96em;
+}
+#tabs a {
+  padding: 6px clamp(14px, 1.7vw, 28px);
+  border-radius: 10px;
+}
+#tabs .on {
+  color: white;
+  background: #1d59c5;
+  box-shadow: 0 2px 4px #11386926;
+}
+[data-group="practice"] #tabs .on {
+  background: #00776a;
+}
+#tabs a:not(.on):hover {
+  background: var(--surface);
+}
+#parts {
+  align-self: stretch;
+  gap: clamp(18px, 2.3vw, 48px);
+}
+#parts a {
+  position: relative;
+  align-self: stretch;
+  padding: 0 2px 10px;
+}
+#parts a:after {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: currentColor;
+  border-radius: 3px;
+  transform: scaleX(0);
+  transition: transform 0.18s;
+}
+#parts .on,
+#parts a:hover {
+  color: var(--group);
+}
+#parts .on:after,
+#parts a:hover:after {
+  transform: scaleX(1);
+}
+.concepts h2,
+.framework h2 {
+  font-size: clamp(21px, 1.6vw, 28px);
+  line-height: 1.29;
+}
+.concepts,
+.framework {
+  font-size: max(1em, 16px);
+}
+.concepts p,
+.framework p {
+  line-height: 1.6;
+  max-width: 81ch;
+}
+.libraries,
+.codePair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 20px 0;
+}
+.libraries section {
+  --tone: var(--amber);
+  background: var(--warm);
+  border-radius: 12px;
+  padding: clamp(17px, 1.55vw, 25px);
+}
+.libraries section + section {
+  --tone: var(--inkBlue);
+  background: var(--sky);
+}
+.libraries h3 {
+  font-size: 1.2em;
+  color: var(--tone);
+}
+.libraries h3 span {
+  font-size: 0.85em;
+  font-weight: 600;
+}
+.libraries p,
+.miniCase p {
+  color: var(--ink);
+}
+.libraries code {
+  font-size: 0.99em;
+  color: var(--tone);
+  font-weight: 700;
+}
+.libraries a,
+.concepts p a {
+  color: var(--tone, var(--blue));
+  font-weight: 750;
+}
+.libraries a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.93em;
+}
+.libraries a:hover,
+.concepts p a:hover {
+  text-decoration: underline;
+}
+.tryNow,
+.bizLink a {
+  display: inline-flex;
+  color: white;
+  background: #007568;
+  border-color: #007568;
+  min-height: 44px;
+  white-space: normal;
+}
+.miniCase {
+  background: var(--mint);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.miniCase h3,
+.miniCase > .icon {
+  color: var(--jade);
+}
+.miniCase .tryNow {
+  flex: none;
+  margin-left: auto;
+}
+.miniCase p:last-child {
+  margin: 5px 0 0;
+}
+#walk {
+  margin-top: 24px;
+}
+#why {
+  min-height: 2.8em;
+}
+.formula,
+.blocks button,
+.blocks code,
+.bottom button {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  white-space: normal;
+}
+.framework {
+  margin-bottom: 20px;
+}
+.runControls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-block: 10px;
+  flex-wrap: wrap;
+}
+.runControls input {
+  flex: 1;
+  min-width: 105px;
+  margin: 0;
+}
+.runControls button {
+  min-height: 44px;
+}
+.runNumbers {
+  margin: 12px 0 0;
+  color: var(--tone);
+  font-weight: 700;
+}
+.runNumbers strong {
+  display: block;
+  font-size: 1.55em;
+}
+.gauge {
+  height: 9px;
+  border-radius: 10px;
+  background: #7485a535;
+  margin: 10px 0;
+}
+.gauge i {
+  display: block;
+  border-radius: inherit;
+  height: 100%;
+  background: var(--tone);
+  transition: width 0.32s;
+}
+#runWhy {
+  color: var(--jade);
+  font-weight: 750;
+}
+#guide,
+#theme,
+#hide,
+#menu {
+  min-width: 44px;
+}
+#parts a,
+#tabs a {
+  text-align: center;
+  line-height: 1.35;
+}
+@media (min-width: 991px) and (max-width: 1190px), (max-width: 900px) {
+  #theme span,
+  header .crumb,
+  #location {
+    display: none;
+  }
+}
+@media (max-width: 730px) {
+  .lessonNav {
+    display: block;
+    margin-bottom: 14px;
+  }
+  #tabs {
+    margin-bottom: 3px;
+  }
+  #tabs a {
+    flex: 1;
+  }
+  #parts {
+    justify-content: space-between;
+    gap: 4px;
+  }
+  #parts a {
+    padding: 0 3px;
+    font-size: clamp(12px, 3.3vw, 14px);
+  }
+  #hero {
+    padding-block: 18px;
+  }
+  .framework,
+  .concepts {
+    font-size: 15px;
+  }
+  #hero h1 {
+    font-size: clamp(24px, 5.9vw, 33px);
+  }
+  #hero #intro {
+    font-size: 15px;
+  }
+  #drawing {
+    display: none;
+  }
+  #guide span {
+    display: none;
+  }
+  .libraries,
+  .codePair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    margin: 15px 0;
+  }
+  .miniCase {
+    display: block;
+  }
+  .miniCase > .icon {
+    display: none;
+  }
+  .miniCase .tryNow {
+    margin-top: 10px;
+  }
+  .runControls {
+    gap: 8px;
+  }
+  .runControls #afterRun {
+    width: 100%;
+  }
+  .tools {
+    gap: 4px;
+  }
+  .tools button {
+    padding-inline: 10px;
+  }
+  #teach {
+    font-size: 13px;
+  }
+  .bottom {
+    gap: 6px;
+  }
+  .bottom button {
+    padding: 8px;
+    gap: 5px;
+    max-width: 42%;
+  }
+  .bottom #counter {
+    white-space: nowrap;
+  }
+  #hide {
+    width: 44px;
+  }
+}
+@media (max-width: 600px) {
+  #hero {
+    position: relative;
+  }
+  #drawing {
+    display: block;
+    position: absolute;
+    right: 0;
+    top: 11px;
+    width: 22%;
+    max-width: 92px;
+    background: none;
+  }
+  #label {
+    margin-bottom: 13px;
+    max-width: 77%;
+    font-size: 12px;
+  }
+  .tools #guide,
+  .tools #theme {
+    padding: 6px;
+  }
+  .tools .icon {
+    height: 19px;
+    width: 19px;
+  }
+  #hero h1 {
+    letter-spacing: -0.035em;
+  }
+  #parts a {
+    min-height: 46px;
+  }
+  .present #drawing {
+    display: none;
+  }
+}
+@media (min-width: 731px) and (prefers-reduced-motion: no-preference) {
+  #hero[data-enter] {
+    animation: intro 0.34s ease-out;
+  }
+  #drawing path {
+    stroke-dasharray: 420;
+    animation: signal 1.35s ease-out;
+  }
+}
+@keyframes intro {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+}
+@keyframes signal {
+  from {
+    stroke-dashoffset: 420;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:after,
+  *:before {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  .skip {
+    display: none;
+  }
+}
+
+/* Light classroom: neutral white work areas, blue theory and green practice.
+   The film, raster samples and live network drawings keep their original contrast. */
+@media screen {
+  [data-theme="day"] {
+    & aside,
+    & header {
+      background: #fff;
+    }
+    & #location,
+    & .railTitle,
+    & #lessons small,
+    & #lessons a,
+    & .return,
+    & .bottom {
+      color: var(--dim);
+    }
+    & #lessons .on {
+      background: var(--sky);
+      border-color: transparent;
+      color: var(--blue);
+    }
+    & #lessons a:hover {
+      background: var(--soft);
+      color: var(--blue);
+    }
+    & article,
+    & dialog {
+      box-shadow: 0 5px 22px #2b4c7909;
+      border-color: var(--line);
+      background: white;
+      color: var(--ink);
+    }
+    &
+      button:where(
+        :not(
+          .primary,
+          #theme,
+          #guide,
+          .link,
+          #overlay,
+          .transport button,
+          .chapters button
+        )
+      ),
+    & input[type="text"],
+    & select:not(.transport select),
+    & .btn:not(.primary, .tryNow, .bizLink a) {
+      background: white;
+      color: var(--ink);
+      border-color: #c4d2e5;
+    }
+    & button:not(.primary, #overlay, .transport button):enabled:hover,
+    & .btn:not(.primary):hover {
+      color: var(--blue);
+      background: #e3efff;
+    }
+    & .primary {
+      background: #1d59c5;
+      border-color: #1d59c5;
+    }
+    & .primary:hover {
+      background: #14499e;
+    }
+    & .controls label,
+    & .flow,
+    & #why,
+    & .biz p,
+    & .comparison p,
+    & .applications p,
+    & td,
+    & #commonInput,
+    & #given,
+    & .selectedInput,
+    & .traceImgs figure,
+    & #work p,
+    & .chapters label,
+    & #caption p,
+    & #work .out small,
+    & .filmInfo a {
+      color: var(--dim);
+    }
+    & .boardTitle,
+    & .note,
+    & .install,
+    & #walk,
+    & #work > div,
+    & .bizGrid section,
+    & .chapters,
+    & .dataTable th,
+    & .switchboard span,
+    & #choices span,
+    & .vector code,
+    & .matrix code {
+      background: var(--soft);
+      border-color: var(--line);
+      color: var(--ink);
+    }
+    & .task,
+    & #choices .pass,
+    & .mathLine,
+    & .switchboard .lit {
+      background: var(--mint);
+      color: var(--jade);
+    }
+    & #caseDecision,
+    & .ok,
+    & #total,
+    & .processPath,
+    & th,
+    & #work .out h3 {
+      color: var(--jade);
+    }
+    & .neg,
+    & .warn,
+    & #error,
+    & #compareStatus:not(:empty) {
+      color: #98430a;
+    }
+    & .formula,
+    & .compare-vis .token,
+    & .chips b,
+    & .filmInfo .filmDownload {
+      background: var(--sky);
+      color: var(--blue);
+      border-color: #bdd9fa;
+    }
+    & .compare-vis .dim-token {
+      background: #e6e8ef;
+      color: var(--dim);
+    }
+    & .compare-grid section {
+      --tint: var(--blue);
+      background: #edf5ff;
+    }
+    & .compare-grid section:nth-child(2) {
+      --tint: var(--amber);
+      background: #fff6ea;
+    }
+    & .compare-grid section:nth-child(3) {
+      --tint: var(--jade);
+      background: #e5f8f3;
+    }
+    & .compare-grid b,
+    & .sample > span {
+      color: var(--ink);
+    }
+    & .compare-vis svg path {
+      stroke: #b7c7da;
+    }
+    & .compare-vis polyline[stroke-dasharray] {
+      stroke: #33455f;
+    }
+    & .scorebar,
+    & .score > div {
+      background: var(--track);
+    }
+    & .chapters button {
+      color: var(--ink);
+    }
+    & .chapters button:hover {
+      background: var(--sky);
+    }
+    & .variants button[aria-pressed="true"],
+    & .blocks button[aria-pressed="true"],
+    & #steps button[aria-current="true"],
+    & .chapters button[aria-current="true"],
+    & #tokens button.on {
+      background: #dcecff;
+      color: #114ea6;
+      border-color: #6a9ee6;
+    }
+    & #trace summary,
+    & .filmInfo a:hover,
+    & #samples button,
+    & .raster {
+      color: var(--blue);
+    }
+    & #caption,
+    & .dataTable,
+    & .dataTable td,
+    & #work pre {
+      border-color: var(--line);
+    }
+    & .dataTable tr[data-example]:hover,
+    & .dataTable tr:has([aria-pressed="true"]),
+    & .biz tr.chosen,
+    & .biz tr[data-choice]:hover {
+      background: #e5f2ff;
+    }
+    & .dataTable button[aria-pressed="true"],
+    & .biz tr.chosen button {
+      background: var(--blue);
+      color: white;
+    }
+    & .barsMini {
+      background: repeating-linear-gradient(
+        var(--line) 0 1px,
+        transparent 1px 35px
+      );
+    }
+    & .barsMini i {
+      background: linear-gradient(#309ce5, #2157c0);
+    }
+    & .gridBG,
+    & .transport {
+      color: #eff6ff;
+      --blue: #6bdafa;
+    }
+    & .gridBG .key {
+      color: #dbeafe;
+    }
+    & .chips:has(span[style]),
+    & .plot,
+    & .netPic {
+      background: #11203a;
+      border-radius: 10px;
+      padding: 6px;
+    }
+    & .key:not(.gridBG .key) {
+      color: var(--ink);
+    }
+    & .key span:before {
+      background: #037f9c;
+    }
+    & .key span:nth-child(2):before {
+      background: #7e4ac5;
+    }
+    & .key span:nth-child(3):before {
+      background: #ac5700;
+    }
+    & .key span:nth-child(4):before {
+      background: var(--jade);
+    }
+    & input[type="range"],
+    & input[type="checkbox"] {
+      accent-color: var(--group);
+    }
+    & #bench code[style] {
+      color: white;
+    }
+    & pre {
+      background: #f3f7fc;
+      color: #163357;
+      border: 1px solid var(--line);
+    }
+    & .py .token.keyword,
+    & .py .token.boolean,
+    & .py .token.library {
+      color: #963866;
+    }
+    & .py .token.string,
+    & .py .token.string-interpolation {
+      color: #026149;
+    }
+    & .py .token.function,
+    & .py .token.call,
+    & .py .token.builtin,
+    & .py .token.class-name {
+      color: #154cb9;
+    }
+    & .py .token.number {
+      color: #a33f00;
+    }
+    & .py .token.operator {
+      color: #aa2343;
+    }
+    & .py .token.punctuation {
+      color: #234665;
+    }
+    & .py .token.comment {
+      color: #516581;
+    }
+  }
+}
